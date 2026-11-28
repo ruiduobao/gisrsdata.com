@@ -56,6 +56,7 @@ export default defineConfig({
       themeConfig: {
         nav: [
           { text: 'Home', link: '/en/' },
+          { text: 'RDB Toolbox', link: 'https://data.ruiduobao.cn/', target: '_blank', rel: 'noopener' },
           { text: 'Catalog', link: '/en/catalog/' },
           {
             text: 'Dataset Guides',
@@ -108,6 +109,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
+      { text: '锐多宝工具箱', link: 'https://data.ruiduobao.cn/', target: '_blank', rel: 'noopener' },
       {
         text: '地信数据',
         link: '/data-gis',
