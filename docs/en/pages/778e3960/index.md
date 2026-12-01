@@ -69,6 +69,7 @@ The band table stores raw DN values. Never compute indices from raw DN — conve
 - **Surface temperature (ST_B10 only)**: temperature (K) = DN × 0.00341802 + 149.0. This formula applies to ST_B10 only — never apply it to the other ST auxiliary bands (each has its own scale, see the band table) or to QA bands.
 - **QA and flag bands**: QA_PIXEL, QA_RADSAT and SR_QA_AEROSOL have no scale or offset; they are bitmasks/flags to be read bit by bit, not scaled.
 - **Mask and NoData**: masked pixels are NoData and take no part in computations; keep the original mask when scaling. Assets with `PROCESSING_LEVEL` `L2SR` contain surface reflectance only and no surface temperature — all ST bands are fully masked out, so do not use ST_B10 for them.
+- **Negative reflectance and the NDVI edge case**: scaling can produce negative reflectance; the example keeps negative values and does not clip them. It does not use `normalizedDifference` (which additionally masks any pixel where either input is negative); NDVI is computed with `expression` instead, explicitly masking only pixels where the denominator (NIR + red) is 0, keeping all other pixels and the original mask.
 
 Minimal copyable example (Earth Engine JavaScript: load → convert → NDVI):
 
@@ -81,7 +82,15 @@ var img = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
 
 // Scale only the SR reflectance bands; QA bands are not scaled, masks are kept
 var sr = img.select('SR_B.').multiply(0.0000275).add(-0.2);
-var ndvi = sr.normalizedDifference(['SR_B5', 'SR_B4']).rename('NDVI');
+// Keep the original mask, keep negative values, mask only a zero denominator:
+// do not use normalizedDifference (it additionally masks any pixel where
+// either input is negative); compute NDVI with expression instead
+var red = sr.select('SR_B4');
+var nir = sr.select('SR_B5');
+var ndvi = nir.expression('(nir - red) / (nir + red)', {nir: nir, red: red})
+  .updateMask(nir.add(red).neq(0))
+  .updateMask(red.mask())
+  .rename('NDVI');
 // Red DN 10000 → 0.075, NIR DN 20000 → 0.35, NDVI ≈ 0.6471
 
 // Convert ST_B10 separately when surface temperature is needed (unit: K);

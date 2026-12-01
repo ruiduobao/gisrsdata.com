@@ -87,6 +87,7 @@ tags:
 - **地表温度（仅 ST_B10）**：温度（K）= DN × 0.00341802 + 149.0。这个公式只适用于 ST_B10，不得套用到其他 ST 辅助波段（它们各有自己的比例，见波段表），更不得套用到 QA 波段。
 - **QA 与标记波段**：QA_PIXEL、QA_RADSAT、SR_QA_AEROSOL 没有比例与偏移，是位掩膜/标记，按位读取，不做数值换算。
 - **掩膜与无数据**：被掩膜的像元即无数据，不参与计算，换算时保留原掩膜；`PROCESSING_LEVEL` 为 `L2SR` 的影像只有地表反射率、没有地表温度，全部 ST 波段被掩膜为空，此时不要使用 ST_B10。
+- **负反射率与 NDVI 边界**：换算后可能出现负反射率，示例保留负值、不截断；不用 `normalizedDifference`（它会额外掩掉任一输入为负的像元），改用 `expression` 计算 NDVI，只显式屏蔽分母（近红外+红）为 0 的像元，其余像元全部保留，并保留原掩膜。
 
 最小可复制示例（Earth Engine JavaScript，加载 → 换算 → 算 NDVI）：
 
@@ -99,7 +100,14 @@ var img = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
 
 // 只换算 SR 反射率波段；QA 波段不参与换算，掩膜随影像保留
 var sr = img.select('SR_B.').multiply(0.0000275).add(-0.2);
-var ndvi = sr.normalizedDifference(['SR_B5', 'SR_B4']).rename('NDVI');
+// 保留原掩膜、保留负值、仅屏蔽分母为 0：不用 normalizedDifference
+// （它会额外掩掉任一输入为负的像元），改用 expression 计算 NDVI
+var red = sr.select('SR_B4');
+var nir = sr.select('SR_B5');
+var ndvi = nir.expression('(nir - red) / (nir + red)', {nir: nir, red: red})
+  .updateMask(nir.add(red).neq(0))
+  .updateMask(red.mask())
+  .rename('NDVI');
 // 红 DN 10000 → 0.075，近红外 DN 20000 → 0.35，NDVI ≈ 0.6471
 
 // 需要地表温度时单独换算 ST_B10（单位 K）；L2SR 影像此波段被掩膜为空
