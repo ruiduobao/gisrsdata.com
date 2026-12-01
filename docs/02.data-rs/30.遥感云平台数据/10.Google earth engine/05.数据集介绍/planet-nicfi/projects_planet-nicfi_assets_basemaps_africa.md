@@ -1,5 +1,5 @@
 ---
-title: "NICFI Satellite Data Program Basemaps for Tropical Forest Monitoring - Africa"
+title: "NICFI 卫星数据计划热带森林监测底图——非洲"
 date: 2026-11-03 12:00:00
 permalink: /pages/b0803602/
 categories:
@@ -17,76 +17,81 @@ tags:
   - "tropics"
 ---
 
-# NICFI Satellite Data Program Basemaps for Tropical Forest Monitoring - Africa
+# NICFI 卫星数据计划热带森林监测底图——非洲
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![NICFI 卫星数据计划热带森林监测底图——非洲 示例图](/img/datasets/b0803602.jpg)
 
-This image collection provides access to high-resolution satellite
-monitoring of the tropics for the primary purpose of reducing and reversing the
-loss of tropical forests, contributing to combating climate change, conserving
-biodiversity, contributing to forest regrowth, restoration and enhancement, and
-facilitating sustainable development, all of which must be Non-Commercial Use.
+*示例图来源：Google Earth Engine 官方数据目录（projects/planet-nicfi/assets/basemaps/africa），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-To learn how to access the Basemaps, follow the
-[sign up instructions here](https://docs.planet.com/platform/integrations/google-earth-engine/nicfi-gee/).
+英文原名：NICFI Satellite Data Program Basemaps for Tropical Forest Monitoring - Africa
 
-The NICFI Satellite Data Program mosaics (also referred to as Planet-NICFI
-mosaics) contain both monthly and biannual collections generated every
-6 months.  The type of the mosaic is stored in the image metadata field
-'cadence'. Use that field along with the start and end date for each mosaic
-to find the desired imagery.
+## 这是什么数据
 
-Full details about the Basemaps are available in
-[NICFI Satellite Data Program Basemap spec](https://assets.planet.com/docs/NICFI_Basemap_Spec_Addendum.pdf).
+此影像集合提供热带高分辨率卫星监测的访问，主要目的是减少与逆转热带森林损失、助力应对气候变化、保护生物多样性、助力森林再生长、恢复与增强，并促进可持续发展，所有这些都必须是非商业使用。
 
-For more information about the NICFI (Norway's International Climate
-and Forest Initiative) Satellite Data Program and the data offered,
-please visit
-[the Program's website](https://assets.planet.com/docs/NICFI_General_FAQs.pdf).
+要了解如何访问 Basemaps，遵循[此处的注册说明](https://docs.planet.com/platform/integrations/google-earth-engine/nicfi-gee/)。
 
-In support of NICFI's mission, you can use this data for a number of projects
-including, but not limited to:
+NICFI 卫星数据计划镶嵌（也称为 Planet-NICFI 镶嵌）包含月度与每 6 个月生成的半年集合。镶嵌的类型存储在影像元数据字段『cadence』中。使用该字段以及每个镶嵌的开始与结束日期找到所需影像。
 
-* Advance scientific research about the world's tropical forests and the
-  critical services they provide.
-* Implement and improve policies for sustainable forest management and land
-  use in developing tropical forest countries and jurisdictions.
-* Increase transparency and accountability in the tropics.
-* Protect and improve the rights of indigenous peoples and local communities
-  in tropical forest countries.
-* Innovate solutions towards reducing pressure on forests from global
-  commodities and financial markets.
+关于 Basemaps 的完整细节见 [NICFI 卫星数据计划 Basemap 规格](https://assets.planet.com/docs/NICFI_Basemap_Spec_Addendum.pdf)。
 
-## 基本信息
+关于 NICFI（挪威国际气候与森林倡议）卫星数据计划与所提供数据的更多信息，请访问[该计划的网站](https://assets.planet.com/docs/NICFI_General_FAQs.pdf)。
 
-- 数据集编号（Earth Engine ID）：`projects/planet-nicfi/assets/basemaps/africa`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Planet、Google Earth Engine
+为支持 NICFI 的使命，你可将此数据用于多个项目，包括但不限于：
+
+* 推进关于世界热带森林及其提供的关键服务的科学研究。* 在热带森林发展中国家与司法管辖区实施与改进可持续森林管理与土地利用政策。* 增加热带的透明度与问责制。* 保护与改进热带森林国家原住民与地方社区的权利。* 创新解决方案以减少全球商品与金融市场对森林的压力。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：热带Africa地区；时间：2015 年 12 月至 2026 年 9 月；分辨率：4.77 米。
 - 时间范围：2015-12-01 至 2026-09-01
-- 空间分辨率：4.77 米
-- 许可：proprietary
-- 关键词：basemaps, forest, nicfi, planet, satellite-imagery, sr, surface-reflectance, tropics
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 4.77 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| B | Blue | 4.77 |  |
-| G | Green | 4.77 |  |
-| R | Red | 4.77 |  |
-| N | Near-infrared | 4.77 |  |
+| B | 蓝 | 4.77 |  |
+| G | 绿 | 4.77 |  |
+| R | 红 | 4.77 |  |
+| N | 近红外 | 4.77 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做热带森林监测。
+- 为毁林减少与森林恢复提供高分辨率底图。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/planet-nicfi/assets/basemaps/africa');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/planet-nicfi/assets/basemaps/africa`
+- 提供方：Planet、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_planet-nicfi_assets_basemaps_africa
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：basemaps, forest, nicfi, planet, satellite-imagery, sr, surface-reflectance, tropics
 - 数据引用：Planet Team (2017). Planet Application Program Interface: In Space for Life
 on Earth. San Francisco, CA. [https://api.planet.com](https://api.planet.com)
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [NICFI Satellite Data Program Basemaps for Tropical Forest Monitoring - Americas](/pages/918948ff/)
+- [NICFI Satellite Data Program Basemaps for Tropical Forest Monitoring - Asia](/pages/c5b72586/)
+- [AG100：ASTER 全球发射率数据集 100 米 V003](/pages/3510f165/)
+- [CSIRO 全球生物多样性指标](/pages/5e19a751/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

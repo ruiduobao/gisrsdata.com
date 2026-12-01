@@ -14,6 +14,12 @@ tags:
 
 # MCD18A1.062 地表辐射日/3 小时
 
+<!-- imgpipe:hero -->
+![MCD18A1.062 地表辐射日/3 小时 示例图](/img/datasets/50554e4e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/062/MCD18A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD18A1.062 Surface Radiation Daily/3-Hour
 
 ## 这是什么数据

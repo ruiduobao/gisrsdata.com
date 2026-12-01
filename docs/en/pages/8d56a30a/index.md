@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TEMPO gridded HCHO vertical columns V04
 
+<!-- imgpipe:hero -->
+![TEMPO gridded HCHO vertical columns V04 sample image](/img/datasets/8d56a30a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/TEMPO/HCHO_L3_V4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TEMPO gridded HCHO vertical columns V04
 
 ## What this dataset is
@@ -24,7 +30,7 @@ The re-gridding algorithm uses an area-weighted approach.
 ## Coverage and time range
 
 - Coverage: Coverage: North America (TEMPO field of regard); time span: 2023 to 2026; resolution: 2,226 m.
-- Time range: 2023-08-01 至 2026-11-01
+- Time range: 2023-08-01 to 2026-11-01
 
 ## Resolution and specifications
 
@@ -77,13 +83,13 @@ var dataset = ee.ImageCollection('NASA/TEMPO/HCHO_L3_V4');
 
 - License: proprietary
 - Keywords: air-quality, formaldehyde, nasa, pollution, satellite-imagery, tempo, tropomi
-- 数据引用：NASA/LARC/SD/ASDC. (n.d.). TEMPO gridded HCHO vertical columns V04
+- Citation: NASA/LARC/SD/ASDC. (n.d.). TEMPO gridded HCHO vertical columns V04
 (PROVISIONAL) [Data set]. NASA Langley
 Atmospheric Science Data Center DAAC.
 Retrieved from https://doi.org/10.5067/IS-40e/TEMPO/HCHO_L3.004
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # PERSIANN-CDR: Precipitation Estimation From Remotely Sensed Information Using Artificial Neural Networks-Climate Data Record
 
+<!-- imgpipe:hero -->
+![PERSIANN-CDR: Precipitation Estimation From Remotely Sensed Information Using Artificial Neural Networks-Climate Data Record sample image](/img/datasets/5f880006.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/PERSIANN-CDR); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: PERSIANN-CDR: Precipitation Estimation From Remotely Sensed Information Using Artificial Neural Networks-Climate Data Record
 
 ## What this dataset is
@@ -20,7 +26,7 @@ ISCCP B1 IR data, along with GPCP version 2.2.
 ## Coverage and time range
 
 - Coverage: Spatial: quasi-global; temporal: 1983 to present (daily); resolution: 27,830 m.
-- Time range: 1983-01-01 至 2026-07-31
+- Time range: 1983-01-01 to 2026-07-31
 
 ## Resolution and specifications
 
@@ -53,7 +59,7 @@ var dataset = ee.ImageCollection('NOAA/PERSIANN-CDR');
 
 - License: proprietary
 - Keywords: cdr, climate, geophysical, ncdc, noaa, persiann, precipitation, weather
-- 数据引用：Cite this dataset when used as a source: Sorooshian, Soroosh;
+- Citation: Cite this dataset when used as a source: Sorooshian, Soroosh;
 Hsu, Kuolin; Braithwaite, Dan; Ashouri, Hamed; and NOAA CDR Program
 (2014): NOAA Climate Data Record (CDR) of Precipitation Estimation
 from Remotely Sensed Information using Artificial Neural Networks
@@ -62,9 +68,9 @@ National Centers for Environmental Information. doi:
 [doi:10.7289/V51V5BWQ](https://doi.org/10.7289/V51V5BWQ)
 [access date].
 
-- DOI：10.7289/V51V5BWQ
+- DOI: 10.7289/V51V5BWQ
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

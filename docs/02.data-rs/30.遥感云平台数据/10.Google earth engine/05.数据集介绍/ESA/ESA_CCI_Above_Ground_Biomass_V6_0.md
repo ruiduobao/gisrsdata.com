@@ -16,6 +16,12 @@ tags:
 
 # ESA CCI 地上生物量（2007、2010、2015–2022，v6.0）
 
+<!-- imgpipe:hero -->
+![ESA CCI 地上生物量（2007、2010、2015–2022，v6.0） 示例图](/img/datasets/e9028b43.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/CCI/Above_Ground_Biomass/V6_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA CCI Above-Ground Biomass for 2007, 2010, 2015-2022 (v6.0)
 
 ## 这是什么数据

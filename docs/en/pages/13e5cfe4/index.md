@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global building height 2018 (P2023A)
 
+<!-- imgpipe:hero -->
+![GHSL: Global building height 2018 (P2023A) sample image](/img/datasets/13e5cfe4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_BUILT_H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global building height 2018 (P2023A)
 
 ## What this dataset is
@@ -28,7 +34,7 @@ Regional and Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 2018; resolution: 100 m.
-- Time range: 2018-01-01 至 2018-12-31
+- Time range: 2018-01-01 to 2018-12-31
 
 ## Resolution and specifications
 
@@ -61,9 +67,9 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_BUILT_H');
 
 - License: proprietary
 - Keywords: alos, building, built, built-environment, builtup, copernicus, dem, ghsl, height, jrc, population, sdg, sentinel2-derived, srtm, urban
-- DOI：10.2905/85005901-3A49-48DD-9D19-6261354F56FE
+- DOI: 10.2905/85005901-3A49-48DD-9D19-6261354F56FE
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

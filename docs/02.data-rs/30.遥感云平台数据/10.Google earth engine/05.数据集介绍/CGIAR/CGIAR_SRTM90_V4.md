@@ -18,6 +18,12 @@ tags:
 
 # SRTM 高程数据第 4 版（填洞版）
 
+<!-- imgpipe:hero -->
+![SRTM 高程数据第 4 版（填洞版） 示例图](/img/datasets/81d193ff.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CGIAR/SRTM90_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SRTM Digital Elevation Data Version 4
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # 全球油棕种植图 2019（已弃用）
 
+<!-- imgpipe:hero -->
+![全球油棕种植图 2019（已弃用） 示例图](/img/datasets/1dc500dd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（BIOPAMA/GlobalOilPalm/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Map of Oil Palm Plantations [deprecated]
 
 ## 这是什么数据

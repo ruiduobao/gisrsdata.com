@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MERIT DEM: Multi-Error-Removed Improved-Terrain DEM
 
+<!-- imgpipe:hero -->
+![MERIT DEM: Multi-Error-Removed Improved-Terrain DEM sample image](/img/datasets/7e86fdfa.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MERIT/DEM/v1_0_3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MERIT DEM: Multi-Error-Removed Improved-Terrain DEM
 
 ## What this dataset is
@@ -27,7 +33,7 @@ In addition to the above baseline dems, these products were used as supplementar
 ## Coverage and time range
 
 - Coverage: Coverage: global land; resolution: 3 arc-seconds (about 90 m).
-- Time range: 1987-01-01 至 2017-01-01
+- Time range: 1987-01-01 to 2017-01-01
 
 ## Resolution and specifications
 
@@ -66,14 +72,14 @@ var dataset = ee.Image('MERIT/DEM/v1_0_3');
 
 - License: ODbL-1.0
 - Keywords: dem, elevation, elevation-topography, merit, topography
-- 数据引用：Yamazaki D., D. Ikeshima, R. Tawatari, T. Yamaguchi, F. O'Loughlin, J.C. Neal,
+- Citation: Yamazaki D., D. Ikeshima, R. Tawatari, T. Yamaguchi, F. O'Loughlin, J.C. Neal,
 C.C. Sampson, S. Kanae & P.D. Bates. A high accuracy map of global
 terrain elevations.  Geophysical Research Letters, vol.44, pp.5844-5853, 2017.
 
 [doi:10.1002/2017GL072874](https://doi.org/10.1002/2017GL072874)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

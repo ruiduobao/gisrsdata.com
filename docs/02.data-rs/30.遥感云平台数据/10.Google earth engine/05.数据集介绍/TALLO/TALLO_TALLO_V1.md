@@ -20,6 +20,12 @@ tags:
 
 # Tallo：全球树木异速生长与冠层结构数据库 V1
 
+<!-- imgpipe:hero -->
+![Tallo：全球树木异速生长与冠层结构数据库 V1 示例图](/img/datasets/01461988.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TALLO/TALLO_V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Tallo: A Global Tree Allometry and Crown Architecture Database V1
 
 ## 这是什么数据

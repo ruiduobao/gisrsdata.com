@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GOES-16 MCMIPC Series ABI Level 2 Cloud and Moisture Imagery CONUS
 
+<!-- imgpipe:hero -->
+![GOES-16 MCMIPC Series ABI Level 2 Cloud and Moisture Imagery CONUS sample image](/img/datasets/22add1bd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/GOES/16/MCMIPC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GOES-16 MCMIPC Series ABI Level 2 Cloud and Moisture Imagery CONUS
 
 ## What this dataset is
@@ -31,7 +37,7 @@ channel with status updates.
 ## Coverage and time range
 
 - Coverage: Coverage: CONUS; time span: 2017 to 2025; resolution: 2,000 m.
-- Time range: 2017-07-10 至 2025-04-07
+- Time range: 2017-07-10 to 2025-04-07
 
 ## Resolution and specifications
 
@@ -95,11 +101,11 @@ var dataset = ee.ImageCollection('NOAA/GOES/16/MCMIPC');
 
 - License: proprietary
 - Keywords: abi, atmosphere, goes, goes-16, goes-east, goes-r, mcmip, nesdis, noaa, ospo, satellite-imagery, weather
-- 数据引用：Bah, Gunshor, Schmit, Generation of GOES-16 True Color Imagery without a
+- Citation: Bah, Gunshor, Schmit, Generation of GOES-16 True Color Imagery without a
 Green Band, 2018. [doi:10.1029/2018EA000379](https://doi.org/10.1029/2018EA000379)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

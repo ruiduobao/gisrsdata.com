@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap USDA 土壤分类大土类
 
+<!-- imgpipe:hero -->
+![OpenLandMap USDA 土壤分类大土类 示例图](/img/datasets/cea3aca8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_GRTGROUP_USDA-SOILTAX_C/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap USDA Soil Taxonomy Great Groups
 
 ## 这是什么数据

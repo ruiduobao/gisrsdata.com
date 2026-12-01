@@ -17,6 +17,12 @@ tags:
 
 # GLCF：Landsat 全球内陆水体
 
+<!-- imgpipe:hero -->
+![GLCF：Landsat 全球内陆水体 示例图](/img/datasets/500a347f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GLCF/GLS_WATER），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GLCF: Landsat Global Inland Water
 
 ## 这是什么数据

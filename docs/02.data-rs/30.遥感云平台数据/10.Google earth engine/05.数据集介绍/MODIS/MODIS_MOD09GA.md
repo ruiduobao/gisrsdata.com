@@ -19,6 +19,12 @@ tags:
 
 # MOD09GA.005 Terra 地表反射率日 L2G 全球 1 公里与 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MOD09GA.005 Terra 地表反射率日 L2G 全球 1 公里与 500 米 [已弃用] 示例图](/img/datasets/ce32901f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD09GA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09GA.005 Terra Surface Reflectance Daily L2G Global 1km and 500m [deprecated]
 
 ## 这是什么数据

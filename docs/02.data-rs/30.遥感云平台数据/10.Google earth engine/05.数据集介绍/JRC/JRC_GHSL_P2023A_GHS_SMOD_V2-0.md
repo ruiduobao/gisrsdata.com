@@ -16,6 +16,12 @@ tags:
 
 # GHSL：城市化程度 1975–2030 V2-0（P2023A）
 
+<!-- imgpipe:hero -->
+![GHSL：城市化程度 1975–2030 V2-0（P2023A） 示例图](/img/datasets/5396cca7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2023A/GHS_SMOD_V2-0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Degree of Urbanization 1975-2030 V2-0 (P2023A)
 
 ## 这是什么数据

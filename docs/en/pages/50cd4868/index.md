@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP15A2H: LAI/FPAR 8-Day L4 Global 500m SIN Grid
 
+<!-- imgpipe:hero -->
+![VNP15A2H: LAI/FPAR 8-Day L4 Global 500m SIN Grid sample image](/img/datasets/50cd4868.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/VNP15A2H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP15A2H: LAI/FPAR 8-Day L4 Global 500m SIN Grid
 
 ## What this dataset is
@@ -24,7 +30,7 @@ Observation System (EOS) mission.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 500 m.
-- Time range: 2012-01-17 至 2026-10-16
+- Time range: 2012-01-17 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -66,12 +72,12 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/VNP15A2H');
 
 - License: proprietary
 - Keywords: land, nasa, noaa, surface, vegetation-indices, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP15A2H.002
+- DOI: 10.5067/VIIRS/VNP15A2H.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

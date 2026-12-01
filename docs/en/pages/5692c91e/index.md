@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global Human Settlement Layers, Built-Up Grid 1975-1990-2000-2015 (P2016) [deprecated]
 
+<!-- imgpipe:hero -->
+![GHSL: Global Human Settlement Layers, Built-Up Grid 1975-1990-2000-2015 (P2016) [deprecated] sample image](/img/datasets/5692c91e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2016/BUILT_LDSMT_GLOBE_V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global Human Settlement Layers, Built-Up Grid 1975-1990-2000-2015 (P2016) [deprecated]
 
 ## What this dataset is
@@ -35,7 +41,7 @@ the planet.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: epochs 1975, 1990, 2000 and 2014; resolution: 38 m.
-- Time range: 1975-01-01 至 2014-12-31
+- Time range: 1975-01-01 to 2014-12-31
 
 ## Resolution and specifications
 
@@ -70,14 +76,14 @@ var dataset = ee.Image('JRC/GHSL/P2016/BUILT_LDSMT_GLOBE_V1');
 
 - License: proprietary
 - Keywords: built, builtup, jrc, landsat-derived, population
-- 数据引用：Pesaresi, Martino; Ehrilch, Daniele; Florczyk, Aneta J.; Freire,
+- Citation: Pesaresi, Martino; Ehrilch, Daniele; Florczyk, Aneta J.; Freire,
 Sergio; Julea, Andreea; Kemper, Thomas; Soille, Pierre; Syrris, Vasileios
 (2015): GHS built-up grid, derived from Landsat, multitemporal (1975, 1990,
 2000, 2014). European Commission, Joint Research Centre (JRC) [Dataset]
 [PID: https://data.europa.eu/89h/jrc-ghsl-ghs_built_ldsmt_globe_r2015b](https://data.europa.eu/89h/jrc-ghsl-ghs_built_ldsmt_globe_r2015b)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

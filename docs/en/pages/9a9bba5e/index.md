@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 5 TM Collection 2 Tier 2 Raw Scenes
 
+<!-- imgpipe:hero -->
+![USGS Landsat 5 TM Collection 2 Tier 2 Raw Scenes sample image](/img/datasets/9a9bba5e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LT05/C02/T2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 5 TM Collection 2 Tier 2 Raw Scenes
 
 ## What this dataset is
@@ -22,7 +28,7 @@ docs](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collections)
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1984 to 2001; resolution: 30 m (thermal 60 m).
-- Time range: 1984-03-06 至 2001-02-06
+- Time range: 1984-03-06 to 2001-02-06
 
 ## Resolution and specifications
 
@@ -66,7 +72,7 @@ var dataset = ee.ImageCollection('LANDSAT/LT05/C02/T2');
 
 - License: PDDL-1.0
 - Keywords: c2, global, l5, landsat, lt5, radiance, satellite-imagery, t2, tier2, tm, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

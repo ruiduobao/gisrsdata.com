@@ -15,6 +15,12 @@ tags:
 
 # 全球局地气候区地图v1 [已弃用]
 
+<!-- imgpipe:hero -->
+![全球局地气候区地图v1 [已弃用] 示例图](/img/datasets/e08624ce.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（RUB/RUBCLIM/LCZ/global_lcz_map/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global map of Local Climate Zones, v1 [deprecated]
 
 ## 这是什么数据

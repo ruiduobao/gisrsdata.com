@@ -19,6 +19,12 @@ tags:
 
 # VNP09H1：VIIRS 地表反射率 8 天三级全球 500 米
 
+<!-- imgpipe:hero -->
+![VNP09H1：VIIRS 地表反射率 8 天三级全球 500 米 示例图](/img/datasets/862913cc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP09H1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP09H1: VIIRS Surface Reflectance 8-Day L3 Global 500m
 
 ## 这是什么数据

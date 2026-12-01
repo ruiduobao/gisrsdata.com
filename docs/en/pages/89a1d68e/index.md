@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP46A1: VIIRS Daily Gridded Day Night Band 500m Linear Lat Lon Grid Night
 
+<!-- imgpipe:hero -->
+![VNP46A1: VIIRS Daily Gridded Day Night Band 500m Linear Lat Lon Grid Night sample image](/img/datasets/89a1d68e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP46A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP46A1: VIIRS Daily Gridded Day Night Band 500m Linear Lat Lon Grid Night
 
 ## What this dataset is
@@ -32,7 +38,7 @@ VIIRS moderate-resolution bands M10, M11, M12, M13, M15, M16, and DNB.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2012 to 2025 (daily); resolution: 500 m.
-- Time range: 2012-01-19 至 2025-01-02
+- Time range: 2012-01-19 to 2025-01-02
 
 ## Resolution and specifications
 
@@ -93,10 +99,10 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP46A1');
 
 - License: proprietary
 - Keywords: daily, dnb, nasa, noaa, population, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
-- DOI：10.5067/VIIRS/VNP46A1.001
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- DOI: 10.5067/VIIRS/VNP46A1.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

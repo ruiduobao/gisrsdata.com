@@ -23,6 +23,12 @@ tags:
 
 # GOES-18 MCMIPM 系列 ABI 二级云与水分影像中尺度
 
+<!-- imgpipe:hero -->
+![GOES-18 MCMIPM 系列 ABI 二级云与水分影像中尺度 示例图](/img/datasets/a0d8dbc6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GOES/18/MCMIPM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GOES-18 MCMIPM Series ABI Level 2 Cloud and Moisture Imagery Mesoscale
 
 ## 这是什么数据

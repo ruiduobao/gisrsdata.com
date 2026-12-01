@@ -19,6 +19,12 @@ tags:
 
 # CSP 全球人类改造指数（gHM）
 
+<!-- imgpipe:hero -->
+![CSP 全球人类改造指数（gHM） 示例图](/img/datasets/1227f44f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/HM/GlobalHumanModification），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CSP gHM: Global Human Modification
 
 ## 这是什么数据

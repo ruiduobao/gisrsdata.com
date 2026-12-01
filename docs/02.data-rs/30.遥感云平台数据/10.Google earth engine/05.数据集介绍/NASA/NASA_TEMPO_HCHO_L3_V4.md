@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网 HCHO 垂直柱 V04
 
+<!-- imgpipe:hero -->
+![TEMPO 格网 HCHO 垂直柱 V04 示例图](/img/datasets/8d56a30a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/HCHO_L3_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded HCHO vertical columns V04
 
 ## 这是什么数据

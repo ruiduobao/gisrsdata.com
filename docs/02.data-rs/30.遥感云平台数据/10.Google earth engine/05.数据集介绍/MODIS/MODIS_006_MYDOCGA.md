@@ -22,6 +22,12 @@ tags:
 
 # MYDOCGA.006 Aqua 海洋反射率日产品全球 1 公里
 
+<!-- imgpipe:hero -->
+![MYDOCGA.006 Aqua 海洋反射率日产品全球 1 公里 示例图](/img/datasets/8cb2175e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MYDOCGA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYDOCGA.006 Aqua Ocean Reflectance Daily Global 1km
 
 ## 这是什么数据

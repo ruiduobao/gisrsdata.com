@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # LUCAS THLOC (Points with attributes, 2022) V1
 
+<!-- imgpipe:hero -->
+![LUCAS THLOC (Points with attributes, 2022) V1 sample image](/img/datasets/99e20fc7.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/LUCAS/THLOC/V1/2022); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: LUCAS THLOC (Points with attributes, 2022) V1
 
 ## What this dataset is
@@ -28,7 +34,7 @@ please see Citations.
 ## Coverage and time range
 
 - Coverage: Coverage: the whole EU territory; time: 2022; type: vector/table data.
-- Time range: 2022-01-01 至 2022-12-31
+- Time range: 2022-01-01 to 2022-12-31
 
 ## Resolution and specifications
 
@@ -139,13 +145,13 @@ var dataset = ee.FeatureCollection('JRC/LUCAS/THLOC/V1/2022');
 
 - License: CC-BY-4.0
 - Keywords: eu, jrc, landcover, landuse, landuse-landcover, lucas, table
-- 数据引用：Ghassemi, B., Izquierdo-Verdiguier, E., Verhegghen, A. et al.
+- Citation: Ghassemi, B., Izquierdo-Verdiguier, E., Verhegghen, A. et al.
 European Union crop map 2022: Earth observation’s 10-meter dive into
 Europe's crop tapestry. Sci Data 11, 1048 (2024).
 [doi:10.1038/s41597-024-03884-y](https://doi.org/10.1038/s41597-024-03884-y)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

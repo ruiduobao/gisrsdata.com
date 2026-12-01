@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRACE Monthly Mass Grids Release 06 Version 04 - Ocean
 
+<!-- imgpipe:hero -->
+![GRACE Monthly Mass Grids Release 06 Version 04 - Ocean sample image](/img/datasets/de20d64c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GRACE/MASS_GRIDS_V04/OCEAN); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRACE Monthly Mass Grids Release 06 Version 04 - Ocean
 
 ## What this dataset is
@@ -46,7 +52,7 @@ for more details.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2017; resolution: 111,320 m.
-- Time range: 2002-04-04 至 2017-10-25
+- Time range: 2002-04-04 to 2017-10-25
 
 ## Resolution and specifications
 
@@ -84,12 +90,12 @@ var dataset = ee.ImageCollection('NASA/GRACE/MASS_GRIDS_V04/OCEAN');
 
 - License: proprietary
 - Keywords: crs, gfz, grace, gravity, jpl, mass, nasa, oceans, tellus, water
-- 数据引用：D.P. Chambers. 2012. GRACE MONTHLY OCEAN MASS GRIDS NETCDF
+- Citation: D.P. Chambers. 2012. GRACE MONTHLY OCEAN MASS GRIDS NETCDF
 RELEASE 6.0. Ver. 4.0. PO.DAAC, CA, USA. Dataset accessed
 [YYYY-MM-DD] at [https://doi.org/10.5067/TEOCN-3AC64](https://doi.org/10.5067/TEOCN-3AC64).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

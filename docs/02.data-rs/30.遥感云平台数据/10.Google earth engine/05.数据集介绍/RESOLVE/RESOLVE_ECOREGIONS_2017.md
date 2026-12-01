@@ -20,6 +20,12 @@ tags:
 
 # RESOLVE 生态区 2017
 
+<!-- imgpipe:hero -->
+![RESOLVE 生态区 2017 示例图](/img/datasets/ff7bd76a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（RESOLVE/ECOREGIONS/2017），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：RESOLVE Ecoregions 2017
 
 ## 这是什么数据

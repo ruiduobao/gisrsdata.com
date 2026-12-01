@@ -19,6 +19,12 @@ tags:
 
 # MOD14A1.006 Terra 热异常与火日产品全球 1 公里（已弃用）
 
+<!-- imgpipe:hero -->
+![MOD14A1.006 Terra 热异常与火日产品全球 1 公里（已弃用） 示例图](/img/datasets/90a353e5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD14A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD14A1.006: Terra Thermal Anomalies & Fire Daily Global 1km [deprecated]
 
 ## 这是什么数据

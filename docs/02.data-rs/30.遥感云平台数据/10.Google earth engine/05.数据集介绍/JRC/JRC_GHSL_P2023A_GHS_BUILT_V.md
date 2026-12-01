@@ -23,6 +23,12 @@ tags:
 
 # GHSL：全球建筑体积 1975–2030（P2023A）
 
+<!-- imgpipe:hero -->
+![GHSL：全球建筑体积 1975–2030（P2023A） 示例图](/img/datasets/a37f30e2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2023A/GHS_BUILT_V），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global building volume 1975-2030 (P2023A)
 
 ## 这是什么数据

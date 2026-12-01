@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FORMA Global Forest Watch Deforestation Alerts, 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![FORMA Global Forest Watch Deforestation Alerts, 500m [deprecated] sample image](/img/datasets/19a66aef.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FORMA/FORMA_500m); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FORMA Global Forest Watch Deforestation Alerts, 500m [deprecated]
 
 ## What this dataset is
@@ -26,7 +32,7 @@ January 2006.
 ## Coverage and time range
 
 - Coverage: Global humid tropical forests
-- Time range: 2006-01-01 至 2015-06-10
+- Time range: 2006-01-01 to 2015-06-10
 
 ## Resolution and specifications
 
@@ -59,12 +65,12 @@ var dataset = ee.Image('FORMA/FORMA_500m');
 
 - License: proprietary
 - Keywords: alerts, deforestation, fire, forest, forma, geophysical, gfw, modis, nasa, wri
-- 数据引用：Hammer, Dan, Robin Kraft, and David Wheeler. 2013. FORMA Alerts. World
+- Citation: Hammer, Dan, Robin Kraft, and David Wheeler. 2013. FORMA Alerts. World
 Resources Institute and Center for Global Development.
 [www.globalforestwatch.org](www.globalforestwatch.org).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

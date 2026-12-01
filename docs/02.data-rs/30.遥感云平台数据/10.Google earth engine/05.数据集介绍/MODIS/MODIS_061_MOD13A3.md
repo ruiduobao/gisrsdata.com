@@ -21,6 +21,12 @@ tags:
 
 # MOD13A3.061 植被指数月 L3 全球 1 公里 SIN 格网
 
+<!-- imgpipe:hero -->
+![MOD13A3.061 植被指数月 L3 全球 1 公里 SIN 格网 示例图](/img/datasets/9a6615e4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD13A3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD13A3.061 Vegetation Indices Monthly L3 Global 1 km SIN Grid
 
 ## 这是什么数据

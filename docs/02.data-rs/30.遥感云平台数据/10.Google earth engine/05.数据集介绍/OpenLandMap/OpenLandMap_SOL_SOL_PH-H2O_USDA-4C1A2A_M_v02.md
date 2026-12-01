@@ -16,6 +16,12 @@ tags:
 
 # OpenLandMap 土壤 pH（H2O）
 
+<!-- imgpipe:hero -->
+![OpenLandMap 土壤 pH（H2O） 示例图](/img/datasets/781eee94.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_PH-H2O_USDA-4C1A2A_M/v02），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Soil pH in H2O
 
 ## 这是什么数据

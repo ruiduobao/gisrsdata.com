@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m V002
 
+<!-- imgpipe:hero -->
+![ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m V002 sample image](/img/datasets/f726b0e6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/ECOSTRESS/L2T_LSTE/V2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m V002
 
 ## What this dataset is
@@ -19,7 +25,7 @@ energy balance and water stress.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2018 to 2026; resolution: 70 m.
-- Time range: 2018-07-09 至 2026-11-01
+- Time range: 2018-07-09 to 2026-11-01
 
 ## Resolution and specifications
 
@@ -63,13 +69,13 @@ var dataset = ee.ImageCollection('NASA/ECOSTRESS/L2T_LSTE/V2');
 
 - License: proprietary
 - Keywords: ecostress, emissivity, land, lst, plant-productivity, temperature
-- 数据引用：Hook, Simon, et al. ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m
+- Citation: Hook, Simon, et al. ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m
 v002. NASA Land Processes Distributed Active Archive Center, 2023,
 doi:[10.5067/ECOSTRESS/ECO_L2T_LSTE.002](https://doi.org/10.5067/ECOSTRESS/ECO_L2T_LSTE.002)
 
-- DOI：10.5067/ECOSTRESS/ECO_L2T_LSTE.002
+- DOI: 10.5067/ECOSTRESS/ECO_L2T_LSTE.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

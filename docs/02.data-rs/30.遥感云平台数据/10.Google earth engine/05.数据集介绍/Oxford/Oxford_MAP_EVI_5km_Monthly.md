@@ -16,6 +16,12 @@ tags:
 
 # 牛津 MAP EVI：疟疾地图项目间隙填充增强植被指数 [已弃用]
 
+<!-- imgpipe:hero -->
+![牛津 MAP EVI：疟疾地图项目间隙填充增强植被指数 [已弃用] 示例图](/img/datasets/c7bdaa5d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/EVI_5km_Monthly），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Oxford MAP EVI: Malaria Atlas Project Gap-Filled Enhanced Vegetation Index [deprecated]
 
 ## 这是什么数据

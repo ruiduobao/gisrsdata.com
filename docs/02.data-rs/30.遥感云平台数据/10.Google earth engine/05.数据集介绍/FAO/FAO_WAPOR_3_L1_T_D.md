@@ -17,6 +17,12 @@ tags:
 
 # WaPOR 旬蒸腾 3.0
 
+<!-- imgpipe:hero -->
+![WaPOR 旬蒸腾 3.0 示例图](/img/datasets/045f3fcc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/WAPOR/3/L1_T_D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：WAPOR Dekadal Transpiration 3.0
 
 ## 这是什么数据

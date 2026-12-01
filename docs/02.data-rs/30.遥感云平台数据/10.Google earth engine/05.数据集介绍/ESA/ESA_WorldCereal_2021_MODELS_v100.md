@@ -20,6 +20,12 @@ tags:
 
 # ESA WorldCereal 10 米 v100
 
+<!-- imgpipe:hero -->
+![ESA WorldCereal 10 米 v100 示例图](/img/datasets/76b102d2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/WorldCereal/2021/MODELS/v100），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA WorldCereal 10 m v100
 
 ## 这是什么数据

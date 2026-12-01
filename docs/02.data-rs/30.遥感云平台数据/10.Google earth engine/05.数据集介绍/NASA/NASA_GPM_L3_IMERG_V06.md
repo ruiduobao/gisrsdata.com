@@ -20,6 +20,12 @@ tags:
 
 # GPM：全球降水测量（GPM）版本 06 [已弃用]
 
+<!-- imgpipe:hero -->
+![GPM：全球降水测量（GPM）版本 06 [已弃用] 示例图](/img/datasets/427935f4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GPM_L3/IMERG_V06），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPM: Global Precipitation Measurement (GPM) Release 06 [deprecated]
 
 ## 这是什么数据

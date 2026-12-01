@@ -20,6 +20,12 @@ tags:
 
 # NASADEM：NASA 30 米数字高程模型
 
+<!-- imgpipe:hero -->
+![NASADEM：NASA 30 米数字高程模型 示例图](/img/datasets/f9ac1729.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/NASADEM_HGT/001），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NASADEM: NASA 30m Digital Elevation Model
 
 ## 这是什么数据

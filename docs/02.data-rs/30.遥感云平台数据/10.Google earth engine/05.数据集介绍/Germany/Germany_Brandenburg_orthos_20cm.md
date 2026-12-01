@@ -15,6 +15,12 @@ tags:
 
 # 德国勃兰登堡 RGBN 正射影像 20 厘米
 
+<!-- imgpipe:hero -->
+![德国勃兰登堡 RGBN 正射影像 20 厘米 示例图](/img/datasets/d15dcdc4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Germany/Brandenburg/orthos/20cm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Brandenburg (Germany) RGBN orthophotos 20 cm
 
 ## 这是什么数据

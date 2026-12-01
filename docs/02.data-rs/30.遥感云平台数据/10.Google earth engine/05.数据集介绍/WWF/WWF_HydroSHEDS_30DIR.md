@@ -1,5 +1,5 @@
 ---
-title: "WWF HydroSHEDS Drainage Direction, 30 Arc-Seconds"
+title: "WWF HydroSHEDS 排水方向，30 角秒"
 date: 2026-11-03 12:00:00
 permalink: /pages/0316ee5d/
 categories:
@@ -20,70 +20,85 @@ tags:
   - "wwf"
 ---
 
-# WWF HydroSHEDS Drainage Direction, 30 Arc-Seconds
+# WWF HydroSHEDS 排水方向，30 角秒
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![WWF HydroSHEDS 排水方向，30 角秒 示例图](/img/datasets/0316ee5d.jpg)
 
-HydroSHEDS is a mapping product that provides hydrographic
-information for regional and global-scale applications in a consistent
-format. It offers a suite of geo-referenced datasets (vector and
-raster) at various scales, including river networks, watershed
-boundaries, drainage directions, and flow accumulations. HydroSHEDS
-is based on elevation data obtained in 2000 by NASA's Shuttle Radar
-Topography Mission (SRTM).
+*示例图来源：Google Earth Engine 官方数据目录（WWF/HydroSHEDS/30DIR），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-This drainage direction dataset defines the direction
-of flow from each cell in the conditioned DEM to its steepest
-down-slope neighbor. Values of drainage direction vary from 1
-to 128. All final outlet cells to the ocean are flagged with
-a value of 0. All cells that mark the lowest point of an endorheic
-basin (inland sink) are flagged with a value of -1. The drainage
-direction values follow the convention adopted by ESRI's flow
-direction implementation: 1=E, 2=SE, 4=S, 8=SW, 16=W, 32=NW,
-64=N, 128=NE. \
-\
- This dataset is at 30 arc-second resolution.
-The datasets available at 30 arc-seconds are the Hydrologically
-Conditioned DEM, Drainage (Flow) Direction, and Flow Accumulation.
+英文原名：WWF HydroSHEDS Drainage Direction, 30 Arc-Seconds
 
-Note that the quality of the HydroSHEDS data is significantly lower for regions above
-60 degrees northern latitude as there is no underlying SRTM elevation data available
-and thus a coarser-resolution DEM was (HYDRO1k provided by USGS).
+## 这是什么数据
 
-HydroSHEDS was developed by the World Wildlife Fund (WWF)
-Conservation Science Program in partnership with the U.S. Geological
-Survey, the International Centre for Tropical Agriculture, The
-Nature Conservancy, and the Center for Environmental Systems Research
-of the University of Kassel, Germany.
+HydroSHEDS 是一个制图产品，以一致格式为区域与全球尺度应用提供水文地理信息。它提供各种尺度的地理参考数据集套件（矢量与栅格），包括河流网络、流域边界、排水方向与汇流累积。HydroSHEDS 基于 NASA 航天飞机雷达地形测绘任务（SRTM）于 2000 年获得的高程数据。
 
-## 基本信息
+此排水方向数据集定义了条件 DEM 中每个像元流向其最陡下坡邻居的方向。排水方向值从 1 到 128 变化。所有流入海洋的最终出口像元标记为值 0。所有标记内流流域（内陆汇）最低点的像元标记为值 −1。排水方向值遵循 ESRI 流向实现采用的约定：1=E，2=SE，4=S，8=SW，16=W，32=NW，64=N，128=NE。此数据集为 30 角秒分辨率。30 角秒可用的数据集有水文条件 DEM、排水（流）方向与汇流累积。
 
-- 数据集编号（Earth Engine ID）：`WWF/HydroSHEDS/30DIR`
-- 数据类型：影像（Image）
-- 提供方：WWF、Google Earth Engine
+注意，北纬 60 度以北地区的 HydroSHEDS 数据质量显著较低，因为没有可用的基础 SRTM 高程数据，因此使用了较粗分辨率的 DEM（USGS 提供的 HYDRO1k；原文句子残缺）。
+
+HydroSHEDS 由世界自然基金会（WWF）保护科学计划与美国地质调查局、国际热带农业中心、大自然保护协会与德国卡塞尔大学环境系统研究中心合作开发。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2000 年；分辨率：927.67 米（30 角秒）。
 - 时间范围：2000-02-11 至 2000-02-22
-- 空间分辨率：927.67 米
-- 许可：proprietary
-- 关键词：direction, drainage, flow, geophysical, hydrography, hydrology, hydrosheds, srtm, surface-ground-water, water, wwf
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 927.67 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| b1 | Drainage direction possible values: 1=E, 2=SE, 4=S, 8=SW, 16=W, 32=NW, 64=N, 128=NE; final outlet cells to the ocean are flagged with a value of 0 and cells that mark the lowest point of an endorheic basin (inland sink) are flagged with a value of 255 (original value of -1)  | 927.67 |  |
+| b1 | 排水方向可能值：1=E，2=SE，4=S，8=SW，16=W，32=NW，64=N，128=NE；流入海洋的最终出口像元标记为值 0，标记内流流域（内陆汇）最低点的像元标记为值 255（原值 −1） | 927.67 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全球水文分析与流域划定。
+- 推导排水方向与汇流累积。
+- 为水文模型提供 DEM 与流域数据。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('WWF/HydroSHEDS/30DIR');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`WWF/HydroSHEDS/30DIR`
+- 提供方：WWF、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroSHEDS_30DIR
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：direction, drainage, flow, geophysical, hydrography, hydrology, hydrosheds, srtm, surface-ground-water, water, wwf
 - 数据引用：Lehner, B., Verdin, K., Jarvis, A. (2008): New global hydrography
 derived from spaceborne elevation data. Eos, Transactions, AGU,
 89(10): 93-94.
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 精确空间范围：经度 -180° 至 180°，纬度 -67.3° 至 62°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：2000-02-11 至 2000-02-22。〔来源：STAC extent.temporal.interval〕
+- 原生地面采样距离（GSD）：927.67 米（与金字塔名义像元大小口径可能不同，引用分辨率时请注明）。〔来源：STAC summaries.gsd〕
+- 官方推荐可视化参数：Drainage Direction（波段 b1，拉伸 1 – 128，调色板 12 色）。〔来源：STAC summaries.gee:visualizations〕
+- 使用条款原文：HydroSHEDS data are free for non-commercial and commercial use. For more information, please refer to the [License Agreement](https://www.hydrosheds.org/page/license).（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：gee:status = ready。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：WWF（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/WWF/WWF_HydroSHEDS_30DIR.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [WWF HydroSHEDS Basins Level 1](/pages/013cb671/)
+- [WWF HydroSHEDS Basins Level 10](/pages/bc06f139/)
+- [WWF HydroSHEDS Basins Level 11](/pages/21372992/)
+- [WWF HydroSHEDS Basins Level 12](/pages/ab1057dc/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

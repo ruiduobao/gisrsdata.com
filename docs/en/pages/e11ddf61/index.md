@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 7 Level 2, Collection 2, Tier 1
 
+<!-- imgpipe:hero -->
+![USGS Landsat 7 Level 2, Collection 2, Tier 1 sample image](/img/datasets/e11ddf61.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LE07/C02/T1_L2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 7 Level 2, Collection 2, Tier 1
 
 ## What this dataset is
@@ -76,7 +82,7 @@ Note that [Landsat 7's orbit has been drifting to an earlier acquisition time si
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1999 to 2024; resolution: 30 m.
-- Time range: 1999-05-28 至 2024-01-19
+- Time range: 1999-05-28 to 2024-01-19
 
 ## Resolution and specifications
 
@@ -127,7 +133,7 @@ var dataset = ee.ImageCollection('LANDSAT/LE07/C02/T1_L2');
 
 - License: proprietary
 - Keywords: cfmask, cloud, etm, fmask, global, landsat, lasrc, le07, lst, reflectance, satellite-imagery, sr, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

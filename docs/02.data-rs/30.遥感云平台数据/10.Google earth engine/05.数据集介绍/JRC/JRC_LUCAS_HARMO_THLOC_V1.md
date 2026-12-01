@@ -18,6 +18,12 @@ tags:
 
 # LUCAS 协调化（理论位置，2006–2018）V1
 
+<!-- imgpipe:hero -->
+![LUCAS 协调化（理论位置，2006–2018）V1 示例图](/img/datasets/10c9281e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/LUCAS_HARMO/THLOC/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LUCAS Harmonized (Theoretical Location, 2006-2018) V1
 
 ## 这是什么数据

@@ -23,6 +23,12 @@ tags:
 
 # 哨兵-5P 离线甲醛（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 离线甲醛（L3） 示例图](/img/datasets/44d5d575.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/OFFL/L3_HCHO），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P OFFL HCHO: Offline Formaldehyde
 
 ## 这是什么数据

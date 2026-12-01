@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Degree of Urbanization 1975-2030 (P2023A) [deprecated]
 
+<!-- imgpipe:hero -->
+![GHSL: Degree of Urbanization 1975-2030 (P2023A) [deprecated] sample image](/img/datasets/a1a2ee0c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_SMOD); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Degree of Urbanization 1975-2030 (P2023A) [deprecated]
 
 ## What this dataset is
@@ -35,7 +41,7 @@ Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 1975 to 2030 (5-year intervals); resolution: 1,000 m.
-- Time range: 1975-01-01 至 2030-12-31
+- Time range: 1975-01-01 to 2030-12-31
 
 ## Resolution and specifications
 
@@ -68,16 +74,16 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_SMOD');
 
 - License: proprietary
 - Keywords: ghsl, jrc, population, sdg, settlement, smod, urban-gradient
-- 数据引用：Schiavina, Marcello; Melchiorri, Michele; Pesaresi, Martino (2023): 
+- Citation: Schiavina, Marcello; Melchiorri, Michele; Pesaresi, Martino (2023): 
 GHS-SMOD R2023A - GHS settlement layers, application of the Degree of
 Urbanisation methodology (stage I) to GHS-POP R2023A and GHS-BUILT-S R2023A,
 multitemporal (1975-2030). European Commission, Joint Research Centre (JRC)
 [PID: http://data.europa.eu/89h/a0df7a6f-49de-46ea-9bde-563437a6e2ba](http://data.europa.eu/89h/a0df7a6f-49de-46ea-9bde-563437a6e2ba)
 [doi:10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA](https://doi.org/10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA)
 
-- DOI：10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA
+- DOI: 10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

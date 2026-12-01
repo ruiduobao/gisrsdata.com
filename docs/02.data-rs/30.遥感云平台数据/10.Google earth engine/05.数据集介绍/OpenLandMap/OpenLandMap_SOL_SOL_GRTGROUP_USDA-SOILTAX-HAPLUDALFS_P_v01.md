@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 预测的 Hapludalfs 概率
 
+<!-- imgpipe:hero -->
+![OpenLandMap 预测的 Hapludalfs 概率 示例图](/img/datasets/ef97e31c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_GRTGROUP_USDA-SOILTAX-HAPLUDALFS_P/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Predicted Hapludalfs Probability
 
 ## 这是什么数据

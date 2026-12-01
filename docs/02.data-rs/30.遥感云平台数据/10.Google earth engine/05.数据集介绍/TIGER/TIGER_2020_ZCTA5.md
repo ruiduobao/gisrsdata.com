@@ -18,6 +18,12 @@ tags:
 
 # TIGER：美国人口普查 5 位邮编制表区 2020
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查 5 位邮编制表区 2020 示例图](/img/datasets/c4396997.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2020/ZCTA5），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census 5-digit ZIP Code Tabulation Areas 2020
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # MODIS Terra 每日 NDVI [已弃用]
 
+<!-- imgpipe:hero -->
+![MODIS Terra 每日 NDVI [已弃用] 示例图](/img/datasets/e8b5565a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD09GA_NDVI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Terra Daily NDVI [deprecated]
 
 ## 这是什么数据

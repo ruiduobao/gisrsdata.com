@@ -16,6 +16,12 @@ tags:
 
 # iSDAsoil 有机碳
 
+<!-- imgpipe:hero -->
+![iSDAsoil 有机碳 示例图](/img/datasets/82f2ef6d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/carbon_organic），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Organic Carbon
 
 ## 这是什么数据

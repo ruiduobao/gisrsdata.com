@@ -17,6 +17,12 @@ tags:
 
 # GEOS-CF fcst htf v1：戈达德地球观测系统成分预报
 
+<!-- imgpipe:hero -->
+![GEOS-CF fcst htf v1：戈达德地球观测系统成分预报 示例图](/img/datasets/657fd24d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GEOS-CF/v1/fcst/htf），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEOS-CF fcst htf v1: Goddard Earth Observing System Composition Forecast
 
 ## 这是什么数据

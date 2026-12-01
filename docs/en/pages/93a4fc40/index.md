@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MCD19A2.061: Terra & Aqua MAIAC Land Aerosol Optical Depth Daily 1km
 
+<!-- imgpipe:hero -->
+![MCD19A2.061: Terra & Aqua MAIAC Land Aerosol Optical Depth Daily 1km sample image](/img/datasets/93a4fc40.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MCD19A2_GRANULES); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MCD19A2.061: Terra & Aqua MAIAC Land Aerosol Optical Depth Daily 1km
 
 ## What this dataset is
@@ -20,7 +26,7 @@ for the full mission is expected to continue through summer 2023.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 1 km.
-- Time range: 2000-02-24 至 2026-10-31
+- Time range: 2000-02-24 to 2026-10-31
 
 ## Resolution and specifications
 
@@ -65,12 +71,12 @@ var dataset = ee.ImageCollection('MODIS/061/MCD19A2_GRANULES');
 
 - License: proprietary
 - Keywords: aerosol, aod, aqua, atmosphere, daily, global, maiac, mcd19a2, modis, nasa, terra, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MCD19A2.061
+- DOI: 10.5067/MODIS/MCD19A2.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

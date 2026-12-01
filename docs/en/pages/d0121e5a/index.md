@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # International Best Track Archive for Climate Stewardship Project
 
+<!-- imgpipe:hero -->
+![International Best Track Archive for Climate Stewardship Project sample image](/img/datasets/d0121e5a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/IBTrACS/v4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: International Best Track Archive for Climate Stewardship Project
 
 ## What this dataset is
@@ -23,7 +29,7 @@ South Indian, South Pacific, and the West Pacific.
 ## Coverage and time range
 
 - Coverage: Spatial: the seven global ocean basins; temporal: 1842 to 2024 (mostly 3-hourly); type: vector/table, no fixed resolution.
-- Time range: 1842-10-25 至 2024-05-19
+- Time range: 1842-10-25 to 2024-05-19
 
 ## Resolution and specifications
 
@@ -134,7 +140,7 @@ var dataset = ee.FeatureCollection('NOAA/IBTrACS/v4');
 
 - License: proprietary
 - Keywords: climate, hurricane, noaa, table, weather, weather-and-climate
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -22,6 +22,12 @@ tags:
 
 # MCD19A1.061 陆地表面 BRF 日 L2G 全球 500 米与 1 公里
 
+<!-- imgpipe:hero -->
+![MCD19A1.061 陆地表面 BRF 日 L2G 全球 500 米与 1 公里 示例图](/img/datasets/18647d64.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD19A1_GRANULES），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD19A1.061: Land Surface BRF Daily L2G Global 500m and 1km
 
 ## 这是什么数据

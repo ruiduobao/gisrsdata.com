@@ -19,6 +19,12 @@ tags:
 
 # ETOPO1：全球 1 弧分高程
 
+<!-- imgpipe:hero -->
+![ETOPO1：全球 1 弧分高程 示例图](/img/datasets/52780435.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/NGDC/ETOPO1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ETOPO1: Global 1 Arc-Minute Elevation
 
 ## 这是什么数据

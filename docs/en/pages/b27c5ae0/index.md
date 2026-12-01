@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD09A1.005 Surface Reflectance 8-Day L3 Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MYD09A1.005 Surface Reflectance 8-Day L3 Global 500m [deprecated] sample image](/img/datasets/b27c5ae0.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MYD09A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD09A1.005 Surface Reflectance 8-Day L3 Global 500m [deprecated]
 
 ## What this dataset is
@@ -30,7 +36,7 @@ Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2017; resolution: 500 m.
-- Time range: 2002-07-04 至 2017-03-22
+- Time range: 2002-07-04 to 2017-03-22
 
 ## Resolution and specifications
 
@@ -75,7 +81,7 @@ var dataset = ee.ImageCollection('MODIS/MYD09A1');
 
 - License: proprietary
 - Keywords: 8-day, aqua, global, modis, myd09a1, satellite-imagery, surface-reflectance
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

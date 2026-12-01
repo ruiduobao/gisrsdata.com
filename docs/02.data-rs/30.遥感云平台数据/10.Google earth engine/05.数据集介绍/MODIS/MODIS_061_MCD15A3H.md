@@ -21,6 +21,12 @@ tags:
 
 # MCD15A3H.061 MODIS 叶面积指数/FPAR 4 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MCD15A3H.061 MODIS 叶面积指数/FPAR 4 天全球 500 米 示例图](/img/datasets/4b457845.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD15A3H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD15A3H.061 MODIS Leaf Area Index/FPAR 4-Day Global 500m
 
 ## 这是什么数据

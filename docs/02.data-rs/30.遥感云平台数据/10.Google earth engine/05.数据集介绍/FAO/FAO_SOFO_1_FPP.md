@@ -18,6 +18,12 @@ tags:
 
 # 森林邻近人口（FPP）1.0
 
+<!-- imgpipe:hero -->
+![森林邻近人口（FPP）1.0 示例图](/img/datasets/7f9ed16d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/SOFO/1/FPP），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Forest proximate people (FPP) 1.0
 
 ## 这是什么数据

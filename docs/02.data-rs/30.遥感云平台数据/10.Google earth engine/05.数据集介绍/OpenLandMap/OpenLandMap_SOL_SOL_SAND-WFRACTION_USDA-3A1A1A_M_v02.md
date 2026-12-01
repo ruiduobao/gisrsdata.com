@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 砂粒含量
 
+<!-- imgpipe:hero -->
+![OpenLandMap 砂粒含量 示例图](/img/datasets/9cc6623a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_SAND-WFRACTION_USDA-3A1A1A_M/v02），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Sand Content
 
 ## 这是什么数据

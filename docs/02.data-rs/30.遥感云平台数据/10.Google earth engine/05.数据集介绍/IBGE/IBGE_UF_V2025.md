@@ -18,6 +18,12 @@ tags:
 
 # IBGE：巴西州边界 2025（联邦单位）
 
+<!-- imgpipe:hero -->
+![IBGE：巴西州边界 2025（联邦单位） 示例图](/img/datasets/ddb7c418.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IBGE/UF/V2025），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：IBGE: Brazil State Boundaries 2025 (Federation Units)
 
 ## 这是什么数据

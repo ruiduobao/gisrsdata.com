@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 5 Level 2, Collection 2, Tier 1
 
+<!-- imgpipe:hero -->
+![USGS Landsat 5 Level 2, Collection 2, Tier 1 sample image](/img/datasets/02094cb5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LT05/C02/T1_L2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 5 Level 2, Collection 2, Tier 1
 
 ## What this dataset is
@@ -73,7 +79,7 @@ Data provider notes:
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1984 to 2012; resolution: 30 m.
-- Time range: 1984-03-16 至 2012-05-05
+- Time range: 1984-03-16 to 2012-05-05
 
 ## Resolution and specifications
 
@@ -124,7 +130,7 @@ var dataset = ee.ImageCollection('LANDSAT/LT05/C02/T1_L2');
 
 - License: proprietary
 - Keywords: cfmask, cloud, fmask, global, landsat, lasrc, lst, lt05, reflectance, satellite-imagery, sr, tm, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

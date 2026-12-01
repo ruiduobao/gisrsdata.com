@@ -23,6 +23,12 @@ tags:
 
 # Landsat 8 二级地表反射率与地表温度数据
 
+<!-- imgpipe:hero -->
+![Landsat 8 二级地表反射率与地表温度数据 示例图](/img/datasets/778e3960.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/LC08/C02/T1_L2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：USGS Landsat 8 Level 2, Collection 2, Tier 1
 
 ## 这是什么数据
@@ -51,27 +57,55 @@ tags:
 - 空间分辨率：30 米（一个像元约一个篮球场大小）
 - 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
-| 波段 | 说明 | 分辨率（米） | 波长 |
-| --- | --- | --- | --- |
-| SR_B1 | 波段 1（海岸/气溶胶，超蓝）地表反射率 | 30 | 0.435-0.451 &mu;m |
-| SR_B2 | 波段 2（蓝）地表反射率 | 30 | 0.452-0.512 &mu;m |
-| SR_B3 | 波段 3（绿）地表反射率 | 30 | 0.533-0.590 &mu;m |
-| SR_B4 | 波段 4（红）地表反射率 | 30 | 0.636-0.673 &mu;m |
-| SR_B5 | 波段 5（近红外）地表反射率 | 30 | 0.851-0.879 &mu;m |
-| SR_B6 | 波段 6（短波红外 1）地表反射率 | 30 | 1.566-1.651 &mu;m |
-| SR_B7 | 波段 7（短波红外 2）地表反射率 | 30 | 2.107-2.294 &mu;m |
-| SR_QA_AEROSOL | 气溶胶属性 | 30 |  |
-| ST_B10 | 波段 10 地表温度。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 | 10.60-11.19 &mu;m |
-| ST_ATRAN | 大气透过率。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_CDIST | 像元到云的距离。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_DRAD | 下行辐射。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_EMIS | 波段 10 发射率（由 ASTER GED 估算）。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_EMSD | 发射率标准差。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_QA | 地表温度波段的不确定度。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_TRAD | 热红外波段转换的辐射值。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| ST_URAD | 上行辐射。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  |
-| QA_PIXEL | 像元质量标记（由 CFMASK 算法生成） | 30 |  |
-| QA_RADSAT | 辐射饱和质量标记 | 30 |  |
+| 波段 | 说明 | 分辨率（米） | 波长 | 比例（scale） | 偏移（offset） | 单位 |
+| --- | --- | --- | --- | --- | --- | --- |
+| SR_B1 | 波段 1（海岸/气溶胶，超蓝）地表反射率 | 30 | 0.435-0.451 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B2 | 波段 2（蓝）地表反射率 | 30 | 0.452-0.512 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B3 | 波段 3（绿）地表反射率 | 30 | 0.533-0.590 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B4 | 波段 4（红）地表反射率 | 30 | 0.636-0.673 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B5 | 波段 5（近红外）地表反射率 | 30 | 0.851-0.879 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B6 | 波段 6（短波红外 1）地表反射率 | 30 | 1.566-1.651 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_B7 | 波段 7（短波红外 2）地表反射率 | 30 | 2.107-2.294 &mu;m | 0.0000275 | -0.2 | 无量纲 |
+| SR_QA_AEROSOL | 气溶胶属性 | 30 |  | — | — | — |
+| ST_B10 | 波段 10 地表温度。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 | 10.60-11.19 &mu;m | 0.00341802 | 149.0 | K |
+| ST_ATRAN | 大气透过率。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.0001 | — | — |
+| ST_CDIST | 像元到云的距离。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.01 | — | km |
+| ST_DRAD | 下行辐射。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| ST_EMIS | 波段 10 发射率（由 ASTER GED 估算）。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.0001 | — | — |
+| ST_EMSD | 发射率标准差。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.0001 | — | — |
+| ST_QA | 地表温度波段的不确定度。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.01 | — | K |
+| ST_TRAD | 热红外波段转换的辐射值。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| ST_URAD | 上行辐射。若 `PROCESSING_LEVEL` 为 `L2SR`，此波段全部被掩膜为空 | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| QA_PIXEL | 像元质量标记（由 CFMASK 算法生成） | 30 |  | — | — | — |
+| QA_RADSAT | 辐射饱和质量标记 | 30 |  | — | — | — |
+
+## 数值换算（先换算，再算指数）
+
+波段表里存的是原始 DN 值，不能直接拿来算指数，必须先按每个波段的比例与偏移换算：真实值 = DN × 比例（scale）+ 偏移（offset）。
+
+- **地表反射率（SR_B1–SR_B7）**：反射率 = DN × 0.0000275 − 0.2，无量纲。例如红波段（SR_B4）DN 10000 → 0.075，近红外（SR_B5）DN 20000 → 0.35，NDVI = (0.35 − 0.075) / (0.35 + 0.075) ≈ 0.6471；若直接用原始 DN 计算会得到 0.3333，是错误结果。
+- **地表温度（仅 ST_B10）**：温度（K）= DN × 0.00341802 + 149.0。这个公式只适用于 ST_B10，不得套用到其他 ST 辅助波段（它们各有自己的比例，见波段表），更不得套用到 QA 波段。
+- **QA 与标记波段**：QA_PIXEL、QA_RADSAT、SR_QA_AEROSOL 没有比例与偏移，是位掩膜/标记，按位读取，不做数值换算。
+- **掩膜与无数据**：被掩膜的像元即无数据，不参与计算，换算时保留原掩膜；`PROCESSING_LEVEL` 为 `L2SR` 的影像只有地表反射率、没有地表温度，全部 ST 波段被掩膜为空，此时不要使用 ST_B10。
+
+最小可复制示例（Earth Engine JavaScript，加载 → 换算 → 算 NDVI）：
+
+```js
+var img = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
+  .filterBounds(ee.Geometry.Point([116.4, 39.9]))
+  .filterDate('2024-06-01', '2024-09-01')
+  .sort('CLOUD_COVER')
+  .first();
+
+// 只换算 SR 反射率波段；QA 波段不参与换算，掩膜随影像保留
+var sr = img.select('SR_B.').multiply(0.0000275).add(-0.2);
+var ndvi = sr.normalizedDifference(['SR_B5', 'SR_B4']).rename('NDVI');
+// 红 DN 10000 → 0.075，近红外 DN 20000 → 0.35，NDVI ≈ 0.6471
+
+// 需要地表温度时单独换算 ST_B10（单位 K）；L2SR 影像此波段被掩膜为空
+var lstK = img.select('ST_B10').multiply(0.00341802).add(149.0);
+print('NDVI', ndvi);
+```
 
 ## 能拿来做什么
 

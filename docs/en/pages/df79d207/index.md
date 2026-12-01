@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Global Land Cover Layers: CGLS-LC100 Collection 2 [deprecated]
 
+<!-- imgpipe:hero -->
+![Copernicus Global Land Cover Layers: CGLS-LC100 Collection 2 [deprecated] sample image](/img/datasets/df79d207.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/Landcover/100m/Proba-V/Global); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Global Land Cover Layers: CGLS-LC100 Collection 2 [deprecated]
 
 ## What this dataset is
@@ -18,7 +24,7 @@ This Land Cover map (Collection 2) is provided for the 2015 reference year over 
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2015-01-01 至 2015-01-01
+- Time range: 2015-01-01 to 2015-01-01
 
 ## Resolution and specifications
 
@@ -70,14 +76,14 @@ var dataset = ee.ImageCollection('COPERNICUS/Landcover/100m/Proba-V/Global');
 
 - License: proprietary
 - Keywords: copernicus, eea, esa, eu, landcover, landuse-landcover, proba, probav, vito
-- 数据引用：Buchhorn, M. ; Smets, B. ; Bertels, L. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ;
+- Citation: Buchhorn, M. ; Smets, B. ; Bertels, L. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ;
 Fritz, S. Copernicus Global Land Service: Land Cover 100m: epoch 2015: Globe. Dataset of the
 global component of the Copernicus Land Monitoring Service 2019.
 [doi:10.5281/zenodo.3243509](https://doi.org/10.5281/zenodo.3243509)
 
-- DOI：10.5281/zenodo.3243509
+- DOI: 10.5281/zenodo.3243509
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

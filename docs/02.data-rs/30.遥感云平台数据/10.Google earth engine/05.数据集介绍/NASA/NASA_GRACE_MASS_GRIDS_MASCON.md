@@ -20,6 +20,12 @@ tags:
 
 # GRACE 月度质量格网 - 全球 Mascons [已弃用]
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网 - 全球 Mascons [已弃用] 示例图](/img/datasets/5bc9dcc7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS/MASCON），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids - Global Mascons [deprecated]
 
 ## 这是什么数据

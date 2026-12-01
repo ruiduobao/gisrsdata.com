@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MODIS Terra Daily BAI [deprecated]
 
+<!-- imgpipe:hero -->
+![MODIS Terra Daily BAI [deprecated] sample image](/img/datasets/b02a0fac.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MOD09GA_BAI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MODIS Terra Daily BAI [deprecated]
 
 ## What this dataset is
@@ -20,7 +26,7 @@ for details. This product is generated from the MODIS/MOD09GA surface reflectanc
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2017; resolution: about 463.3 m.
-- Time range: 2000-02-24 至 2017-03-30
+- Time range: 2000-02-24 to 2017-03-30
 
 ## Resolution and specifications
 
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('MODIS/MOD09GA_BAI');
 
 - License: proprietary
 - Keywords: bai, daily, global, mod09ga, modis, surface-reflectance, terra, usgs, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

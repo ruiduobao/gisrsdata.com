@@ -19,6 +19,12 @@ tags:
 
 # MethaneAIR L4 面源 v1
 
+<!-- imgpipe:hero -->
+![MethaneAIR L4 面源 v1 示例图](/img/datasets/b2ba5320.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EDF/MethaneSAT/MethaneAIR/L4area），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MethaneAIR L4 Area Sources v1
 
 ## 这是什么数据

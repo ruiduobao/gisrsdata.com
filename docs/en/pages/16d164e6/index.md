@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GlobFire Final Fire Event Detection Based on MCD64A1
 
+<!-- imgpipe:hero -->
+![GlobFire Final Fire Event Detection Based on MCD64A1 sample image](/img/datasets/16d164e6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GWIS/GlobFire/v2/FinalPerimeters); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GlobFire Final Fire Event Detection Based on MCD64A1
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Each fire has a unique number identifying the event.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2001 to 2020; type: vector/table data.
-- Time range: 2001-01-01 至 2021-01-01
+- Time range: 2001-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -53,14 +59,14 @@ var dataset = ee.FeatureCollection('JRC/GWIS/GlobFire/v2/FinalPerimeters');
 
 - License: CC-BY-4.0
 - Keywords: area, burnt, disaster, fire, globfire, mcd64a1, modis-derived, table, wildfire
-- 数据引用：Artés, T., Oom, D., De Rigo, D., Durrant, T. H., Maianti, P., Libertà, G., &
+- Citation: Artés, T., Oom, D., De Rigo, D., Durrant, T. H., Maianti, P., Libertà, G., &
 San-Miguel-Ayanz, J. (2019). A global wildfire dataset for the analysis of
 fire regimes and fire behaviour. Scientific data, 6(1), 1-11.
 [doi:10.1038/s41597-019-0312-2](https://doi.org/10.1038/s41597-019-0312-2)
 
-- DOI：10.1038/s41597-019-0312-2
+- DOI: 10.1038/s41597-019-0312-2
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Côte d'Ivoire BNETD 2020 Land Cover Map
 
+<!-- imgpipe:hero -->
+![Côte d'Ivoire BNETD 2020 Land Cover Map sample image](/img/datasets/ede6637e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (BNETD/land_cover/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Cote d'Ivoire BNETD 2020 Land Cover Map
 
 ## What this dataset is
@@ -18,7 +24,7 @@ As part of the EU Deforestation Regulation (EUDR) due diligence process, plot ge
 ## Coverage and time range
 
 - Coverage: Côte d'Ivoire
-- Time range: 2020-01-01 至 2021-01-01
+- Time range: 2020-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -53,10 +59,10 @@ var dataset = ee.ImageCollection('BNETD/land_cover/v1');
 
 - License: CC-BY-4.0
 - Keywords: classification, deforestation, forest, landcover, landuse-landcover
-- 数据引用：BNETD Land Cover Map 2020.
+- Citation: BNETD Land Cover Map 2020.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

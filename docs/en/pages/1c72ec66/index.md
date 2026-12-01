@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ESA WorldCereal AEZ v100
 
+<!-- imgpipe:hero -->
+![ESA WorldCereal AEZ v100 sample image](/img/datasets/1c72ec66.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/WorldCereal/AEZ/v100); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ESA WorldCereal AEZ v100
 
 ## What this dataset is
@@ -53,7 +59,7 @@ WorldCereal datasets:
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2020-01-01 至 2022-01-01
+- Time range: 2020-01-01 to 2022-01-01
 
 ## Resolution and specifications
 
@@ -98,7 +104,7 @@ var dataset = ee.FeatureCollection('ESA/WorldCereal/AEZ/v100');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, boundaries, crop, esa, global, table
-- 数据引用：Van Tricht, K., Degerickx, J., Gilliams, S., Zanaga, D., Battude, M., Grosu,
+- Citation: Van Tricht, K., Degerickx, J., Gilliams, S., Zanaga, D., Battude, M., Grosu,
 A., Brombacher, J., Lesiv, M., Bayas, J. C. L., Karanam, S., Fritz, S.,
 Becker-Reshef, I., Franch, B., Mollà-Bononad, B., Boogaard, H., Pratihast,
 A. K., and Szantoi, Z.: WorldCereal: a dynamic open-source system for
@@ -107,13 +113,13 @@ Syst. Sci. Data Discuss. [preprint],
 [doi:10.5194/essd-2023-184](https://doi.org/10.5194/essd-2023-184), in
 review, 2023.,
 
-- DOI：10.5194/essd-2023-184
+- DOI: 10.5194/essd-2023-184
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
-- [1比100万基础地理信息](/pages/ee94f8/)
+- [China 1:1,000,000 Public Basic Geographic Information Data](/en/pages/ee94f8/)
 - [Designation: USGS GAP PAD-US v2.0](/pages/3a617def/)
 - [Easement: USGS GAP PAD-US v2.0](/pages/3311e509/)
 - [FAO GAUL 500m Simplified: Global Administrative Unit Layers 2015, Country Boundaries](/pages/6acf3380/)

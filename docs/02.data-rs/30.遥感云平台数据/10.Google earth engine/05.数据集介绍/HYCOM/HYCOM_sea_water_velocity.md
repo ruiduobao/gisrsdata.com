@@ -16,6 +16,12 @@ tags:
 
 # HYCOM：混合坐标海洋模型，海水流速
 
+<!-- imgpipe:hero -->
+![HYCOM：混合坐标海洋模型，海水流速 示例图](/img/datasets/28fcba16.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（HYCOM/sea_water_velocity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：HYCOM: Hybrid Coordinate Ocean Model, Water Velocity
 
 ## 这是什么数据

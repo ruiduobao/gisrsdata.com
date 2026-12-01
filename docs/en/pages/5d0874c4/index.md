@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MODIS Combined 16-Day EVI [deprecated]
 
+<!-- imgpipe:hero -->
+![MODIS Combined 16-Day EVI [deprecated] sample image](/img/datasets/5d0874c4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MCD43A4_EVI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MODIS Combined 16-Day EVI [deprecated]
 
 ## What this dataset is
@@ -18,7 +24,7 @@ for details. This product is generated from the MODIS/MCD43A4 surface reflectanc
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2017; resolution: about 463.3 m.
-- Time range: 2000-02-18 至 2017-03-14
+- Time range: 2000-02-18 to 2017-03-14
 
 ## Resolution and specifications
 
@@ -50,7 +56,7 @@ var dataset = ee.ImageCollection('MODIS/MCD43A4_EVI');
 
 - License: proprietary
 - Keywords: 16-day, brdf, evi, global, mcd43a4, modis, nbar, reflectance, surface-reflectance, usgs, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

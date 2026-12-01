@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE VCC（植被状况类别）v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE VCC（植被状况类别）v1.4.0 示例图](/img/datasets/b1c52829.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/VCC/v1_4_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE VCC (Vegetation Condition Class) v1.4.0
 
 ## 这是什么数据

@@ -21,6 +21,12 @@ tags:
 
 # 开放建筑物 V2 多边形（已弃用）
 
+<!-- imgpipe:hero -->
+![开放建筑物 V2 多边形（已弃用） 示例图](/img/datasets/42dbfeb4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/Research/open-buildings/v2/polygons），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Open Buildings V2 Polygons [deprecated]
 
 ## 这是什么数据

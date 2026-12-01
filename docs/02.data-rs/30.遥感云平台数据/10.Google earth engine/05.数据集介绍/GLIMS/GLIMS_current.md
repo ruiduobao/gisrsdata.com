@@ -20,6 +20,12 @@ tags:
 
 # GLIMS 当前版：全球陆地冰空间测量
 
+<!-- imgpipe:hero -->
+![GLIMS 当前版：全球陆地冰空间测量 示例图](/img/datasets/a3ca23c6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GLIMS/current），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GLIMS Current: Global Land Ice Measurements From Space
 
 ## 这是什么数据

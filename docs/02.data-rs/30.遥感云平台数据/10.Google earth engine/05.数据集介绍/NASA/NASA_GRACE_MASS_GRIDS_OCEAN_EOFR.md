@@ -21,6 +21,12 @@ tags:
 
 # GRACE 月度质量格网 - 海洋 EOFR
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网 - 海洋 EOFR 示例图](/img/datasets/25e1bee4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS/OCEAN_EOFR），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids - Ocean EOFR
 
 ## 这是什么数据

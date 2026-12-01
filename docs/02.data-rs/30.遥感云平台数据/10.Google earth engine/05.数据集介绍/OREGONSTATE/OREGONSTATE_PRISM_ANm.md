@@ -21,6 +21,12 @@ tags:
 
 # PRISM 逐月空间数据集 ANm
 
+<!-- imgpipe:hero -->
+![PRISM 逐月空间数据集 ANm 示例图](/img/datasets/903cb06d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OREGONSTATE/PRISM/ANm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PRISM Monthly Spatial Dataset ANm
 
 ## 这是什么数据

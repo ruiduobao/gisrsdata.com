@@ -17,6 +17,12 @@ tags:
 
 # 到城市的可达性 2015 [已弃用]
 
+<!-- imgpipe:hero -->
+![到城市的可达性 2015 [已弃用] 示例图](/img/datasets/17a7017f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/accessibility_to_cities_2015_v1_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Accessibility to Cities 2015 [deprecated]
 
 ## 这是什么数据

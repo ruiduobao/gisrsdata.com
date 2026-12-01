@@ -17,6 +17,12 @@ tags:
 
 # VNP15A2H：叶面积指数/光合有效辐射分量 8 天 L4 全球 500 米 SIN 网格 [已弃用]
 
+<!-- imgpipe:hero -->
+![VNP15A2H：叶面积指数/光合有效辐射分量 8 天 L4 全球 500 米 SIN 网格 [已弃用] 示例图](/img/datasets/abb03285.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP15A2H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP15A2H: LAI/FPAR 8-Day L4 Global 500m SIN Grid [deprecated]
 
 ## 这是什么数据

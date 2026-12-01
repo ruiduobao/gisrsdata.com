@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼海洋原位观测：漂流浮标
 
+<!-- imgpipe:hero -->
+![哥白尼海洋原位观测：漂流浮标 示例图](/img/datasets/78cafecb.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/INSITU_MULTI_4KM/DRIFTER），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global In-situ Observations of Ocean Currents - Drifter
 
 ## 这是什么数据

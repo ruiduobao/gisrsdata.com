@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Earth Surface Mineral Dust Source Investigation- Methane Plume Complexes
 
+<!-- imgpipe:hero -->
+![Earth Surface Mineral Dust Source Investigation- Methane Plume Complexes sample image](/img/datasets/bf7e283f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/EMIT/L2B/CH4PLM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Earth Surface Mineral Dust Source Investigation- Methane Plume Complexes
 
 ## What this dataset is
@@ -34,7 +40,7 @@ identified.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2022 to 2024; resolution: 72,000 m.
-- Time range: 2022-08-10 至 2024-10-26
+- Time range: 2022-08-10 to 2024-10-26
 
 ## Resolution and specifications
 
@@ -67,16 +73,16 @@ var dataset = ee.ImageCollection('NASA/EMIT/L2B/CH4PLM');
 
 - License: proprietary
 - Keywords: atmosphere, daily, emit, methane, nasa
-- 数据引用：Green, R., Thorpe, A., Brodrick, P., Chadwick, D., Elder, C.,
+- Citation: Green, R., Thorpe, A., Brodrick, P., Chadwick, D., Elder, C.,
 Villanueva-Weeks, C., Fahlen, J., Coleman, R., Jensen, D., Olsen-Duvall, W.,
 Lundeen, S., Lopez, A., Thompson, D. (2023). EMIT L2B Estimated Methane
 Plume Complexes 60 m V001 [Data set]. NASA EOSDIS Land Processes Distributed
 Active Archive Center. Accessed 2024-03-06 from
 [https://doi.org/10.5067/EMIT/EMITL2BCH4PLM.001](https://doi.org/10.5067/EMIT/EMITL2BCH4PLM.001)
 
-- DOI：10.5067/EMIT/EMITL2BCH4PLM.001
+- DOI: 10.5067/EMIT/EMITL2BCH4PLM.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

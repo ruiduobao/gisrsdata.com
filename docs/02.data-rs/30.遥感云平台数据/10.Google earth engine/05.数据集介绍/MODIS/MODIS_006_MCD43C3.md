@@ -21,6 +21,12 @@ tags:
 
 # MCD43C3.006 BRDF/反照率日产品 L3 0.05 度 CMG（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD43C3.006 BRDF/反照率日产品 L3 0.05 度 CMG（已弃用） 示例图](/img/datasets/95ebbb0d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MCD43C3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43C3.006 BRDF/Albedo Daily L3 0.05 Deg CMG [deprecated]
 
 ## 这是什么数据

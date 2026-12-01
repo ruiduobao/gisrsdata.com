@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # RESOLVE Ecoregions 2017
 
+<!-- imgpipe:hero -->
+![RESOLVE Ecoregions 2017 sample image](/img/datasets/ff7bd76a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (RESOLVE/ECOREGIONS/2017); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: RESOLVE Ecoregions 2017
 
 ## What this dataset is
@@ -72,7 +78,7 @@ ecoregions that have been split, please [run this script](https://code.earthengi
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2017; type: vector/table.
-- Time range: 2017-04-05 至 2017-04-05
+- Time range: 2017-04-05 to 2017-04-05
 
 ## Resolution and specifications
 
@@ -117,12 +123,12 @@ var dataset = ee.FeatureCollection('RESOLVE/ECOREGIONS/2017');
 
 - License: CC-BY-4.0
 - Keywords: biodiversity, conservation, ecoregions, ecosystems, global, habitats, protection, resolve, table
-- 数据引用：[Bioscience, An Ecoregions-Based Approach to Protecting Half the
+- Citation: [Bioscience, An Ecoregions-Based Approach to Protecting Half the
 Terrestrial Realm](https://academic.oup.com/bioscience/article/67/6/534/3102935)
 [doi:10.1093/biosci/bix014](https://doi.org/10.1093/biosci/bix014)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GOES-18 FDCC Series ABI Level 2 Fire/Hot Spot Characterization CONUS
 
+<!-- imgpipe:hero -->
+![GOES-18 FDCC Series ABI Level 2 Fire/Hot Spot Characterization CONUS sample image](/img/datasets/6ba905f6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/GOES/18/FDCC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GOES-18 FDCC Series ABI Level 2 Fire/Hot Spot Characterization CONUS
 
 ## What this dataset is
@@ -33,7 +39,7 @@ channel with status updates.
 ## Coverage and time range
 
 - Coverage: Coverage: CONUS; time span: 2022 to 2026; resolution: 2,000 m.
-- Time range: 2022-10-13 至 2026-11-03
+- Time range: 2022-10-13 to 2026-11-03
 
 ## Resolution and specifications
 
@@ -72,7 +78,7 @@ var dataset = ee.ImageCollection('NOAA/GOES/18/FDCC');
 
 - License: proprietary
 - Keywords: abi, fdc, fire, goes, goes-18, goes-t, goes-west, hotspot, nesdis, noaa, ospo, wildfire
-- 数据引用：Early characterization of the active fire detection products derived from the next generation
+- Citation: Early characterization of the active fire detection products derived from the next generation
 NPOESS/VIIRS and GOES-R/ABI instruments.  Schroeder, W., Csiszar, I., et al, (2010), Early
 characterization of the active fire detection products derived from the next generation
 NPOESS/VIIRS and GOES-R/ABI instruments, paper presented at 2010 IEEE International Geoscience
@@ -80,7 +86,7 @@ and Remote Sensing Symposium (IGARSS), Honolulu, HI.
 [doi:10.1109/IGARSS.2010.5650863](https://doi.org/10.1109/IGARSS.2010.5650863)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

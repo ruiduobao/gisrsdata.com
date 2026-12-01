@@ -21,6 +21,12 @@ tags:
 
 # 全球 SRTM 地貌分类
 
+<!-- imgpipe:hero -->
+![全球 SRTM 地貌分类 示例图](/img/datasets/3034088d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/SRTM_landforms），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global SRTM Landforms
 
 ## 这是什么数据

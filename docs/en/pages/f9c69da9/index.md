@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Sea Surface Salinity and Density — NRT Daily
 
+<!-- imgpipe:hero -->
+![Global Ocean Sea Surface Salinity and Density — NRT Daily sample image](/img/datasets/f9c69da9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Near Real Time
 
 ## What this dataset is
@@ -16,7 +22,7 @@ This dataset provides the Near-Real-Time (NRT) version of the daily, global, Lev
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2023-01-01 至 2026-09-08
+- Time range: 2023-01-01 to 2026-09-08
 
 ## Resolution and specifications
 
@@ -56,13 +62,13 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY
 
 - License: CC-BY-4.0
 - Keywords: copernicus, oceans
-- 数据引用：Copernicus Multi Observation Global Ocean Sea Surface Salinity and Sea Surface
+- Citation: Copernicus Multi Observation Global Ocean Sea Surface Salinity and Sea Surface
 Density: Global Ocean Satellite and In-Situ Observations, CNR (Rome, Italy) is
 providing daily Sea Surface Salinity and Sea Surface Density analyses.
 [doi:10.48670/moi-00051](https://doi.org/10.48670/moi-00051)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

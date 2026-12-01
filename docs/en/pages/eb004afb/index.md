@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Forest Canopy Height, 2005
 
+<!-- imgpipe:hero -->
+![Global Forest Canopy Height, 2005 sample image](/img/datasets/eb004afb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/JPL/global_forest_canopy_height_2005); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Forest Canopy Height, 2005
 
 ## What this dataset is
@@ -18,7 +24,7 @@ for details.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: May 20 to June 23, 2005; resolution: 927.67 m.
-- Time range: 2005-05-20 至 2005-06-23
+- Time range: 2005-05-20 to 2005-06-23
 
 ## Resolution and specifications
 
@@ -51,13 +57,13 @@ var dataset = ee.Image('NASA/JPL/global_forest_canopy_height_2005');
 
 - License: proprietary
 - Keywords: canopy, forest, forest-biomass, geophysical, glas, jpl, nasa
-- 数据引用：Simard, M., Pinto, N., Fisher, J., Baccini, A. 2011. Mapping forest
+- Citation: Simard, M., Pinto, N., Fisher, J., Baccini, A. 2011. Mapping forest
 canopy height globally with spaceborne lidar. Journal of Geophysical
 Research. 116: G04021.
 [doi:10.1029/2011JG001708](https://doi.org/10.1029/2011JG001708)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

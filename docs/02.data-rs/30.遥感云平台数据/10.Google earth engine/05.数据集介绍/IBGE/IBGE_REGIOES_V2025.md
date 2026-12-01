@@ -17,6 +17,12 @@ tags:
 
 # IBGE：巴西大区 2025
 
+<!-- imgpipe:hero -->
+![IBGE：巴西大区 2025 示例图](/img/datasets/bc8e9520.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IBGE/REGIOES/V2025），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：IBGE: Brazil Macro Regions 2025
 
 ## 这是什么数据

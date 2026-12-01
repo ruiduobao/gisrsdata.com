@@ -20,6 +20,12 @@ tags:
 
 # ESA WorldCereal 活跃耕地 10 米 v100
 
+<!-- imgpipe:hero -->
+![ESA WorldCereal 活跃耕地 10 米 v100 示例图](/img/datasets/dd6f101f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/WorldCereal/2021/MARKERS/v100），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA WorldCereal Active Cropland 10 m v100
 
 ## 这是什么数据

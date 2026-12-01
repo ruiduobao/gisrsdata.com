@@ -21,6 +21,12 @@ tags:
 
 # 美国 NED 地貌区多样性
 
+<!-- imgpipe:hero -->
+![美国 NED 地貌区多样性 示例图](/img/datasets/85cbb3ed.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/US/physioDiversity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：US NED Physiographic Diversity
 
 ## 这是什么数据

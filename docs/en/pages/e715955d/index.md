@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MODIS Terra Daily NDVI
 
+<!-- imgpipe:hero -->
+![MODIS Terra Daily NDVI sample image](/img/datasets/e715955d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MOD09GA_006_NDVI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MODIS Terra Daily NDVI
 
 ## What this dataset is
@@ -16,7 +22,7 @@ generated from the Near-IR and Red bands of each scene as (NIR - Red) /
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2023; resolution: about 463.3 m.
-- Time range: 2000-02-24 至 2023-02-17
+- Time range: 2000-02-24 to 2023-02-17
 
 ## Resolution and specifications
 
@@ -48,7 +54,7 @@ var dataset = ee.ImageCollection('MODIS/MOD09GA_006_NDVI');
 
 - License: proprietary
 - Keywords: daily, global, mod09ga, modis, ndvi, surface-reflectance, terra, usgs, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

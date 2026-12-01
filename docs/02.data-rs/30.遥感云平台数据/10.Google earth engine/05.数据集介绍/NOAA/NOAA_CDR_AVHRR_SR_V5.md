@@ -19,6 +19,12 @@ tags:
 
 # NOAA CDR AVHRR：地表反射率，版本 5
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR：地表反射率，版本 5 示例图](/img/datasets/6d18f9ec.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/AVHRR/SR/V5），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR AVHRR: Surface Reflectance, Version 5
 
 ## 这是什么数据

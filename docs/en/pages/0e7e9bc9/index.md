@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # HYCOM: Hybrid Coordinate Ocean Model, Water Temperature and Salinity [deprecated]
 
+<!-- imgpipe:hero -->
+![HYCOM: Hybrid Coordinate Ocean Model, Water Temperature and Salinity [deprecated] sample image](/img/datasets/0e7e9bc9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (HYCOM/GLBu0_08/sea_temp_salinity); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: HYCOM: Hybrid Coordinate Ocean Model, Water Temperature and Salinity [deprecated]
 
 ## What this dataset is
@@ -35,7 +41,7 @@ For more information, see:
 ## Coverage and time range
 
 - Coverage: Global oceans (80.48°S–80.48°N)
-- Time range: 1992-10-02 至 2018-12-09
+- Time range: 1992-10-02 to 2018-12-09
 
 ## Resolution and specifications
 
@@ -146,12 +152,12 @@ var dataset = ee.ImageCollection('HYCOM/GLBu0_08/sea_temp_salinity');
 
 - License: proprietary
 - Keywords: hycom, nopp, ocean, oceans, salinity, sst, water, water-temp
-- 数据引用：J. A. Cummings and O. M. Smedstad. 2013: Variational Data Assimilation for
+- Citation: J. A. Cummings and O. M. Smedstad. 2013: Variational Data Assimilation for
 the Global Ocean. Data Assimilation for Atmospheric, Oceanic and Hydrologic
 Applications vol II, chapter 13, 303-343.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

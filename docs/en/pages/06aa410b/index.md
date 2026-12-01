@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TUBerlin/BigEarthNet/v1
 
+<!-- imgpipe:hero -->
+![TUBerlin/BigEarthNet/v1 sample image](/img/datasets/06aa410b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TUBerlin/BigEarthNet/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TUBerlin/BigEarthNet/v1
 
 ## What this dataset is
@@ -23,7 +29,7 @@ of the year 2018 (CLC 2018).
 ## Coverage and time range
 
 - Coverage: Spatial: ten European countries; temporal: 2017 to 2018; resolution: 10-60 m (multi-band).
-- Time range: 2017-06-01 至 2018-05-31
+- Time range: 2017-06-01 to 2018-05-31
 
 ## Resolution and specifications
 
@@ -67,13 +73,13 @@ var dataset = ee.ImageCollection('TUBerlin/BigEarthNet/v1');
 
 - License: proprietary
 - Keywords: chip, copernicus, corine-derived, label, landuse-landcover, ml, sentinel, tile
-- 数据引用：G. Sumbul, M. Charfuelan, B. Demir, V. Markl, BigEarthNet: A Large-Scale
+- Citation: G. Sumbul, M. Charfuelan, B. Demir, V. Markl, BigEarthNet: A Large-Scale
 Benchmark Archive for Remote Sensing Image Understanding, IEEE International
 Conference on Geoscience and Remote Sensing Symposium, pp. 5901-5904,
 Yokohama, Japan, 2019.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

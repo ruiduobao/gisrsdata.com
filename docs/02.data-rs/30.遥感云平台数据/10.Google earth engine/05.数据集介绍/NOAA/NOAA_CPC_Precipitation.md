@@ -15,6 +15,12 @@ tags:
 
 # CPC 全球统一雨量计逐日降水分析
 
+<!-- imgpipe:hero -->
+![CPC 全球统一雨量计逐日降水分析 示例图](/img/datasets/9d6b70e8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CPC/Precipitation），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CPC Global Unified Gauge-Based Analysis of Daily Precipitation
 
 ## 这是什么数据

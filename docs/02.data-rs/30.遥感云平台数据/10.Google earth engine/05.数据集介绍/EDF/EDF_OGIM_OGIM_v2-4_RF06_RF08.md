@@ -19,6 +19,12 @@ tags:
 
 # OGIM：油气基础设施制图数据库 v2-4 RF06/RF08（已弃用）
 
+<!-- imgpipe:hero -->
+![OGIM：油气基础设施制图数据库 v2-4 RF06/RF08（已弃用） 示例图](/img/datasets/60f47371.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EDF/OGIM/OGIM_v2-4_RF06_RF08），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OGIM: Oil and Gas Infrastructure Mapping Database vv2-4_RF06_RF08 [deprecated]
 
 ## 这是什么数据

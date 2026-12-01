@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 5 TM Collection 2 Tier 2 TOA Reflectance
 
+<!-- imgpipe:hero -->
+![USGS Landsat 5 TM Collection 2 Tier 2 TOA Reflectance sample image](/img/datasets/5e654c27.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LT05/C02/T2_TOA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 5 TM Collection 2 Tier 2 TOA Reflectance
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Landsat 5 TM Collection 2 Tier 2
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1984 to 2001; resolution: 30 m (thermal 60 m).
-- Time range: 1984-03-06 至 2001-02-06
+- Time range: 1984-03-06 to 2001-02-06
 
 ## Resolution and specifications
 
@@ -62,7 +68,7 @@ var dataset = ee.ImageCollection('LANDSAT/LT05/C02/T2_TOA');
 
 - License: PDDL-1.0
 - Keywords: global, landsat, satellite-imagery, toa, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

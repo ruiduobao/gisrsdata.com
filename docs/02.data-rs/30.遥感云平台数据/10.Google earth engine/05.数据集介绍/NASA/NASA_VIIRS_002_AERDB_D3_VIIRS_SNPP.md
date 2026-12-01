@@ -19,6 +19,12 @@ tags:
 
 # AERDB_D3_VIIRS_SNPP.002：VIIRS/SNPP 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网
 
+<!-- imgpipe:hero -->
+![AERDB_D3_VIIRS_SNPP.002：VIIRS/SNPP 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网 示例图](/img/datasets/64c851e2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/AERDB_D3_VIIRS_SNPP），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：AERDB_D3_VIIRS_SNPP.002: VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
 ## 这是什么数据

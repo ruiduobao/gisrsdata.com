@@ -17,6 +17,12 @@ tags:
 
 # 原始湿润热带森林
 
+<!-- imgpipe:hero -->
+![原始湿润热带森林 示例图](/img/datasets/9498083c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UMD/GLAD/PRIMARY_HUMID_TROPICAL_FORESTS/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Primary Humid Tropical Forests
 
 ## 这是什么数据

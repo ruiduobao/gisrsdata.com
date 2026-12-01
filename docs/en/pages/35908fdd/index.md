@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD13A1.005 Vegetation Indices 16-Day L3 Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MYD13A1.005 Vegetation Indices 16-Day L3 Global 500m [deprecated] sample image](/img/datasets/35908fdd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MYD13A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD13A1.005 Vegetation Indices 16-Day L3 Global 500m [deprecated]
 
 ## What this dataset is
@@ -47,7 +53,7 @@ Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2017; resolution: 500 m.
-- Time range: 2002-07-04 至 2017-03-14
+- Time range: 2002-07-04 to 2017-03-14
 
 ## Resolution and specifications
 
@@ -91,7 +97,7 @@ var dataset = ee.ImageCollection('MODIS/MYD13A1');
 
 - License: proprietary
 - Keywords: 16-day, aqua, evi, global, modis, myd13a1, ndvi, vegetation, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

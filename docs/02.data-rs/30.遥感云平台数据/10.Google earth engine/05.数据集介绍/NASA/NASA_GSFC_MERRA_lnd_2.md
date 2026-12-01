@@ -21,6 +21,12 @@ tags:
 
 # MERRA-2 M2T1NXLND：陆面诊断 V5.12.4
 
+<!-- imgpipe:hero -->
+![MERRA-2 M2T1NXLND：陆面诊断 V5.12.4 示例图](/img/datasets/fe806e47.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GSFC/MERRA/lnd/2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MERRA-2 M2T1NXLND: Land Surface Diagnostics V5.12.4
 
 ## 这是什么数据

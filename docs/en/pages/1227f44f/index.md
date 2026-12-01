@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CSP gHM: Global Human Modification
 
+<!-- imgpipe:hero -->
+![CSP gHM: Global Human Modification sample image](/img/datasets/1227f44f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CSP/HM/GlobalHumanModification); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CSP gHM: Global Human Modification
 
 ## What this dataset is
@@ -22,7 +28,7 @@ Please see the paper for additional methodological details. This asset was re-pr
 ## Coverage and time range
 
 - Coverage: Global (terrestrial)
-- Time range: 2016-01-01 至 2016-12-31
+- Time range: 2016-01-01 to 2016-12-31
 
 ## Resolution and specifications
 
@@ -55,12 +61,12 @@ var dataset = ee.ImageCollection('CSP/HM/GlobalHumanModification');
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: csp, fragmentation, human-modification, landcover, landscape-gradient, population, stressors, tnc
-- 数据引用：Kennedy, C.M., J.R. Oakleaf, D.M. Theobald, S. Baruch-Murdo, and J. Kiesecker. 2019. Managing
+- Citation: Kennedy, C.M., J.R. Oakleaf, D.M. Theobald, S. Baruch-Murdo, and J. Kiesecker. 2019. Managing
 the middle: A shift in conservation priorities based on the global human modification gradient.
 Global Change Biology 00:1-16. [doi:10.1111/gcb.14549](https://doi.org/10.1111/gcb.14549)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

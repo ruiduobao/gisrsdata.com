@@ -18,6 +18,12 @@ tags:
 
 # MYD13C1.061：Aqua 植被指数 16 天 L3 全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MYD13C1.061：Aqua 植被指数 16 天 L3 全球 0.05 度 CMG 示例图](/img/datasets/5bd7d7e9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD13C1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD13C1.061: Aqua Vegetation Indices 16-Day L3 Global 0.05 Deg CMG
 
 ## 这是什么数据

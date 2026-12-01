@@ -21,6 +21,12 @@ tags:
 
 # PRISM 逐日空间数据集 ANd
 
+<!-- imgpipe:hero -->
+![PRISM 逐日空间数据集 ANd 示例图](/img/datasets/fe60f87e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OREGONSTATE/PRISM/ANd），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PRISM Daily Spatial Dataset ANd
 
 ## 这是什么数据

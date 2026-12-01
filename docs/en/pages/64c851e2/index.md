@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # AERDB_D3_VIIRS_SNPP.002: VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
+<!-- imgpipe:hero -->
+![AERDB_D3_VIIRS_SNPP.002: VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid sample image](/img/datasets/64c851e2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/AERDB_D3_VIIRS_SNPP); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: AERDB_D3_VIIRS_SNPP.002: VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
 ## What this dataset is
@@ -26,7 +32,7 @@ global grid (EPSG:4326).
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 111,320 m.
-- Time range: 2012-03-01 至 2026-10-28
+- Time range: 2012-03-01 to 2026-10-28
 
 ## Resolution and specifications
 
@@ -100,13 +106,13 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/AERDB_D3_VIIRS_SNPP');
 
 - License: CC0-1.0
 - Keywords: aerosol, aot, atmosphere, daily, nasa, noaa, npp, viirs
-- 数据引用：Hsu, C., et al. (2019). VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3
+- Citation: Hsu, C., et al. (2019). VIIRS/SNPP Deep Blue Aerosol Optical Depth Daily L3
 Global 1.0 Deg Grid. NASA Goddard Space Flight Center,
 [doi:10.5067/VIIRS/AERDB_D3_VIIRS_SNPP.002](https://doi.org/10.5067/VIIRS/AERDB_D3_VIIRS_SNPP.002)
 
-- DOI：10.5067/VIIRS/AERDB_D3_VIIRS_SNPP.002
+- DOI: 10.5067/VIIRS/AERDB_D3_VIIRS_SNPP.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

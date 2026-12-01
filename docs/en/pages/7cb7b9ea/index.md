@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 8 Collection 2 Tier 1 and Real-Time data TOA Reflectance
 
+<!-- imgpipe:hero -->
+![USGS Landsat 8 Collection 2 Tier 1 and Real-Time data TOA Reflectance sample image](/img/datasets/7cb7b9ea.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LC08/C02/T1_RT_TOA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 8 Collection 2 Tier 1 and Real-Time data TOA Reflectance
 
 ## What this dataset is
@@ -29,7 +35,7 @@ docs](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collections)
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2013 to present; resolution: 15-100 m (multispectral 30 m).
-- Time range: 2013-03-18 至 2026-11-02
+- Time range: 2013-03-18 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -77,7 +83,7 @@ var dataset = ee.ImageCollection('LANDSAT/LC08/C02/T1_RT_TOA');
 
 - License: PDDL-1.0
 - Keywords: c2, global, l8, landsat, lc8, satellite-imagery, toa, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

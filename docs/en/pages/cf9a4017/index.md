@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenLandMap Soil Water Content at 33kPa (Field Capacity)
 
+<!-- imgpipe:hero -->
+![OpenLandMap Soil Water Content at 33kPa (Field Capacity) sample image](/img/datasets/cf9a4017.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenLandMap/SOL/SOL_WATERCONTENT-33KPA_USDA-4B1C_M/v01); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenLandMap Soil Water Content at 33kPa (Field Capacity)
 
 ## What this dataset is
@@ -30,7 +36,7 @@ or if you have a question please use the following channels:
 ## Coverage and time range
 
 - Coverage: Spatial: global (excluding Antarctica); temporal: 1950 to 2018; resolution: 250 m.
-- Time range: 1950-01-01 至 2018-01-01
+- Time range: 1950-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -80,12 +86,12 @@ var dataset = ee.Image('OpenLandMap/SOL/SOL_WATERCONTENT-33KPA_USDA-4B1C_M/v01')
 
 - License: CC-BY-SA-4.0
 - Keywords: envirometrix, opengeohub, openlandmap, soil, watercontent
-- 数据引用：Tomislav Hengl, & Surya Gupta. (2019). Soil water content (volumetric %) for 33kPa and 1500kPa suctions predicted at 6 standard depths (0, 10, 30, 60, 100 and 200 cm) at 250 m resolution (Version v01) [Data set]. Zenodo.
+- Citation: Tomislav Hengl, & Surya Gupta. (2019). Soil water content (volumetric %) for 33kPa and 1500kPa suctions predicted at 6 standard depths (0, 10, 30, 60, 100 and 200 cm) at 250 m resolution (Version v01) [Data set]. Zenodo.
 [10.5281/zenodo.2629589](https://doi.org/10.5281/zenodo.2629589)
 
-- DOI：10.5281/zenodo.2629589
+- DOI: 10.5281/zenodo.2629589
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

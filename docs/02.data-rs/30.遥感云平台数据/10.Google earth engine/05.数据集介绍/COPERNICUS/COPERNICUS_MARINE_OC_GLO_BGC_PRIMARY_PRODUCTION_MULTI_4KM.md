@@ -13,6 +13,12 @@ tags:
 
 # 全球海洋水色初级生产产品（多源，4 公里）
 
+<!-- imgpipe:hero -->
+![全球海洋水色初级生产产品（多源，4 公里） 示例图](/img/datasets/6396836c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/OC_GLO_BGC/PRIMARY_PRODUCTION_MULTI_4KM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Ocean Colour: Bio-Geo-Chemical, L4, from Satellite Observations, Primary Production, Multi-Sensor 4KM
 
 ## 这是什么数据

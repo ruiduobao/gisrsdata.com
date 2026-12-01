@@ -16,6 +16,12 @@ tags:
 
 # 哥白尼海洋原位观测：高频雷达总流速
 
+<!-- imgpipe:hero -->
+![哥白尼海洋原位观测：高频雷达总流速 示例图](/img/datasets/579ef535.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_TOTAL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global In-situ Observations of Ocean Currents - Radar Total
 
 ## 这是什么数据

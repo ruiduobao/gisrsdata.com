@@ -20,6 +20,12 @@ tags:
 
 # LANDFIRE BPS（生物物理设定）v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE BPS（生物物理设定）v1.4.0 示例图](/img/datasets/18949a9a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Vegetation/BPS/v1_4_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE BPS (Biophysical Settings) v1.4.0
 
 ## 这是什么数据

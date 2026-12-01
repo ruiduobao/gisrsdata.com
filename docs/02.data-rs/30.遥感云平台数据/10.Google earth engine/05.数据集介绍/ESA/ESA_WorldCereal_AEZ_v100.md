@@ -17,6 +17,12 @@ tags:
 
 # ESA WorldCereal 农业生态区（AEZ）v100
 
+<!-- imgpipe:hero -->
+![ESA WorldCereal 农业生态区（AEZ）v100 示例图](/img/datasets/1c72ec66.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/WorldCereal/AEZ/v100），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA WorldCereal AEZ v100
 
 ## 这是什么数据

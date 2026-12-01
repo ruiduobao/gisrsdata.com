@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD21C2.061 Terra Land Surface Temperature and 3-Band Emissivity 8-Day L3 Global 0.05 Deg CMG
 
+<!-- imgpipe:hero -->
+![MOD21C2.061 Terra Land Surface Temperature and 3-Band Emissivity 8-Day L3 Global 0.05 Deg CMG sample image](/img/datasets/4fc047b8.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD21C2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD21C2.061 Terra Land Surface Temperature and 3-Band Emissivity 8-Day L3 Global 0.05 Deg CMG
 
 ## What this dataset is
@@ -26,7 +32,7 @@ Engine.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 1 km (CMG 0.05 deg).
-- Time range: 2000-02-24 至 2026-10-16
+- Time range: 2000-02-24 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -89,12 +95,12 @@ var dataset = ee.ImageCollection('MODIS/061/MOD21C2');
 
 - License: proprietary
 - Keywords: emissivity, global, lst, nasa, surface-temperature, terra, usgs, weather-and-climate
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD21C2.061
+- DOI: 10.5067/MODIS/MOD21C2.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

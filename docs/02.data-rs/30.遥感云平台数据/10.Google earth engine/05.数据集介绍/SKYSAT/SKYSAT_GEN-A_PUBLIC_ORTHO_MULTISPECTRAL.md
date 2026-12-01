@@ -17,6 +17,12 @@ tags:
 
 # Planet SkySat 公共正射影像，多光谱
 
+<!-- imgpipe:hero -->
+![Planet SkySat 公共正射影像，多光谱 示例图](/img/datasets/29a32150.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（SKYSAT/GEN-A/PUBLIC/ORTHO/MULTISPECTRAL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Planet SkySat Public Ortho Imagery, Multispectral
 
 ## 这是什么数据

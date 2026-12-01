@@ -23,6 +23,12 @@ tags:
 
 # ERA5 逐日聚合数据
 
+<!-- imgpipe:hero -->
+![ERA5 逐日聚合数据 示例图](/img/datasets/9ae9975a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/ERA5/DAILY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ERA5 Daily Aggregates - Latest Climate Reanalysis Produced by ECMWF / Copernicus Climate Change Service
 
 ## 这是什么数据

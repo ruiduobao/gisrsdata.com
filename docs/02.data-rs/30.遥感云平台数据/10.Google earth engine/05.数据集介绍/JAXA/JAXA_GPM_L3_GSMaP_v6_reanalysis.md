@@ -18,6 +18,12 @@ tags:
 
 # GSMaP 再分析版：全球卫星降水制图
 
+<!-- imgpipe:hero -->
+![GSMaP 再分析版：全球卫星降水制图 示例图](/img/datasets/49f8cd66.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/GPM_L3/GSMaP/v6/reanalysis），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GSMaP Reanalysis: Global Satellite Mapping of Precipitation
 
 ## 这是什么数据

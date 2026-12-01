@@ -22,6 +22,12 @@ tags:
 
 # MOD17A2HGF.061 Terra 总初级生产力 8 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MOD17A2HGF.061 Terra 总初级生产力 8 天全球 500 米 示例图](/img/datasets/bff99888.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD17A2HGF），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD17A2HGF.061: Terra Gross Primary Productivity 8-Day Global 500m
 
 ## 这是什么数据

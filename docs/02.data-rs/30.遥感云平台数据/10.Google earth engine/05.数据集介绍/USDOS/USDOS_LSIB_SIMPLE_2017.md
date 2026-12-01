@@ -1,5 +1,5 @@
 ---
-title: "LSIB 2017: Large Scale International Boundary Polygons, Simplified"
+title: "LSIB 2017：大比例尺国际边界多边形（简化）"
 date: 2026-11-03 12:00:00
 permalink: /pages/b6805aa2/
 categories:
@@ -16,57 +16,76 @@ tags:
   - "usdos"
 ---
 
-# LSIB 2017: Large Scale International Boundary Polygons, Simplified
+# LSIB 2017：大比例尺国际边界多边形（简化）
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![LSIB 2017：大比例尺国际边界多边形（简化） 示例图](/img/datasets/b6805aa2.jpg)
 
-The United States Office of the Geographer provides
-the Large Scale International Boundary (LSIB) dataset. The detailed
-version (2013) is derived from two other datasets: a LSIB line
-vector file and the World Vector Shorelines (WVS) from the National
-Geospatial-Intelligence Agency (NGA). The interior boundaries
-reflect U.S. government policies on boundaries, boundary disputes,
-and sovereignty. The exterior boundaries are derived from the
-WVS; however, the WVS coastline data is outdated and generally
-shifted from between several hundred meters to over a kilometer.
-Each feature is the polygonal area enclosed by interior boundaries
-and exterior coastlines where applicable, and many countries
-consist of multiple features, one per disjoint region.
+*示例图来源：Google Earth Engine 官方数据目录（USDOS/LSIB_SIMPLE/2017），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-Compared with the detailed LSIB, in this simplified dataset some disjointed
-regions of each country have been reduced to a single feature.
-Furthermore, it excludes medium and smaller islands. The resulting
-simplified boundary lines are rarely shifted by more than 100
-meters from the detailed LSIB lines. Each of the 312 features
-is a part of the geometry of one of the 284 countries described
-in this dataset.
+英文原名：LSIB 2017: Large Scale International Boundary Polygons, Simplified
 
-## 基本信息
+## 这是什么数据
 
-- 数据集编号（Earth Engine ID）：`USDOS/LSIB_SIMPLE/2017`
-- 数据类型：矢量/表格（FeatureCollection）
-- 提供方：United States Department of State, Office of the Geographer、Google Earth Engine
+美国国务院地理学家办公室提供大比例尺国际边界（LSIB）数据集。详细版（2013）源自另外两个数据集：一个 LSIB 线矢量文件与国家地理空间情报局（NGA）的世界矢量海岸线（WVS）。内部边界反映美国政府关于边界、边界争端与主权的政策。外部边界源自 WVS；但 WVS 海岸线数据已过时，通常偏移数百米至一公里以上。每个要素是内部边界与外部海岸线（适用处）所围成的多边形区域，许多国家由多个要素组成，每个不相连区域一个。
+
+与详细 LSIB 相比，在此简化数据集中，每个国家的一些不相连区域已减少为单个要素。此外，它排除了中型与较小的岛屿。所得简化边界线相对详细 LSIB 线的偏移很少超过 100 米。312 个要素中的每一个，都是本数据集中描述的 284 个国家之一的几何的一部分。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2017 年；类型：矢量/表格。
 - 时间范围：2017-03-30 至 2017-03-30
-- 许可：proprietary
-- 关键词：borders, countries, dos, infrastructure-boundaries, political, table, usdos
 
-## 字段信息
+## 分辨率与规格
+
+- 数据类型：矢量/表格（FeatureCollection），在 Google Earth Engine 中调用
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
-| abbreviati | STRING | Country abbreviation |
-| country_co | STRING | [Two-letter FIPS country code](https://en.wikipedia.org/wiki/List_of_FIPS_country_codes) |
-| country_na | STRING | US-recognized country name |
-| wld_rgn | STRING | Continental region, e.g. South America |
+| abbreviati | STRING | 国家缩写 |
+| country_co | STRING | [两位 FIPS 国家代码](https://en.wikipedia.org/wiki/List_of_FIPS_country_codes) |
+| country_na | STRING | 美国承认的国家名称 |
+| wld_rgn | STRING | 大陆区域，如 South America |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做国际边界制图与地缘分析。
+- 按美国官方口径获取国家多边形。
+- 为全球统计提供国家边界底图。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.FeatureCollection('USDOS/LSIB_SIMPLE/2017');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`USDOS/LSIB_SIMPLE/2017`
+- 提供方：United States Department of State, Office of the Geographer、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/USDOS_LSIB_SIMPLE_2017
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：borders, countries, dos, infrastructure-boundaries, political, table, usdos
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 精确空间范围：经度 -180° 至 180°，纬度 -90° 至 90°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：2017-03-30 至 2017-03-30。〔来源：STAC extent.temporal.interval〕
+- 使用条款原文：There are no restrictions on use of this US public domain data.（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：gee:status = ready；version = 2017。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：United States Department of State, Office of the Geographer（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/USDOS/USDOS_LSIB_SIMPLE_2017.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [ESA WorldCereal 农业生态区（AEZ）v100](/pages/1c72ec66/)
+- [FAO GAUL 500 米简化版：全球行政区划图层 2015，国家边界](/pages/6acf3380/)
+- [FAO GAUL 500 米简化版：全球行政区划图层 2025，一级行政区划](/pages/b2ab3105/)
+- [FAO GAUL 500 米简化版：全球行政区划图层 2025，二级行政区划](/pages/313e2d03/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

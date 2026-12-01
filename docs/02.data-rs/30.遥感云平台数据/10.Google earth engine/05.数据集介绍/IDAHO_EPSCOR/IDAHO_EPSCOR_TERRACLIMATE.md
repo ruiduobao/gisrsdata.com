@@ -23,6 +23,12 @@ tags:
 
 # TerraClimate：全球陆地表面月度气候与气候水分平衡
 
+<!-- imgpipe:hero -->
+![TerraClimate：全球陆地表面月度气候与气候水分平衡 示例图](/img/datasets/a996bfa2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IDAHO_EPSCOR/TERRACLIMATE），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TerraClimate:  Monthly Climate and Climatic Water Balance for Global Terrestrial Surfaces, University of Idaho
 
 ## 这是什么数据

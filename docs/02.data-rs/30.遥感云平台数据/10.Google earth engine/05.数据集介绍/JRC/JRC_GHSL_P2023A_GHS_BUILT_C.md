@@ -23,6 +23,12 @@ tags:
 
 # GHSL：全球住区特征（10 米）2018（P2023A）
 
+<!-- imgpipe:hero -->
+![GHSL：全球住区特征（10 米）2018（P2023A） 示例图](/img/datasets/465f5706.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2023A/GHS_BUILT_C），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global settlement characteristics (10 m) 2018 (P2023A)
 
 ## 这是什么数据

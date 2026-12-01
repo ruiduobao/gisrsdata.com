@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Primary Humid Tropical Forests
 
+<!-- imgpipe:hero -->
+![Primary Humid Tropical Forests sample image](/img/datasets/9498083c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (UMD/GLAD/PRIMARY_HUMID_TROPICAL_FORESTS/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Primary Humid Tropical Forests
 
 ## What this dataset is
@@ -20,7 +26,7 @@ free-of-charge, and consistently processed Landsat imagery.
 ## Coverage and time range
 
 - Coverage: Spatial: global humid tropics; temporal: 2001; resolution: 30 m.
-- Time range: 2001-01-01 至 2002-01-01
+- Time range: 2001-01-01 to 2002-01-01
 
 ## Resolution and specifications
 
@@ -53,13 +59,13 @@ var dataset = ee.ImageCollection('UMD/GLAD/PRIMARY_HUMID_TROPICAL_FORESTS/v1');
 
 - License: proprietary
 - Keywords: forest, forest-biomass, glad, global, landsat-derived, umd
-- 数据引用：Turubanova S., Potapov P., Tyukavina, A., and Hansen M. (2018) Ongoing primary forest
+- Citation: Turubanova S., Potapov P., Tyukavina, A., and Hansen M. (2018) Ongoing primary forest
 loss in Brazil, Democratic Republic of the Congo, and Indonesia. Environmental
 Research Letters.
 [https://doi.org/10.1088/1748-9326/aacd1c](https://doi.org/10.1088/1748-9326/aacd1c)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

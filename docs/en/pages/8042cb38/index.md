@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CPC Global Unified Temperature
 
+<!-- imgpipe:hero -->
+![CPC Global Unified Temperature sample image](/img/datasets/8042cb38.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CPC/Temperature); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CPC Global Unified Temperature
 
 ## What this dataset is
@@ -26,7 +32,7 @@ for technical documentation.
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 1979 to 2026; resolution: 55,500 m.
-- Time range: 1979-01-01 至 2026-10-31
+- Time range: 1979-01-01 to 2026-10-31
 
 ## Resolution and specifications
 
@@ -62,7 +68,7 @@ var dataset = ee.ImageCollection('NOAA/CPC/Temperature');
 
 - License: proprietary
 - Keywords: climate, daily, noaa, precipitation, weather, weather-and-climate
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

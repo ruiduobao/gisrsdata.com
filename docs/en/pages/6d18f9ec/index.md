@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR AVHRR: Surface Reflectance, Version 5
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR: Surface Reflectance, Version 5 sample image](/img/datasets/6d18f9ec.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/AVHRR/SR/V5); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR AVHRR: Surface Reflectance, Version 5
 
 ## What this dataset is
@@ -35,7 +41,7 @@ these products from 2014-present.
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 1981 to 2013; resolution: 5,566 m.
-- Time range: 1981-06-24 至 2013-12-31
+- Time range: 1981-06-24 to 2013-12-31
 
 ## Resolution and specifications
 
@@ -78,14 +84,14 @@ var dataset = ee.ImageCollection('NOAA/CDR/AVHRR/SR/V5');
 
 - License: proprietary
 - Keywords: avhrr, cdr, daily, land, noaa, reflectance, satellite-imagery, sr
-- 数据引用：Eric Vermote, Chris Justice, Ivan Csiszar, Jeff Eidenshink, Ranga Myneni,
+- Citation: Eric Vermote, Chris Justice, Ivan Csiszar, Jeff Eidenshink, Ranga Myneni,
 Frederic Baret, Ed Masuoka, Robert Wolfe, Martin Claverie and NOAA CDR
 Program (2014): NOAA Climate Data Record (CDR) of AVHRR Surface Reflectance,
 Version 4. [indicate subset used]. NOAA National Climatic Data Center.
 
-- DOI：10.7289/V53776Z4
+- DOI: 10.7289/V53776Z4
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

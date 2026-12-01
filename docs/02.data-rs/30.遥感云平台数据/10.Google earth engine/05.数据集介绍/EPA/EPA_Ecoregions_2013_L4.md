@@ -15,6 +15,12 @@ tags:
 
 # 美国 EPA 生态区（四级）
 
+<!-- imgpipe:hero -->
+![美国 EPA 生态区（四级） 示例图](/img/datasets/ac6dd98c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EPA/Ecoregions/2013/L4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：US EPA Ecoregions (Level IV)
 
 ## 这是什么数据

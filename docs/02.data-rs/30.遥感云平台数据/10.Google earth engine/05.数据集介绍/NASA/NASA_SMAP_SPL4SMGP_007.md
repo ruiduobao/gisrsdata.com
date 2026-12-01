@@ -18,6 +18,12 @@ tags:
 
 # SPL4SMGP.007 SMAP 四级全球 3 小时 9 千米地表与根区土壤水分 [已弃用]
 
+<!-- imgpipe:hero -->
+![SPL4SMGP.007 SMAP 四级全球 3 小时 9 千米地表与根区土壤水分 [已弃用] 示例图](/img/datasets/d36e17a5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/SMAP/SPL4SMGP/007），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SPL4SMGP.007 SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture [deprecated]
 
 ## 这是什么数据

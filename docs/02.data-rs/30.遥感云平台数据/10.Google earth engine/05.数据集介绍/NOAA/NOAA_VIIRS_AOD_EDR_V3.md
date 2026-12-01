@@ -16,6 +16,12 @@ tags:
 
 # VIIRS 气溶胶光学厚度与气溶胶粒径环境数据记录 V3
 
+<!-- imgpipe:hero -->
+![VIIRS 气溶胶光学厚度与气溶胶粒径环境数据记录 V3 示例图](/img/datasets/616d9456.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/AOD_EDR/V3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3
 
 ## 这是什么数据

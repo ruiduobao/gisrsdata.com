@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYDOCGA.006 Aqua Ocean Reflectance Daily Global 1km
 
+<!-- imgpipe:hero -->
+![MYDOCGA.006 Aqua Ocean Reflectance Daily Global 1km sample image](/img/datasets/8cb2175e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MYDOCGA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYDOCGA.006 Aqua Ocean Reflectance Daily Global 1km
 
 ## What this dataset is
@@ -18,7 +24,7 @@ as the tiles produced are land tiles.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2023; resolution: 1 km.
-- Time range: 2002-07-04 至 2023-02-25
+- Time range: 2002-07-04 to 2023-02-25
 
 ## Resolution and specifications
 
@@ -67,12 +73,12 @@ var dataset = ee.ImageCollection('MODIS/006/MYDOCGA');
 
 - License: proprietary
 - Keywords: aqua, daily, global, modis, mydocga, nasa, oceans, reflectance, satellite-imagery, sr, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MYDOCGA.006
+- DOI: 10.5067/MODIS/MYDOCGA.006
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

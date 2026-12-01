@@ -18,6 +18,12 @@ tags:
 
 # OpenET 集合逐月蒸散发 v2.0 [已弃用]
 
+<!-- imgpipe:hero -->
+![OpenET 集合逐月蒸散发 v2.0 [已弃用] 示例图](/img/datasets/016dc2cd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenET/ENSEMBLE/CONUS/GRIDMET/MONTHLY/v2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenET Ensemble Monthly Evapotranspiration v2.0 [deprecated]
 
 ## 这是什么数据

@@ -17,6 +17,12 @@ tags:
 
 # GEOS-CF rpl htf v1：戈达德地球观测系统成分预报
 
+<!-- imgpipe:hero -->
+![GEOS-CF rpl htf v1：戈达德地球观测系统成分预报 示例图](/img/datasets/9a7ef21b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GEOS-CF/v1/rpl/htf），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEOS-CF rpl htf v1: Goddard Earth Observing System Composition Forecast
 
 ## 这是什么数据

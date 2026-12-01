@@ -19,6 +19,12 @@ tags:
 
 # 全球 PALSAR-2/PALSAR 年度镶嵌图（第 2.5.0 版）
 
+<!-- imgpipe:hero -->
+![全球 PALSAR-2/PALSAR 年度镶嵌图（第 2.5.0 版） 示例图](/img/datasets/13015f55.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/PALSAR/YEARLY/SAR_EPOCH），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global PALSAR-2/PALSAR Yearly Mosaic, version 2.5.0
 
 ## 这是什么数据

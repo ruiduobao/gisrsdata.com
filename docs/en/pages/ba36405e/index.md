@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Ocean Color SMI: Standard Mapped Image MODIS Terra Data
 
+<!-- imgpipe:hero -->
+![Ocean Color SMI: Standard Mapped Image MODIS Terra Data sample image](/img/datasets/ba36405e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/OCEANDATA/MODIS-Terra/L3SMI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Ocean Color SMI: Standard Mapped Image MODIS Terra Data
 
 ## What this dataset is
@@ -24,7 +30,7 @@ Scale factor and offset are already applied.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 2000 to 2025; resolution: 4,616 m.
-- Time range: 2000-02-24 至 2025-11-29
+- Time range: 2000-02-24 to 2025-11-29
 
 ## Resolution and specifications
 
@@ -81,13 +87,13 @@ var dataset = ee.ImageCollection('NASA/OCEANDATA/MODIS-Terra/L3SMI');
 
 - License: proprietary
 - Keywords: biology, chlorophyll, modis, nasa, oceandata, oceans, reflectance, sst, temperature, weather
-- 数据引用：NASA Goddard Space Flight Center, Ocean Ecology Laboratory, Ocean Biology
+- Citation: NASA Goddard Space Flight Center, Ocean Ecology Laboratory, Ocean Biology
 Processing Group. Moderate-resolution Imaging Spectroradiometer
 (MODIS) Aqua Ocean Color Data, NASA OB.DAAC, Greenbelt, MD, USA.
 
-- DOI：10.5067/GHMDT-2PJ19
+- DOI: 10.5067/GHMDT-2PJ19
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

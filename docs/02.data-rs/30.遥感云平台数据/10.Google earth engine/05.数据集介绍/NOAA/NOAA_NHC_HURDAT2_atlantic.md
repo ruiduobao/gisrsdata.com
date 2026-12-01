@@ -17,6 +17,12 @@ tags:
 
 # NOAA NHC HURDAT2 大西洋飓风目录
 
+<!-- imgpipe:hero -->
+![NOAA NHC HURDAT2 大西洋飓风目录 示例图](/img/datasets/8e9e1c36.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/NHC/HURDAT2/atlantic），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA NHC HURDAT2 Atlantic Hurricane Catalog
 
 ## 这是什么数据

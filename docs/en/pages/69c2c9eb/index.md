@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NCEP/NCAR Reanalysis Data, Water Vapor [deprecated]
 
+<!-- imgpipe:hero -->
+![NCEP/NCAR Reanalysis Data, Water Vapor [deprecated] sample image](/img/datasets/69c2c9eb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NCEP_RE/surface_wv); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NCEP/NCAR Reanalysis Data, Water Vapor [deprecated]
 
 ## What this dataset is
@@ -26,7 +32,7 @@ updated.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1948 to 2026; resolution: 278,300 m.
-- Time range: 1948-01-01 至 2026-03-18
+- Time range: 1948-01-01 to 2026-03-18
 
 ## Resolution and specifications
 
@@ -59,12 +65,12 @@ var dataset = ee.ImageCollection('NCEP_RE/surface_wv');
 
 - License: proprietary
 - Keywords: atmosphere, climate, geophysical, ncep, noaa, precipitable, reanalysis, vapor, weather-and-climate
-- 数据引用：Kalnay et al., 1996, The NCEP/NCAR 40-Year Reanalysis Project. Bull. Amer.
+- Citation: Kalnay et al., 1996, The NCEP/NCAR 40-Year Reanalysis Project. Bull. Amer.
 Meteor. Soc., 77, 437-471.
 [doi:10.1175/1520-0477(1996)077<0437:TNYRP\\>2.0.CO;2](https://doi.org/10.1175/1520-0477(1996)077<0437:TNYRP>2.0.CO;2).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

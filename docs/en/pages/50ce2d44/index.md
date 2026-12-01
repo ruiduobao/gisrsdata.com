@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 7 Collection 2 Tier 1 and Real-Time data Raw Scenes
 
+<!-- imgpipe:hero -->
+![USGS Landsat 7 Collection 2 Tier 1 and Real-Time data Raw Scenes sample image](/img/datasets/50ce2d44.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LE07/C02/T1_RT); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 7 Collection 2 Tier 1 and Real-Time data Raw Scenes
 
 ## What this dataset is
@@ -38,7 +44,7 @@ Note that [Landsat 7's orbit has been drifting to an earlier acquisition time si
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1999 to 2024; resolution: 15-60 m (multispectral 30 m).
-- Time range: 1999-05-28 至 2024-01-19
+- Time range: 1999-05-28 to 2024-01-19
 
 ## Resolution and specifications
 
@@ -84,7 +90,7 @@ var dataset = ee.ImageCollection('LANDSAT/LE07/C02/T1_RT');
 
 - License: PDDL-1.0
 - Keywords: c2, etm, global, l7, landsat, le7, nrt, radiance, rt, satellite-imagery, t1, tier1, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -20,6 +20,12 @@ tags:
 
 # 哨兵-5P 近实时云属性（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 近实时云属性（L3） 示例图](/img/datasets/1637d632.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/NRTI/L3_CLOUD），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P NRTI CLOUD: Near Real-Time Cloud Properties
 
 ## 这是什么数据

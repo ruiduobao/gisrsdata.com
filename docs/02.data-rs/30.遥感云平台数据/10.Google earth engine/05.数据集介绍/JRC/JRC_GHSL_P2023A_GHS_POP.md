@@ -16,6 +16,12 @@ tags:
 
 # GHSL：全球人口表面 1975–2030（P2023A）
 
+<!-- imgpipe:hero -->
+![GHSL：全球人口表面 1975–2030（P2023A） 示例图](/img/datasets/cf948667.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2023A/GHS_POP），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global population surfaces 1975-2030 (P2023A)
 
 ## 这是什么数据

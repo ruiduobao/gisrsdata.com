@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Daymet V3: Daily Surface Weather and Climatological Summaries [deprecated]
 
+<!-- imgpipe:hero -->
+![Daymet V3: Daily Surface Weather and Climatological Summaries [deprecated] sample image](/img/datasets/b11f9c4f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/ORNL/DAYMET_V3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Daymet V3: Daily Surface Weather and Climatological Summaries [deprecated]
 
 ## What this dataset is
@@ -28,7 +34,7 @@ of inputs including:
 ## Coverage and time range
 
 - Coverage: Coverage: North America (United States, Mexico, Canada, Hawaii, and Puerto Rico); time span: 1980 to 2019; resolution: 1,000 m.
-- Time range: 1980-01-01 至 2019-12-31
+- Time range: 1980-01-01 to 2019-12-31
 
 ## Resolution and specifications
 
@@ -70,13 +76,13 @@ var dataset = ee.ImageCollection('NASA/ORNL/DAYMET_V3');
 
 - License: proprietary
 - Keywords: climate, daily, daylight, daymet, flux, geophysical, nasa, ornl, precipitation, radiation, snow, temperature, vapor, water, weather, weather-and-climate
-- 数据引用：Thornton, P.E., M.M. Thornton, B.W. Mayer, Y. Wei, R. Devarakonda,
+- Citation: Thornton, P.E., M.M. Thornton, B.W. Mayer, Y. Wei, R. Devarakonda,
 R.S.Vose, and R.B. Cook. {YEAR}. Daymet: Daily Surface Weather Data on a
 1-km Grid for North America, Version3. ORNL DAAC, Oak Ridge, Tennessee, USA
 
-- DOI：10.3334/ORNLDAAC/1328
+- DOI: 10.3334/ORNLDAAC/1328
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

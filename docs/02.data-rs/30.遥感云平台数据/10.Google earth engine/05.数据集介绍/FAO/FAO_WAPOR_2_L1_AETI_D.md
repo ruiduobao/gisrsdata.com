@@ -16,6 +16,12 @@ tags:
 
 # WaPOR 实际蒸散发与截留 2.0
 
+<!-- imgpipe:hero -->
+![WaPOR 实际蒸散发与截留 2.0 示例图](/img/datasets/f46d014b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/WAPOR/2/L1_AETI_D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：WAPOR Actual Evapotranspiration and Interception 2.0
 
 ## 这是什么数据

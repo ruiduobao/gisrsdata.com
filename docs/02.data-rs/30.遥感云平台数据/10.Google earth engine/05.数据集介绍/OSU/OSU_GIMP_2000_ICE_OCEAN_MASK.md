@@ -19,6 +19,12 @@ tags:
 
 # 格陵兰冰与海洋掩膜——格陵兰制图项目（GIMP）
 
+<!-- imgpipe:hero -->
+![格陵兰冰与海洋掩膜——格陵兰制图项目（GIMP） 示例图](/img/datasets/e7d855f1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OSU/GIMP/2000_ICE_OCEAN_MASK），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Greenland Ice & Ocean Mask - Greenland Mapping Project (GIMP)
 
 ## 这是什么数据

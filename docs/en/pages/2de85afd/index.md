@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ERA5 Hourly — ECMWF Climate Reanalysis
 
+<!-- imgpipe:hero -->
+![ERA5 Hourly — ECMWF Climate Reanalysis sample image](/img/datasets/2de85afd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/ERA5/HOURLY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ERA5 Hourly - ECMWF Climate Reanalysis
 
 ## What this dataset is
@@ -23,7 +29,7 @@ Data is available from 1940 to the present.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1940-01-01 至 2026-10-28
+- Time range: 1940-01-01 to 2026-10-28
 - Cadence: Hourly
 
 ## Resolution and specifications
@@ -136,10 +142,10 @@ var dataset = ee.ImageCollection('ECMWF/ERA5/HOURLY');
 
 - License: proprietary
 - Keywords: atmosphere, climate, copernicus, ecmwf, era5, hourly, precipitation, pressure, radiation, reanalysis, temperature, weather, weather-and-climate, wind
-- 数据引用：Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horanyi, A., Munoz-Sabater, J., ... & Thepaut, J. N. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999-2049.
+- Citation: Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horanyi, A., Munoz-Sabater, J., ... & Thepaut, J. N. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999-2049.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

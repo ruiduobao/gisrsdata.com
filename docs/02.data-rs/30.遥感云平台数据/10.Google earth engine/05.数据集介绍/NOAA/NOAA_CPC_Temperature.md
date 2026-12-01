@@ -17,6 +17,12 @@ tags:
 
 # CPC 全球统一温度
 
+<!-- imgpipe:hero -->
+![CPC 全球统一温度 示例图](/img/datasets/8042cb38.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CPC/Temperature），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CPC Global Unified Temperature
 
 ## 这是什么数据

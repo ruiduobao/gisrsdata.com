@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # England 1m Composite DTM/DSM (Environment Agency)
 
+<!-- imgpipe:hero -->
+![England 1m Composite DTM/DSM (Environment Agency) sample image](/img/datasets/365d0f47.jpg)
+
+*Sample image from the Google Earth Engine data catalog (UK/EA/ENGLAND_1M_TERRAIN/2022); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: England 1m Composite DTM/DSM (Environment Agency)
 
 ## What this dataset is
@@ -60,7 +66,7 @@ composites had a vertical accuracy of +/-15cm root-mean-square error.
 ## Coverage and time range
 
 - Coverage: Spatial: England (about 99%); temporal: surveys 2000 to 2022 composited; resolution: 1 m.
-- Time range: 2000-06-06 至 2022-04-02
+- Time range: 2000-06-06 to 2022-04-02
 
 ## Resolution and specifications
 
@@ -95,7 +101,7 @@ var dataset = ee.Image('UK/EA/ENGLAND_1M_TERRAIN/2022');
 
 - License: proprietary
 - Keywords: dem, elevation, elevation-topography, lidar
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

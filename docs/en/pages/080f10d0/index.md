@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 8 Collection 2 Tier 1 Raw Scenes
 
+<!-- imgpipe:hero -->
+![USGS Landsat 8 Collection 2 Tier 1 Raw Scenes sample image](/img/datasets/080f10d0.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LC08/C02/T1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 8 Collection 2 Tier 1 Raw Scenes
 
 ## What this dataset is
@@ -25,7 +31,7 @@ docs](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collections)
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2013 to present; resolution: 15-100 m (multispectral 30 m).
-- Time range: 2013-03-18 至 2026-10-26
+- Time range: 2013-03-18 to 2026-10-26
 
 ## Resolution and specifications
 
@@ -73,7 +79,7 @@ var dataset = ee.ImageCollection('LANDSAT/LC08/C02/T1');
 
 - License: PDDL-1.0
 - Keywords: c2, global, l8, landsat, lc8, oli-tirs, radiance, satellite-imagery, t1, tier1, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -20,6 +20,12 @@ tags:
 
 # JRC 月度水体历史 v1.1（已弃用）
 
+<!-- imgpipe:hero -->
+![JRC 月度水体历史 v1.1（已弃用） 示例图](/img/datasets/ccbf5048.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GSW1_1/MonthlyHistory），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：JRC Monthly Water History, v1.1 [deprecated]
 
 ## 这是什么数据

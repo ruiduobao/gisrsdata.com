@@ -23,6 +23,12 @@ tags:
 
 # NLDAS-2：北美陆地数据同化系统强迫场
 
+<!-- imgpipe:hero -->
+![NLDAS-2：北美陆地数据同化系统强迫场 示例图](/img/datasets/4a88073a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/NLDAS/FORA0125_H002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NLDAS-2: North American Land Data Assimilation System Forcing Fields
 
 ## 这是什么数据

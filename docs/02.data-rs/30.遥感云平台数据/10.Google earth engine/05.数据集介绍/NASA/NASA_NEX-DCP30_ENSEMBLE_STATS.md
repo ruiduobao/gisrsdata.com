@@ -21,6 +21,12 @@ tags:
 
 # NEX-DCP30：NASA 地球交换降尺度气候预估的集合统计
 
+<!-- imgpipe:hero -->
+![NEX-DCP30：NASA 地球交换降尺度气候预估的集合统计 示例图](/img/datasets/866319af.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/NEX-DCP30_ENSEMBLE_STATS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NEX-DCP30: Ensemble Stats for NASA Earth Exchange Downscaled Climate Projections
 
 ## 这是什么数据

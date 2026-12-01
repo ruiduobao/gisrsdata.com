@@ -21,6 +21,12 @@ tags:
 
 # MYD09GQ.061 Aqua 地表反射率日产品全球 250 米
 
+<!-- imgpipe:hero -->
+![MYD09GQ.061 Aqua 地表反射率日产品全球 250 米 示例图](/img/datasets/05a2b721.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD09GQ），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09GQ.061 Aqua Surface Reflectance Daily Global 250m
 
 ## 这是什么数据

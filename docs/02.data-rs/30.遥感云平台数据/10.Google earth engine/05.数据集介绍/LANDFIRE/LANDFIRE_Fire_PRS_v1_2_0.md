@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE PRS（置换严重度火百分比）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE PRS（置换严重度火百分比）v1.2.0 示例图](/img/datasets/e2c45982.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/PRS/v1_2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE PRS (Percent of Replacement-severity Fire) v1.2.0
 
 ## 这是什么数据

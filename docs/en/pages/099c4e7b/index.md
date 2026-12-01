@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GCOM-C/SGLI L3 Leaf Area Index (V1)
 
+<!-- imgpipe:hero -->
+![GCOM-C/SGLI L3 Leaf Area Index (V1) sample image](/img/datasets/099c4e7b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/GCOM-C/L3/LAND/LAI/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GCOM-C/SGLI L3 Leaf Area Index (V1)
 
 ## What this dataset is
@@ -31,7 +37,7 @@ and a multi-angle observation function.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1 January 2018 to 28 June 2020; resolution: about 4,638 m.
-- Time range: 2018-01-01 至 2020-06-28
+- Time range: 2018-01-01 to 2020-06-28
 
 ## Resolution and specifications
 
@@ -65,11 +71,11 @@ var dataset = ee.ImageCollection('JAXA/GCOM-C/L3/LAND/LAI/V1');
 
 - License: proprietary
 - Keywords: g-portal, gcom, gcom-c, jaxa, lai, land, leaf-area-index, vegetation-indices
-- 数据引用：Ono, Y. (Nov. 2011). GCOM-C1 / SGLI LAI Product Algorithm Theoretical Basis Document
+- Citation: Ono, Y. (Nov. 2011). GCOM-C1 / SGLI LAI Product Algorithm Theoretical Basis Document
 (Version 1). Retrieved from [https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver1/Ono_Y_ATBD.pdf](https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver1/Ono_Y_ATBD.pdf)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

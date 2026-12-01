@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 V1.0
 
+<!-- imgpipe:hero -->
+![OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 V1.0 sample image](/img/datasets/8c150ee4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OPERA/RTC/L2_V1/S1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 V1.0
 
 ## What this dataset is
@@ -37,7 +43,7 @@ layers are available in the associated
 ## Coverage and time range
 
 - Coverage: Spatial: near-global; temporal: 2016 to present; resolution: 30 m.
-- Time range: 2016-04-14 至 2026-11-02
+- Time range: 2016-04-14 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -74,14 +80,14 @@ var dataset = ee.ImageCollection('OPERA/RTC/L2_V1/S1');
 
 - License: CC0-1.0
 - Keywords: backscatter, jpl, nasa, opera, polarization, radar, sar, satellite-imagery, sentinel1-derived
-- 数据引用：NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR
+- Citation: NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR
 Backscatter from Sentinel-1 validated product (Version 1) [Data set].
 NASA Alaska Satellite Facility Distributed Active Archive Center.
 [doi:10.5067/SNWG/OPERA_L2_RTC-S1_V1](https://doi.org/10.5067/SNWG/OPERA_L2_RTC-S1_V1)
 
-- DOI：10.5067/SNWG/OPERA_L2_RTC-S1_V1
+- DOI: 10.5067/SNWG/OPERA_L2_RTC-S1_V1
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

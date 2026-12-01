@@ -21,6 +21,12 @@ tags:
 
 # 全球 ALOS 连续热量-日照负荷指数（CHILI）
 
+<!-- imgpipe:hero -->
+![全球 ALOS 连续热量-日照负荷指数（CHILI） 示例图](/img/datasets/91d663d7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/ALOS_CHILI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global ALOS CHILI (Continuous Heat-Insolation Load Index)
 
 ## 这是什么数据

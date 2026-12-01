@@ -20,6 +20,12 @@ tags:
 
 # LANDFIRE EVT（现有植被类型）v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE EVT（现有植被类型）v1.4.0 示例图](/img/datasets/deaeeab0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Vegetation/EVT/v1_4_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE EVT (Existing Vegetation Type) v1.4.0
 
 ## 这是什么数据

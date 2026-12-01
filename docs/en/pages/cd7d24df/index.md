@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TRMM 3B42: 3-Hourly Precipitation Estimates
 
+<!-- imgpipe:hero -->
+![TRMM 3B42: 3-Hourly Precipitation Estimates sample image](/img/datasets/cd7d24df.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TRMM/3B42); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TRMM 3B42: 3-Hourly Precipitation Estimates
 
 ## What this dataset is
@@ -23,7 +29,7 @@ for details.
 ## Coverage and time range
 
 - Coverage: Spatial: global (tropics and mid-latitudes); temporal: 1998 to 2019 (3-hourly); resolution: 27,830 m (0.25 degree).
-- Time range: 1998-01-01 至 2019-12-31
+- Time range: 1998-01-01 to 2019-12-31
 
 ## Resolution and specifications
 
@@ -68,14 +74,14 @@ var dataset = ee.ImageCollection('TRMM/3B42');
 
 - License: proprietary
 - Keywords: 3-hourly, climate, geophysical, jaxa, nasa, precipitation, rainfall, trmm, weather
-- 数据引用：Adler, R.F., G.J. Huffman, A. Chang, R. Ferraro, P. Xie, J. Janowiak,
+- Citation: Adler, R.F., G.J. Huffman, A. Chang, R. Ferraro, P. Xie, J. Janowiak,
 B. Rudolf, U. Schneider, S. Curtis, D. Bolvin, A. Gruber, J. Susskind,
 P. Arkin, E.J. Nelkin, 2003: The Version 2 Global Precipitation
 Climatology Project (GPCP) Monthly Precipitation Analysis (1979-Present).
 J. Hydrometeor., 4(6), 1147-1167.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

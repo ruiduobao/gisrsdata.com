@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Planet SkySat Public Ortho Imagery, RGB
 
+<!-- imgpipe:hero -->
+![Planet SkySat Public Ortho Imagery, RGB sample image](/img/datasets/0bb60bdd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (SKYSAT/GEN-A/PUBLIC/ORTHO/RGB); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Planet SkySat Public Ortho Imagery, RGB
 
 ## What this dataset is
@@ -29,7 +35,7 @@ to 1m for off-nadir images).
 ## Coverage and time range
 
 - Coverage: Spatial: selected areas globally; temporal: 2014 to 2016; resolution: ~0.8 m.
-- Time range: 2014-07-03 至 2016-12-24
+- Time range: 2014-07-03 to 2016-12-24
 
 ## Resolution and specifications
 
@@ -64,9 +70,9 @@ var dataset = ee.ImageCollection('SKYSAT/GEN-A/PUBLIC/ORTHO/RGB');
 
 - License: CC-BY-4.0
 - Keywords: highres, pansharpened, planet, rgb, satellite-imagery, skysat
-- 数据引用：© \<year\> Planet Labs Inc.
+- Citation: © \<year\> Planet Labs Inc.
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

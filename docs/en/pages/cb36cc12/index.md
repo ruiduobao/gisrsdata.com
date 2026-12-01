@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Actual Evapotranspiration for Australia (CMRSET Landsat V2.2)
 
+<!-- imgpipe:hero -->
+![Actual Evapotranspiration for Australia (CMRSET Landsat V2.2) sample image](/img/datasets/cb36cc12.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TERN/AET/CMRSET_LANDSAT_V2_2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Actual Evapotranspiration for Australia (CMRSET Landsat V2.2)
 
 ## What this dataset is
@@ -44,7 +50,7 @@ tom.vanniel@csiro.au, jamie.vleeshouwer@csiro.au.
 ## Coverage and time range
 
 - Coverage: Spatial: Australia; temporal: 2000 to 2026 (monthly); resolution: 30 m.
-- Time range: 2000-02-01 至 2026-06-01
+- Time range: 2000-02-01 to 2026-06-01
 
 ## Resolution and specifications
 
@@ -78,7 +84,7 @@ var dataset = ee.ImageCollection('TERN/AET/CMRSET_LANDSAT_V2_2');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, australia, csiro, evaporation, evapotranspiration, landsat-derived, tern, viirs-derived, water-vapor
-- 数据引用：Juan P. Guerschman, Tim R. McVicar, Jamie Vleeshower, Thomas G. Van Niel,
+- Citation: Juan P. Guerschman, Tim R. McVicar, Jamie Vleeshower, Thomas G. Van Niel,
 Jorge L. Peña-Arancibia, Yun Chen. Estimating actual evapotranspiration at
 field-to-continent scales by calibrating the CMRSET algorithm with MODIS,
 VIIRS, Landsat and Sentinel-2 data, Journal of Hydrology, Volume 605, 2022,
@@ -86,9 +92,9 @@ VIIRS, Landsat and Sentinel-2 data, Journal of Hydrology, Volume 605, 2022,
 [doi:10.1016/j.jhydrol.2021.127318](
   https://doi.org/10.1016/j.jhydrol.2021.127318).
 
-- DOI：10.1016/j.jhydrol.2021.127318
+- DOI: 10.1016/j.jhydrol.2021.127318
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

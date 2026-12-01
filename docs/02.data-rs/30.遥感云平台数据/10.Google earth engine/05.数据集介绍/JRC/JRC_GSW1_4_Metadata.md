@@ -18,6 +18,12 @@ tags:
 
 # JRC 全球地表水元数据 v1.4
 
+<!-- imgpipe:hero -->
+![JRC 全球地表水元数据 v1.4 示例图](/img/datasets/1f03ce37.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GSW1_4/Metadata），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：JRC Global Surface Water Metadata, v1.4
 
 ## 这是什么数据

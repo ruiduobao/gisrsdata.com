@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Landsat-derived Forest Age for Canada 2019
 
+<!-- imgpipe:hero -->
+![Landsat-derived Forest Age for Canada 2019 sample image](/img/datasets/65b34141.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CANADA/NFIS/NTEMS/CA_FOREST_AGE); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Landsat-derived forest age for Canada 2019
 
 ## What this dataset is
@@ -16,7 +22,7 @@ Forest age is determined in three ways, in decreasing order of accuracy: where a
 ## Coverage and time range
 
 - Coverage: Canada's forested ecozones
-- Time range: 2019-01-01 至 2020-01-01
+- Time range: 2019-01-01 to 2020-01-01
 
 ## Resolution and specifications
 
@@ -49,7 +55,7 @@ var dataset = ee.ImageCollection('CANADA/NFIS/NTEMS/CA_FOREST_AGE');
 
 - License: CC-BY-4.0
 - Keywords: canada, forest, forest-biomass
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

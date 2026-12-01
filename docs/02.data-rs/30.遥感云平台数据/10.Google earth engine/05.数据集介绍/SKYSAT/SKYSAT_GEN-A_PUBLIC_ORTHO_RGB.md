@@ -17,6 +17,12 @@ tags:
 
 # Planet SkySat 公共正射影像，RGB
 
+<!-- imgpipe:hero -->
+![Planet SkySat 公共正射影像，RGB 示例图](/img/datasets/0bb60bdd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（SKYSAT/GEN-A/PUBLIC/ORTHO/RGB），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Planet SkySat Public Ortho Imagery, RGB
 
 ## 这是什么数据

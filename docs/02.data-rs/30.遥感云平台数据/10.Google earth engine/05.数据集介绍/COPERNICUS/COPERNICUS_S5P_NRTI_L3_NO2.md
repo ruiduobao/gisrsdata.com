@@ -23,6 +23,12 @@ tags:
 
 # 哨兵-5P 近实时二氧化氮（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 近实时二氧化氮（L3） 示例图](/img/datasets/8b2b2e23.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/NRTI/L3_NO2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P NRTI NO2: Near Real-Time Nitrogen Dioxide
 
 ## 这是什么数据

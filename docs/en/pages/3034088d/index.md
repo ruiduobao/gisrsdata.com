@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global SRTM Landforms
 
+<!-- imgpipe:hero -->
+![Global SRTM Landforms sample image](/img/datasets/3034088d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CSP/ERGo/1_0/Global/SRTM_landforms); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global SRTM Landforms
 
 ## What this dataset is
@@ -16,7 +22,7 @@ The Conservation Science Partners (CSP) Ecologically Relevant Geomorphology (ERG
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2006-01-24 至 2011-05-13
+- Time range: 2006-01-24 to 2011-05-13
 
 ## Resolution and specifications
 
@@ -49,13 +55,13 @@ var dataset = ee.Image('CSP/ERGo/1_0/Global/SRTM_landforms');
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: aspect, csp, elevation, elevation-topography, ergo, geophysical, global, landforms, slope, topography
-- 数据引用：Theobald, D. M., Harrison-Atlas, D., Monahan, W. B., & Albano, C. M.
+- Citation: Theobald, D. M., Harrison-Atlas, D., Monahan, W. B., & Albano, C. M.
 (2015). Ecologically-relevant maps of landforms and physiographic diversity
 for climate adaptation planning. PloS one, 10(12),
 [e0143619](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0143619)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

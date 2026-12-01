@@ -21,6 +21,12 @@ tags:
 
 # VJ114IMGTDL_NRT 每日栅格：VIIRS（NOAA-20）375 米活火
 
+<!-- imgpipe:hero -->
+![VJ114IMGTDL_NRT 每日栅格：VIIRS（NOAA-20）375 米活火 示例图](/img/datasets/2b77b12f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/LANCE/NOAA20_VIIRS/C2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VJ114IMGTDL_NRT Daily Raster: VIIRS (NOAA-20) Band 375m Active Fire
 
 ## 这是什么数据

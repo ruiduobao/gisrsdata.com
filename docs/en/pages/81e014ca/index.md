@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEDI L2A table index
 
+<!-- imgpipe:hero -->
+![GEDI L2A table index sample image](/img/datasets/81e014ca.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GEDI02_A_002_INDEX); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEDI L2A table index
 
 ## What this dataset is
@@ -44,7 +50,7 @@ L4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)
 ## Coverage and time range
 
 - Coverage: Coverage: 51.6° N to 51.6° S globally; time span: 2019 to 2024; footprint about 25 m.
-- Time range: 2019-03-25 至 2024-11-29
+- Time range: 2019-03-25 to 2024-11-29
 
 ## Resolution and specifications
 
@@ -78,13 +84,13 @@ var dataset = ee.FeatureCollection('LARSE/GEDI/GEDI02_A_002_INDEX');
 
 - License: proprietary
 - Keywords: elevation, forest-biomass, gedi, larse, nasa, table, tree-cover, usgs
-- 数据引用：GEDI L2A Elevation and Height Metrics Data Global Footprint Level - GEDI02_A
+- Citation: GEDI L2A Elevation and Height Metrics Data Global Footprint Level - GEDI02_A
 Dubayah, R., M. Hofton, J. Blair, J. Armston, H. Tang, S. Luthcke. GEDI L2A
 Elevation and Height Metrics Data Global Footprint Level V002. 2021,
 distributed by NASA EOSDIS Land Processes DAAC. Accessed YYYY-MM-DD.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

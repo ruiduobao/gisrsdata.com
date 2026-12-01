@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ALOS/AVNIR-2 ORI
 
+<!-- imgpipe:hero -->
+![ALOS/AVNIR-2 ORI sample image](/img/datasets/d4abf354.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/ALOS/AVNIR-2/ORI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ALOS/AVNIR-2 ORI
 
 ## What this dataset is
@@ -22,7 +28,7 @@ Radar Topography Mission) DSM data otherwise.
 ## Coverage and time range
 
 - Coverage: Coverage: global (ALOS observation areas); time span: 26 April 2006 to 18 April 2011; resolution: 10 m.
-- Time range: 2006-04-26 至 2011-04-18
+- Time range: 2006-04-26 to 2011-04-18
 
 ## Resolution and specifications
 
@@ -58,7 +64,7 @@ var dataset = ee.ImageCollection('JAXA/ALOS/AVNIR-2/ORI');
 
 - License: proprietary
 - Keywords: alos, avnir-2, eorc, jaxa, orthophoto, satellite-imagery, visible
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

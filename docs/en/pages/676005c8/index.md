@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Brazil Forest Imagery Dataset 2008: Visual Basemap
 
+<!-- imgpipe:hero -->
+![Brazil Forest Imagery Dataset 2008: Visual Basemap sample image](/img/datasets/676005c8.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/BRAZIL_FOREST_2008/V1/VISUAL); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Brazil Forest Imagery Dataset 2008: Visual Basemap
 
 ## What this dataset is
@@ -46,7 +52,7 @@ To access this dataset, please fill out the [request form](https://forms.gle/jQm
 ## Coverage and time range
 
 - Coverage: Brazil
-- Time range: 2007-01-01 至 2009-11-26
+- Time range: 2007-01-01 to 2009-11-26
 
 ## Resolution and specifications
 
@@ -85,7 +91,7 @@ var dataset = ee.Image('GOOGLE/BRAZIL_FOREST_2008/V1/VISUAL');
 
 - License: proprietary
 - Keywords: brazil, deforestation, forest-code, google, rgb, satellite-imagery, spot
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

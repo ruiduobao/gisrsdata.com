@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # JRC Monthly Water Recurrence, v1.4
 
+<!-- imgpipe:hero -->
+![JRC Monthly Water Recurrence, v1.4 sample image](/img/datasets/74e9569e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GSW1_4/MonthlyRecurrence); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: JRC Monthly Water Recurrence, v1.4
 
 ## What this dataset is
@@ -30,8 +36,8 @@ month over all years.
 
 ## Coverage and time range
 
-- Coverage: Coverage: global; time span: March 1984 to 2021 年 12 月; resolution: 30 m.
-- Time range: 1984-03-16 至 2022-01-01
+- Coverage: Coverage: global; time span: March 1984 to December 2021; resolution: 30 m.
+- Time range: 1984-03-16 to 2022-01-01
 
 ## Resolution and specifications
 
@@ -65,12 +71,12 @@ var dataset = ee.ImageCollection('JRC/GSW1_4/MonthlyRecurrence');
 
 - License: proprietary
 - Keywords: geophysical, google, history, jrc, landsat-derived, monthly, recurrence, surface, surface-ground-water, water
-- 数据引用：Jean-Francois Pekel, Andrew Cottam, Noel Gorelick, Alan S. Belward,
+- Citation: Jean-Francois Pekel, Andrew Cottam, Noel Gorelick, Alan S. Belward,
 High-resolution mapping of global surface water and its long-term changes.
 Nature 540, 418-422 (2016). ([doi:10.1038/nature20584](https://doi.org/10.1038/nature20584))
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

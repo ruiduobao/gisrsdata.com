@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD17A3.055: Terra Net Primary Production Yearly Global 1km [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD17A3.055: Terra Net Primary Production Yearly Global 1km [deprecated] sample image](/img/datasets/4841efce.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/055/MOD17A3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD17A3.055: Terra Net Primary Production Yearly Global 1km [deprecated]
 
 ## What this dataset is
@@ -28,7 +34,7 @@ this product, please consult [this document](https://lpdaac.usgs.gov/documents/1
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2014; resolution: 1 km.
-- Time range: 2000-01-01 至 2014-01-01
+- Time range: 2000-01-01 to 2014-01-01
 
 ## Resolution and specifications
 
@@ -63,11 +69,11 @@ var dataset = ee.ImageCollection('MODIS/055/MOD17A3');
 
 - License: proprietary
 - Keywords: global, gpp, mod17a3, modis, npp, photosynthesis, plant-productivity, productivity, psn, terra, yearly
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

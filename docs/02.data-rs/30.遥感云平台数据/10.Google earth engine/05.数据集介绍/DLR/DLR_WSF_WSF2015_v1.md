@@ -17,6 +17,12 @@ tags:
 
 # 世界居住区足迹 2015（WSF 2015）
 
+<!-- imgpipe:hero -->
+![世界居住区足迹 2015（WSF 2015） 示例图](/img/datasets/a545a891.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（DLR/WSF/WSF2015/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：World Settlement Footprint 2015
 
 ## 这是什么数据

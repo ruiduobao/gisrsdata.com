@@ -18,6 +18,12 @@ tags:
 
 # 全球摩擦面 2015 [已弃用]
 
+<!-- imgpipe:hero -->
+![全球摩擦面 2015 [已弃用] 示例图](/img/datasets/b510ae4f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/friction_surface_2015_v1_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Friction Surface 2015 [deprecated]
 
 ## 这是什么数据

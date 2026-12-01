@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA AVHRR Pathfinder Version 5.3 Collated Global 4km Sea Surface Temperature
 
+<!-- imgpipe:hero -->
+![NOAA AVHRR Pathfinder Version 5.3 Collated Global 4km Sea Surface Temperature sample image](/img/datasets/18f0f810.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/SST_PATHFINDER/V53); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA AVHRR Pathfinder Version 5.3 Collated Global 4km Sea Surface Temperature
 
 ## What this dataset is
@@ -37,7 +43,7 @@ Program for satellites.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1981 to 2023; resolution: 4,000 m.
-- Time range: 1981-08-24 至 2023-12-30
+- Time range: 1981-08-24 to 2023-12-30
 
 ## Resolution and specifications
 
@@ -77,14 +83,14 @@ var dataset = ee.ImageCollection('NOAA/CDR/SST_PATHFINDER/V53');
 
 - License: proprietary
 - Keywords: avhrr, noaa, oceans, pathfinder, sea-ice, sst, temperature, wind
-- 数据引用：Baker-Yeboah, S., K. Saha, D. Zhang, K. S. Casey, R. Evans,
+- Citation: Baker-Yeboah, S., K. Saha, D. Zhang, K. S. Casey, R. Evans,
 and K. A. Kilpatrick (2016). 'Pathfinder Version 5.3 AVHRR Sea Surface
 Temperature Climate Data Record', Fall AGU 2016 Poster
 (manuscript in progress)
 
-- DOI：10.7289/V52J68XX
+- DOI: 10.7289/V52J68XX
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

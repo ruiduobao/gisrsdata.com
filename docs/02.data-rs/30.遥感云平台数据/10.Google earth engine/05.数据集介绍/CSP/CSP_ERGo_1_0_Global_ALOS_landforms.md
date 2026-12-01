@@ -21,6 +21,12 @@ tags:
 
 # 全球 ALOS 地貌分类
 
+<!-- imgpipe:hero -->
+![全球 ALOS 地貌分类 示例图](/img/datasets/960bfb36.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/ALOS_landforms），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global ALOS Landforms
 
 ## 这是什么数据

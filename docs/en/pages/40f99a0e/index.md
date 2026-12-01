@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Decay Model Parameters
 
+<!-- imgpipe:hero -->
+![Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Decay Model Parameters sample image](/img/datasets/40f99a0e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Earth_Big_Data/GLOBAL_SEASONAL_S1/V2019/DECAY_MODEL_PARAMETERS); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Decay Model Parameters
 
 ## What this dataset is
@@ -47,7 +53,7 @@ period include:
 ## Coverage and time range
 
 - Coverage: Land masses and ice sheets, 82°N to 79°S
-- Time range: 2019-12-01 至 2020-12-01
+- Time range: 2019-12-01 to 2020-12-01
 
 ## Resolution and specifications
 
@@ -106,13 +112,13 @@ var dataset = ee.ImageCollection('Earth_Big_Data/GLOBAL_SEASONAL_S1/V2019/DECAY_
 
 - License: CC-BY-4.0
 - Keywords: earth-big-data, jpl, nasa, polarization, radar, sar, satellite-imagery, seasonal, sentinel1-derived
-- 数据引用：Kellndorfer, J., Cartus, O., Lavalle, M. et al. Global seasonal Sentinel-1
+- Citation: Kellndorfer, J., Cartus, O., Lavalle, M. et al. Global seasonal Sentinel-1
 interferometric coherence and backscatter data set. Sci Data 9, 73 (2022).
 [doi:10.1038/s41597-022-01189-6](https://doi.org/10.1038/s41597-022-01189-6).
 
-- DOI：10.1038/s41597-022-01189-6
+- DOI: 10.1038/s41597-022-01189-6
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

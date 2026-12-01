@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MCD12Q1.006 MODIS Land Cover Type Yearly Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MCD12Q1.006 MODIS Land Cover Type Yearly Global 500m [deprecated] sample image](/img/datasets/cee0bc6f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MCD12Q1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MCD12Q1.006 MODIS Land Cover Type Yearly Global 500m [deprecated]
 
 ## What this dataset is
@@ -19,7 +25,7 @@ specific classes.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2001 to 2020; resolution: 500 m.
-- Time range: 2001-01-01 至 2020-01-01
+- Time range: 2001-01-01 to 2020-01-01
 
 ## Resolution and specifications
 
@@ -67,12 +73,12 @@ var dataset = ee.ImageCollection('MODIS/006/MCD12Q1');
 
 - License: proprietary
 - Keywords: landcover, landuse-landcover, modis, nasa, usgs, yearly
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MCD12Q1.006
+- DOI: 10.5067/MODIS/MCD12Q1.006
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

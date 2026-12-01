@@ -19,6 +19,12 @@ tags:
 
 # NOAA CDR VIIRS LAI FAPAR：叶面积指数与吸收光合有效辐射分数，版本 1
 
+<!-- imgpipe:hero -->
+![NOAA CDR VIIRS LAI FAPAR：叶面积指数与吸收光合有效辐射分数，版本 1 示例图](/img/datasets/8b7e1f94.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/VIIRS/LAI_FAPAR/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR VIIRS LAI FAPAR: Leaf Area Index and Fraction of Absorbed Photosynthetically Active Radiation, Version 1
 
 ## 这是什么数据

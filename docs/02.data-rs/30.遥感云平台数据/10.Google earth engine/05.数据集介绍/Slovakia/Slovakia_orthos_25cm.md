@@ -13,6 +13,12 @@ tags:
 
 # 斯洛伐克正射影像
 
+<!-- imgpipe:hero -->
+![斯洛伐克正射影像 示例图](/img/datasets/98803e4e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Slovakia/orthos/25cm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Slovakia orthophotos
 
 ## 这是什么数据

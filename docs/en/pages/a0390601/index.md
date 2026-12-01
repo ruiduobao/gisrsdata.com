@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CryoSat-2 Antarctica 1 km DEM
 
+<!-- imgpipe:hero -->
+![CryoSat-2 Antarctica 1 km DEM sample image](/img/datasets/a0390601.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CPOM/CryoSat2/ANTARCTICA_DEM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CryoSat-2 Antarctica 1km DEM
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The DEM uncertainty rises in regions of high slope, especially where elevation m
 ## Coverage and time range
 
 - Coverage: Antarctica
-- Time range: 2010-07-01 至 2016-07-01
+- Time range: 2010-07-01 to 2016-07-01
 
 ## Resolution and specifications
 
@@ -55,14 +61,14 @@ var dataset = ee.Image('CPOM/CryoSat2/ANTARCTICA_DEM');
 
 - License: proprietary
 - Keywords: antarctica, cpom, cryosat-2, dem, elevation, elevation-topography, polar
-- 数据引用：Slater, T., Shepherd, A., McMillan, M., Muir, A., Gilbert, L.,
+- Citation: Slater, T., Shepherd, A., McMillan, M., Muir, A., Gilbert, L.,
 Hogg, A. E., Konrad, H. and Parrinello, T.: A new Digital Elevation
 Model of Antarctica derived from CryoSat-2 altimetry, The Cryosphere,
 [doi:10.5194/tc-2017-223](https://doi.org/10.5194/tc-2017-223), 2018
 
-- DOI：10.5194/tc-2017-223
+- DOI: 10.5194/tc-2017-223
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -22,6 +22,12 @@ tags:
 
 # OpenLandMap 长期地表温度逐月昼夜差
 
+<!-- imgpipe:hero -->
+![OpenLandMap 长期地表温度逐月昼夜差 示例图](/img/datasets/a6fac662.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/CLM/CLM_LST_MOD11A2-DAYNIGHT_M/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Long-term Land Surface Temperature Monthly Day-Night Difference
 
 ## 这是什么数据

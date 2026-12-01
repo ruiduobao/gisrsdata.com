@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TEMPO gridded ozone profile V04 (PROVISIONAL)
 
+<!-- imgpipe:hero -->
+![TEMPO gridded ozone profile V04 (PROVISIONAL) sample image](/img/datasets/6be5642d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/TEMPO/O3PROF_L3_V4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TEMPO gridded ozone profile V04 (PROVISIONAL)
 
 ## What this dataset is
@@ -43,7 +49,7 @@ surface:
 ## Coverage and time range
 
 - Coverage: Coverage: North America; time span: 2023 to 2026; resolution: 2,226 m.
-- Time range: 2023-08-02 至 2026-11-02
+- Time range: 2023-08-02 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -157,13 +163,13 @@ var dataset = ee.ImageCollection('NASA/TEMPO/O3PROF_L3_V4');
 
 - License: proprietary
 - Keywords: air-quality, nasa, ozone, pollution, satellite-imagery, tempo
-- 数据引用：NASA/LARC/SD/ASDC.(2025). TEMPO gridded ozone profile V04 (PROVISIONAL)
+- Citation: NASA/LARC/SD/ASDC.(2025). TEMPO gridded ozone profile V04 (PROVISIONAL)
 [Data set]. NASA Langley Atmospheric Science Data Center DAAC.
 Retrieved from [10.5067/IS-40E/TEMPO/O3PROF_L3.004](https://doi.org/10.5067/IS-40E/TEMPO/O3PROF_L3.004)
 
-- DOI：10.5067/IS-40E/TEMPO/O3PROF_L3.004
+- DOI: 10.5067/IS-40E/TEMPO/O3PROF_L3.004
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

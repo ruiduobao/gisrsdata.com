@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus DEM GLO-30 (deprecated)
 
+<!-- imgpipe:hero -->
+![Copernicus DEM GLO-30 (deprecated) sample image](/img/datasets/191e6d51.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/DEM/GLO30); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus DEM GLO-30: Global 30m Digital Elevation Model [deprecated]
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The DSM uses the EGM2008 vertical datum ([EPSG:3855](https://spatialreference.or
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2010-12-01 至 2015-01-31
+- Time range: 2010-12-01 to 2015-01-31
 
 ## Resolution and specifications
 
@@ -55,7 +61,7 @@ var dataset = ee.ImageCollection('COPERNICUS/DEM/GLO30');
 
 - License: proprietary
 - Keywords: copernicus, dem, elevation, elevation-topography, geophysical
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

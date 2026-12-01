@@ -23,6 +23,12 @@ tags:
 
 # ERA5-Land 静态变量 — ECMWF 气候再分析
 
+<!-- imgpipe:hero -->
+![ERA5-Land 静态变量 — ECMWF 气候再分析 示例图](/img/datasets/1932ca55.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/ERA5_LAND/STATIC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ERA5-Land Static - ECMWF Climate Reanalysis
 
 ## 这是什么数据

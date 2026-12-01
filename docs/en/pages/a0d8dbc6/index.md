@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GOES-18 MCMIPM Series ABI Level 2 Cloud and Moisture Imagery Mesoscale
 
+<!-- imgpipe:hero -->
+![GOES-18 MCMIPM Series ABI Level 2 Cloud and Moisture Imagery Mesoscale sample image](/img/datasets/a0d8dbc6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/GOES/18/MCMIPM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GOES-18 MCMIPM Series ABI Level 2 Cloud and Moisture Imagery Mesoscale
 
 ## What this dataset is
@@ -29,7 +35,7 @@ channel with status updates.
 ## Coverage and time range
 
 - Coverage: Coverage: mesoscale domains; time span: 2022 to 2026; resolution: 2,000 m.
-- Time range: 2022-05-11 至 2026-11-03
+- Time range: 2022-05-11 to 2026-11-03
 
 ## Resolution and specifications
 
@@ -93,11 +99,11 @@ var dataset = ee.ImageCollection('NOAA/GOES/18/MCMIPM');
 
 - License: proprietary
 - Keywords: abi, atmosphere, goes, goes-18, goes-t, goes-west, mcmip, nesdis, noaa, ospo, satellite-imagery, weather
-- 数据引用：Bah, Gunshor, Schmit, Generation of GOES-16 True Color Imagery without a
+- Citation: Bah, Gunshor, Schmit, Generation of GOES-16 True Color Imagery without a
 Green Band, 2018. [doi:10.1029/2018EA000379](https://doi.org/10.1029/2018EA000379)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

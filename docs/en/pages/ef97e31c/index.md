@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenLandMap Predicted Hapludalfs Probability
 
+<!-- imgpipe:hero -->
+![OpenLandMap Predicted Hapludalfs Probability sample image](/img/datasets/ef97e31c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenLandMap/SOL/SOL_GRTGROUP_USDA-SOILTAX-HAPLUDALFS_P/v01); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenLandMap Predicted Hapludalfs Probability
 
 ## What this dataset is
@@ -26,7 +32,7 @@ or if you have a question please use the following channels:
 ## Coverage and time range
 
 - Coverage: Spatial: global (excluding Antarctica); temporal: 1950 to 2018; resolution: 250 m.
-- Time range: 1950-01-01 至 2018-01-01
+- Time range: 1950-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -61,12 +67,12 @@ var dataset = ee.Image('OpenLandMap/SOL/SOL_GRTGROUP_USDA-SOILTAX-HAPLUDALFS_P/v
 
 - License: CC-BY-SA-4.0
 - Keywords: argillic, envirometrix, hapludalfs, opengeohub, openlandmap, soil
-- 数据引用：Tomislav Hengl, & Travis Nauman. (2018). Predicted USDA soil great groups at 250 m (probabilities) (Version v01) [Data set]. Zenodo.
+- Citation: Tomislav Hengl, & Travis Nauman. (2018). Predicted USDA soil great groups at 250 m (probabilities) (Version v01) [Data set]. Zenodo.
 [10.5281/zenodo.1476844](https://doi.org/10.5281/zenodo.1476844)
 
-- DOI：10.5281/zenodo.1476844
+- DOI: 10.5281/zenodo.1476844
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

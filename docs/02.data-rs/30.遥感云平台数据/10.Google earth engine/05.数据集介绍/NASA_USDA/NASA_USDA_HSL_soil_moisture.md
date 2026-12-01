@@ -18,6 +18,12 @@ tags:
 
 # NASA-USDA 全球土壤水分数据 [已弃用]
 
+<!-- imgpipe:hero -->
+![NASA-USDA 全球土壤水分数据 [已弃用] 示例图](/img/datasets/369d0375.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA_USDA/HSL/soil_moisture），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NASA-USDA Global Soil Moisture Data [deprecated]
 
 ## 这是什么数据

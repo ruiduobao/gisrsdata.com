@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # The Climate Hazards Center (CHC) Coupled Model Intercomparison Project Phase 6 (CHC-CMIP6)
 
+<!-- imgpipe:hero -->
+![The Climate Hazards Center (CHC) Coupled Model Intercomparison Project Phase 6 (CHC-CMIP6) sample image](/img/datasets/835f6143.jpg)
+
+*Sample image from the Google Earth Engine data catalog (UCSB/CHC/CMIP6/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: The Climate Hazards Center (CHC) Coupled Model Intercomparison Project Phase 6 (CHC-CMIP6)
 
 ## What this dataset is
@@ -33,7 +39,7 @@ Phase 6 (CHC-CMIP6)](https://chc.ucsb.edu/data/chc-cmip6).
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 1983 to 2016 observations and 2030/2050 projections (daily); resolution: 5,566 m (0.05 degree).
-- Time range: 1983-01-01 至 2016-12-31
+- Time range: 1983-01-01 to 2016-12-31
 
 ## Resolution and specifications
 
@@ -75,14 +81,14 @@ var dataset = ee.ImageCollection('UCSB/CHC/CMIP6/v1');
 
 - License: CC-BY-4.0
 - Keywords: climate, geophysical, precipitation, ucsb, weather
-- 数据引用：Williams, E., Funk, C., Peterson, P., & Tuholske, C. (2024). High resolution
+- Citation: Williams, E., Funk, C., Peterson, P., & Tuholske, C. (2024). High resolution
 climate change observations and projections for the evaluation of
 heat-related extremes. Scientific Data, 11(1), 261.
 [https://www.nature.com/articles/s41597-024-03074-w](https://www.nature.com/articles/s41597-024-03074-w)
 2015.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

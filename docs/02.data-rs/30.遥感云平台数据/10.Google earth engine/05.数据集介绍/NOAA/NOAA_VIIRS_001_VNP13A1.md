@@ -21,6 +21,12 @@ tags:
 
 # VNP13A1.001：VIIRS 植被指数 16 天 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![VNP13A1.001：VIIRS 植被指数 16 天 500 米 [已弃用] 示例图](/img/datasets/e2cab212.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP13A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP13A1.001: VIIRS Vegetation Indices 16-Day 500m [deprecated]
 
 ## 这是什么数据

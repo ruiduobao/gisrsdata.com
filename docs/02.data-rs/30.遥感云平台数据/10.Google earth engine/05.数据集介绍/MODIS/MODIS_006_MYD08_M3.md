@@ -23,6 +23,12 @@ tags:
 
 # MYD08_M3.006 Aqua 气溶胶云水汽臭氧月产品全球 1 度 CMG（已弃用）
 
+<!-- imgpipe:hero -->
+![MYD08_M3.006 Aqua 气溶胶云水汽臭氧月产品全球 1 度 CMG（已弃用） 示例图](/img/datasets/6fa8c555.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MYD08_M3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD08_M3.006 Aqua Aerosol Cloud Water Vapor Ozone Monthly Global Product 1Deg CMG [deprecated]
 
 ## 这是什么数据

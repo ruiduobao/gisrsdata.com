@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ECMWF Near-Realtime IFS Wave Forecasts
 
+<!-- imgpipe:hero -->
+![ECMWF Near-Realtime IFS Wave Forecasts sample image](/img/datasets/2f7bc360.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/NRT_FORECAST/IFS/WAVE); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ECMWF Near-Realtime IFS Wave Forecasts
 
 ## What this dataset is
@@ -28,7 +34,7 @@ Sources files are available in the
 ## Coverage and time range
 
 - Coverage: Global oceans
-- Time range: 2024-11-12 至 2026-11-02
+- Time range: 2024-11-12 to 2026-11-02
 - Cadence: Twice daily
 
 ## Resolution and specifications
@@ -66,9 +72,9 @@ var dataset = ee.ImageCollection('ECMWF/NRT_FORECAST/IFS/WAVE');
 
 - License: CC-BY-4.0
 - Keywords: ecmwf, forecast, global, oceans, weather-and-climate
-- DOI：10.21957/open-data
+- DOI: 10.21957/open-data
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

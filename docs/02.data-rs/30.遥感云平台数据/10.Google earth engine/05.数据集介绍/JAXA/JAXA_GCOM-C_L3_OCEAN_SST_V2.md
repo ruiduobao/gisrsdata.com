@@ -19,6 +19,12 @@ tags:
 
 # GCOM-C/SGLI 三级海表温度产品（V2）
 
+<!-- imgpipe:hero -->
+![GCOM-C/SGLI 三级海表温度产品（V2） 示例图](/img/datasets/f830a5c2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/GCOM-C/L3/OCEAN/SST/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GCOM-C/SGLI L3 Sea Surface Temperature (V2)
 
 ## 这是什么数据

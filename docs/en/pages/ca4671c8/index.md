@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # LANDFIRE ESP CONUS (Environmental Site Potential) v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE ESP CONUS (Environmental Site Potential) v1.2.0 sample image](/img/datasets/ca4671c8.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDFIRE/Vegetation/ESP/v1_2_0/CONUS); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: LANDFIRE ESP CONUS (Environmental Site Potential) v1.2.0
 
 ## What this dataset is
@@ -38,7 +44,7 @@ classification and regression trees.
 ## Coverage and time range
 
 - Coverage: Coverage: contiguous US (CONUS); time: 2010; resolution: 30 m.
-- Time range: 2010-01-01 至 2010-12-31
+- Time range: 2010-01-01 to 2010-12-31
 
 ## Resolution and specifications
 
@@ -71,7 +77,7 @@ var dataset = ee.Image('LANDFIRE/Vegetation/ESP/v1_2_0/CONUS');
 
 - License: proprietary
 - Keywords: doi, fire, forest-biomass, landfire, nature-conservancy, usda, usgs, vegetation, wildfire
-- 数据引用：The suggested way to cite LANDFIRE products is specific to each product,
+- Citation: The suggested way to cite LANDFIRE products is specific to each product,
 so the model for citation is provided, with an example for a particular product.
 Producer. Year released. Product xxxxx:
 
@@ -89,7 +95,7 @@ Additional guidance on citation of LANDFIRE products can be found
 [here](https://landfire.gov/data/citation)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

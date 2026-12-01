@@ -17,6 +17,12 @@ tags:
 
 # Landsat Collection 2 Tier 1 二级 32 天 BAI 合成
 
+<!-- imgpipe:hero -->
+![Landsat Collection 2 Tier 1 二级 32 天 BAI 合成 示例图](/img/datasets/dadba6a4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/COMPOSITES/C02/T1_L2_32DAY_BAI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Collection 2 Tier 1 Level 2 32-Day BAI Composite
 
 ## 这是什么数据

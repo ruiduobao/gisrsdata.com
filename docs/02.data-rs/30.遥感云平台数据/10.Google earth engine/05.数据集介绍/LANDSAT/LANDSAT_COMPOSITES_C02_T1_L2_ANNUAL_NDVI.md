@@ -17,6 +17,12 @@ tags:
 
 # Landsat Collection 2 Tier 1 二级 年度 NDVI 合成
 
+<!-- imgpipe:hero -->
+![Landsat Collection 2 Tier 1 二级 年度 NDVI 合成 示例图](/img/datasets/efe68559.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/COMPOSITES/C02/T1_L2_ANNUAL_NDVI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Collection 2 Tier 1 Level 2 Annual NDVI Composite
 
 ## 这是什么数据

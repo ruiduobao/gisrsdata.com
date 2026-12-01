@@ -18,6 +18,12 @@ tags:
 
 # MOD13C1.061 Terra 植被指数 16 天 L3 全球 0.05 度气候建模网格
 
+<!-- imgpipe:hero -->
+![MOD13C1.061 Terra 植被指数 16 天 L3 全球 0.05 度气候建模网格 示例图](/img/datasets/7cbb8070.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD13C1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD13C1.061: Terra Vegetation Indices 16-Day L3 Global 0.05 Deg Climate Modeling Grid
 
 ## 这是什么数据

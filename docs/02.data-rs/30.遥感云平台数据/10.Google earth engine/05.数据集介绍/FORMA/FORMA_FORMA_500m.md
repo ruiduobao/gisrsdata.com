@@ -21,6 +21,12 @@ tags:
 
 # FORMA 全球森林观察毁林警报，500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![FORMA 全球森林观察毁林警报，500 米（已弃用） 示例图](/img/datasets/19a66aef.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FORMA/FORMA_500m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FORMA Global Forest Watch Deforestation Alerts, 500m [deprecated]
 
 ## 这是什么数据

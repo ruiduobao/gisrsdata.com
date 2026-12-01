@@ -16,6 +16,12 @@ tags:
 
 # MERIT DEM：多误差去除改进地形 DEM
 
+<!-- imgpipe:hero -->
+![MERIT DEM：多误差去除改进地形 DEM 示例图](/img/datasets/7e86fdfa.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MERIT/DEM/v1_0_3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MERIT DEM: Multi-Error-Removed Improved-Terrain DEM
 
 ## 这是什么数据

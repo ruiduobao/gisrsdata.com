@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Open Buildings V3 Polygons
 
+<!-- imgpipe:hero -->
+![Open Buildings V3 Polygons sample image](/img/datasets/93c5617e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/Research/open-buildings/v3/polygons); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Open Buildings V3 Polygons
 
 ## What this dataset is
@@ -35,7 +41,7 @@ Buildings dataset.
 ## Coverage and time range
 
 - Coverage: Africa, Latin America, Caribbean, South Asia and Southeast Asia
-- Time range: 2023-05-30 至 2023-05-30
+- Time range: 2023-05-30 to 2023-05-30
 
 ## Resolution and specifications
 
@@ -70,13 +76,13 @@ var dataset = ee.FeatureCollection('GOOGLE/Research/open-buildings/v3/polygons')
 
 - License: CC-BY-4.0
 - Keywords: africa, asia, building, built-up, open-buildings, population, south-asia, southeast-asia, structure, table
-- 数据引用：W. Sirko, S. Kashubin, M. Ritter, A. Annkah, Y.S.E. Bouchareb, Y. Dauphin,
+- Citation: W. Sirko, S. Kashubin, M. Ritter, A. Annkah, Y.S.E. Bouchareb, Y. Dauphin,
 D. Keysers, M. Neumann, M. Cisse, J.A. Quinn. Continental-scale building
 detection from high resolution satellite imagery.
 [arXiv:2107.12283](https://arxiv.org/abs/2107.12283), 2021.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

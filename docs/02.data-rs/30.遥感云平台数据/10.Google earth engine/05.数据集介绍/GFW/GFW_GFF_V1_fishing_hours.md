@@ -15,6 +15,12 @@ tags:
 
 # GFW（全球渔业观察）每日捕捞小时数
 
+<!-- imgpipe:hero -->
+![GFW（全球渔业观察）每日捕捞小时数 示例图](/img/datasets/7dfa6e21.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GFW/GFF/V1/fishing_hours），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GFW (Global Fishing Watch) Daily Fishing Hours
 
 ## 这是什么数据

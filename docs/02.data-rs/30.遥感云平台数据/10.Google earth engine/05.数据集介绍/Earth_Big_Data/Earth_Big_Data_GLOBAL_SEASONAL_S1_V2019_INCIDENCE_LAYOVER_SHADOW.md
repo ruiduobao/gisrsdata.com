@@ -20,6 +20,12 @@ tags:
 
 # 全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：入射角与叠掩阴影
 
+<!-- imgpipe:hero -->
+![全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：入射角与叠掩阴影 示例图](/img/datasets/008235d0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Earth_Big_Data/GLOBAL_SEASONAL_S1/V2019/INCIDENCE_LAYOVER_SHADOW），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Incidence Layover Shadow
 
 ## 这是什么数据

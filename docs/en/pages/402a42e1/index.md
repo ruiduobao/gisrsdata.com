@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET DisALEXI Monthly Evapotranspiration v2.0 [deprecated]
 
+<!-- imgpipe:hero -->
+![OpenET DisALEXI Monthly Evapotranspiration v2.0 [deprecated] sample image](/img/datasets/402a42e1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenET/DISALEXI/CONUS/GRIDMET/MONTHLY/v2_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET DisALEXI Monthly Evapotranspiration v2.0 [deprecated]
 
 ## What this dataset is
@@ -25,7 +31,7 @@ resolve individual farm fields and other landscape features.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 2001 to 2024 (monthly); resolution: 30 m.
-- Time range: 2001-01-01 至 2024-12-01
+- Time range: 2001-01-01 to 2024-12-01
 
 ## Resolution and specifications
 
@@ -59,15 +65,15 @@ var dataset = ee.ImageCollection('OpenET/DISALEXI/CONUS/GRIDMET/MONTHLY/v2_0');
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Anderson, M., Gao, F., Knipper, K., Hain, C., Dulaney, W., Baldocchi, D .,
+- Citation: Anderson, M., Gao, F., Knipper, K., Hain, C., Dulaney, W., Baldocchi, D .,
 Eichelmann, E., Hemes, K., Yang, Y., Medellin-Azuara, J. and Kustas, W.,
 2018. Field-scale assessment of land and water use change over the
 California Delta using remote sensing. Remote Sensing, 10(6), p.889.
 [doi:10.3390/rs10060889](https://doi.org/10.3390/rs10060889)
 
-- DOI：10.3390/rs10060889
+- DOI: 10.3390/rs10060889
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

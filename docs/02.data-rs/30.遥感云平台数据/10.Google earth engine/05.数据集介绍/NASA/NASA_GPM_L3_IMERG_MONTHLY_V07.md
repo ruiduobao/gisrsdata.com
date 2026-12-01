@@ -20,6 +20,12 @@ tags:
 
 # GPM：月度全球降水测量（GPM）版本 07
 
+<!-- imgpipe:hero -->
+![GPM：月度全球降水测量（GPM）版本 07 示例图](/img/datasets/29f02f85.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GPM_L3/IMERG_MONTHLY_V07），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPM: Monthly Global Precipitation Measurement (GPM) vRelease 07
 
 ## 这是什么数据

@@ -18,6 +18,12 @@ tags:
 
 # SPL3SMP_E.005 SMAP 三级辐射计全球逐日 9 千米土壤水分
 
+<!-- imgpipe:hero -->
+![SPL3SMP_E.005 SMAP 三级辐射计全球逐日 9 千米土壤水分 示例图](/img/datasets/ff73e36e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/SMAP/SPL3SMP_E/005），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SPL3SMP_E.005 SMAP L3 Radiometer Global Daily 9 km Soil Moisture
 
 ## 这是什么数据

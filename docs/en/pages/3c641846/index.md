@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MCD12C1.061 MODIS Land Cover Type Yearly Global 0.05 Deg CMG
 
+<!-- imgpipe:hero -->
+![MCD12C1.061 MODIS Land Cover Type Yearly Global 0.05 Deg CMG sample image](/img/datasets/3c641846.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MCD12C1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MCD12C1.061 MODIS Land Cover Type Yearly Global 0.05 Deg CMG
 
 ## What this dataset is
@@ -27,7 +33,7 @@ Assessment, and Land Cover Type 1-3 Percent for each class.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2001 to 2025; resolution: 5,600 m.
-- Time range: 2001-01-01 至 2025-01-01
+- Time range: 2001-01-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -109,12 +115,12 @@ var dataset = ee.ImageCollection('MODIS/061/MCD12C1');
 
 - License: proprietary
 - Keywords: landcover, landuse-landcover, modis, nasa, usgs, yearly
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MCD12C1.061
+- DOI: 10.5067/MODIS/MCD12C1.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

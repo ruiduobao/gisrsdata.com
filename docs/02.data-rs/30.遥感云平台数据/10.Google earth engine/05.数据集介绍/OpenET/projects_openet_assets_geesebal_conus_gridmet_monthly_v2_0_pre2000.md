@@ -18,6 +18,12 @@ tags:
 
 # OpenET geeSEBAL 逐月蒸散发 v2.0（1985–1999）
 
+<!-- imgpipe:hero -->
+![OpenET geeSEBAL 逐月蒸散发 v2.0（1985–1999） 示例图](/img/datasets/4c9d9d7d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（projects/openet/assets/geesebal/conus/gridmet/monthly/v2_0_pre2000），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenET geeSEBAL Monthly Evapotranspiration v2.0 (1985-1999)
 
 ## 这是什么数据

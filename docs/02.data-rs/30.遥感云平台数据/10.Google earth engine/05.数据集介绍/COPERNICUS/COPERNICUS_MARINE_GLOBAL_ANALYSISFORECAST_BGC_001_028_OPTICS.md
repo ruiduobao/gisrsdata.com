@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼全球海洋生物地球化学预报 OPTICS（光衰减）
 
+<!-- imgpipe:hero -->
+![哥白尼全球海洋生物地球化学预报 OPTICS（光衰减） 示例图](/img/datasets/adf1ae4b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/OPTICS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Ocean Bio-Geo-Chemical Forecast - OPTICS
 
 ## 这是什么数据

@@ -18,6 +18,12 @@ tags:
 
 # LUCAS THLOC（带属性点，2022）V1
 
+<!-- imgpipe:hero -->
+![LUCAS THLOC（带属性点，2022）V1 示例图](/img/datasets/99e20fc7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/LUCAS/THLOC/V1/2022），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LUCAS THLOC (Points with attributes, 2022) V1
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MACAv2-METDATA Monthly Summaries: University of Idaho, Multivariate Adaptive Constructed Analogs Applied to Global  Climate Models
 
+<!-- imgpipe:hero -->
+![MACAv2-METDATA Monthly Summaries: University of Idaho, Multivariate Adaptive Constructed Analogs Applied to Global  Climate Models sample image](/img/datasets/f81aa130.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IDAHO_EPSCOR/MACAv2_METDATA_MONTHLY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MACAv2-METDATA Monthly Summaries: University of Idaho, Multivariate Adaptive Constructed Analogs Applied to Global  Climate Models
 
 ## What this dataset is
@@ -31,7 +37,7 @@ The full list of models can be found at:
 ## Coverage and time range
 
 - Coverage: Conterminous United States
-- Time range: 1900-01-01 至 2099-12-31
+- Time range: 1900-01-01 to 2099-12-31
 
 ## Resolution and specifications
 
@@ -69,18 +75,18 @@ var dataset = ee.ImageCollection('IDAHO_EPSCOR/MACAv2_METDATA_MONTHLY');
 
 - License: CC0-1.0
 - Keywords: climate, conus, geophysical, idaho, maca, monthly, weather-and-climate
-- 数据引用：Abatzoglou J.T. and Brown T.J., A comparison of statistical downscaling
+- Citation: Abatzoglou J.T. and Brown T.J., A comparison of statistical downscaling
 methods suited for wildfire applications, International Journal
 of Climatology(2012) [doi:10.1002/joc.2312](https://doi.org/10.1002/joc.2312).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
 - [ERA5 Monthly Aggregates — ECMWF Climate Reanalysis](/en/pages/87085b9b/)
 - [ERA5 Daily Aggregates — ECMWF Climate Reanalysis](/en/pages/9ae9975a/)
-- [CHELSA气象数据](/pages/1849d6/)
+- [CHELSA Climate Data](/en/pages/1849d6/)
 - [CHIRPS Precipitation Daily Near-Real-Time: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, IMERG-based)](/pages/09ea3f30/)
 
 > This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.

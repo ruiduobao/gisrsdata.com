@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Oil Palm Extent and Planting Year (1990–2021) v1.2
 
+<!-- imgpipe:hero -->
+![Global Oil Palm Extent and Planting Year (1990–2021) v1.2 sample image](/img/datasets/36b9933f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (BIOPAMA/GlobalOilPalm/v1_2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Oil Palm Extent and Planting Year (1990-2021) v1.2
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Key limitations to keep in mind: Sentinel-1 only detects oil palm reliably after
 ## Coverage and time range
 
 - Coverage: Tropical and subtropical oil-palm regions worldwide (609 tiles of 100×100 km)
-- Time range: 1990-01-01 至 2021-12-31
+- Time range: 1990-01-01 to 2021-12-31
 
 ## Resolution and specifications
 
@@ -51,14 +57,14 @@ var dataset = ee.ImageCollection('BIOPAMA/GlobalOilPalm/v1_2');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, biodiversity, biopama, conservation, crop, global, landcover, landuse, landuse-landcover, palm, plantation
-- 数据引用：Descals, A., Gaveau, D. L., Wich, S., Szantoi, Z., and Meijaard, E. (2024).
+- Citation: Descals, A., Gaveau, D. L., Wich, S., Szantoi, Z., and Meijaard, E. (2024).
 Global mapping of oil palm planting year from 1990 to 2021.
 Earth System Science Data, 16(11), 5111-5129.
 [doi:10.5194/essd-16-5111-2024](https://doi.org/10.5194/essd-16-5111-2024)
 
-- DOI：10.5194/essd-16-5111-2024
+- DOI: 10.5194/essd-16-5111-2024
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

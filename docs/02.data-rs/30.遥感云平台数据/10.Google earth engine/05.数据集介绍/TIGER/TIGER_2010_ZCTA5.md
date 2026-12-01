@@ -18,6 +18,12 @@ tags:
 
 # TIGER：美国人口普查 5 位邮编制表区 2010 [已弃用]
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查 5 位邮编制表区 2010 [已弃用] 示例图](/img/datasets/1eaf6b31.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2010/ZCTA5），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census 5-digit ZIP Code Tabulation Areas 2010 [deprecated]
 
 ## 这是什么数据

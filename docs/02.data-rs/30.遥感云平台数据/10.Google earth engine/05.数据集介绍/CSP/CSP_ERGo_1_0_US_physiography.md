@@ -21,6 +21,12 @@ tags:
 
 # 美国地貌区（地貌与岩性交集）
 
+<!-- imgpipe:hero -->
+![美国地貌区（地貌与岩性交集） 示例图](/img/datasets/2e93f898.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/US/physiography），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：US Physiography
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 Static Layers V1.0
 
+<!-- imgpipe:hero -->
+![OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 Static Layers V1.0 sample image](/img/datasets/d7f26f8f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OPERA/RTC/L2_V1/S1_STATIC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 Static Layers V1.0
 
 ## What this dataset is
@@ -23,7 +29,7 @@ in the S1 orbit, or in the static-layers generation algorithm.
 ## Coverage and time range
 
 - Coverage: Spatial: near-global; temporal: static layers (sample period 2014); resolution: 30 m.
-- Time range: 2014-04-03 至 2014-04-04
+- Time range: 2014-04-03 to 2014-04-04
 
 ## Resolution and specifications
 
@@ -61,14 +67,14 @@ var dataset = ee.ImageCollection('OPERA/RTC/L2_V1/S1_STATIC');
 
 - License: CC0-1.0
 - Keywords: jpl, nasa, opera, sar, satellite-imagery, sentinel1-derived
-- 数据引用：NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR Backscatter
+- Citation: NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR Backscatter
 from Sentinel-1 Static Layers validated product (Version 1) [Data set].
 NASA Alaska Satellite Facility Distributed Active Archive Center.
 [doi:10.5067/SNWG/OPERA_L2_RTC-S1-STATIC_V1](https://doi.org/10.5067/SNWG/OPERA_L2_RTC-S1-STATIC_V1)
 
-- DOI：10.5067/SNWG/OPERA_L2_RTC-S1-STATIC_V1
+- DOI: 10.5067/SNWG/OPERA_L2_RTC-S1-STATIC_V1
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

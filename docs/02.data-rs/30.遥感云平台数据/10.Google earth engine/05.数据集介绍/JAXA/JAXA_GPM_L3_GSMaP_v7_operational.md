@@ -18,6 +18,12 @@ tags:
 
 # GSMaP 业务版：全球卫星降水制图 V7
 
+<!-- imgpipe:hero -->
+![GSMaP 业务版：全球卫星降水制图 V7 示例图](/img/datasets/b305a6bc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/GPM_L3/GSMaP/v7/operational），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GSMaP Operational: Global Satellite Mapping of Precipitation - V7
 
 ## 这是什么数据

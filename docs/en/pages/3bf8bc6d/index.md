@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD17A3H.006: Aqua Net Primary Production Yearly Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MYD17A3H.006: Aqua Net Primary Production Yearly Global 500m [deprecated] sample image](/img/datasets/3bf8bc6d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MYD17A3H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD17A3H.006: Aqua Net Primary Production Yearly Global 500m [deprecated]
 
 ## What this dataset is
@@ -30,7 +36,7 @@ and NASA versions of this product, please consult [this document
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2014; resolution: 500 m.
-- Time range: 2002-01-01 至 2014-01-01
+- Time range: 2002-01-01 to 2014-01-01
 
 ## Resolution and specifications
 
@@ -64,12 +70,12 @@ var dataset = ee.ImageCollection('MODIS/006/MYD17A3H');
 
 - License: proprietary
 - Keywords: aqua, global, gpp, modis, myd17a3, nasa, npp, photosynthesis, plant-productivity, productivity, psn, usgs, yearly
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MYD17A3H.006
+- DOI: 10.5067/MODIS/MYD17A3H.006
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

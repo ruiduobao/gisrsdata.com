@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 黏粒含量
 
+<!-- imgpipe:hero -->
+![iSDAsoil 黏粒含量 示例图](/img/datasets/b359c603.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/clay_content），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Clay Content
 
 ## 这是什么数据

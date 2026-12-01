@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-5P NRTI L3 UV Aerosol Layer Height (AER_LH)
 
+<!-- imgpipe:hero -->
+![Sentinel-5P NRTI L3 UV Aerosol Layer Height (AER_LH) sample image](/img/datasets/0d7ed24f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S5P/NRTI/L3_AER_LH); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-5P NRTI AER LH: Near Real-Time UV Aerosol Layer Height
 
 ## What this dataset is
@@ -24,7 +30,7 @@ The original Sentinel-5P Level 2 (L2) data is binned by time, not by latitude/lo
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2018-07-10 至 2026-11-02
+- Time range: 2018-07-10 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -63,7 +69,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S5P/NRTI/L3_AER_LH');
 
 - License: proprietary
 - Keywords: aerosol, air-quality, alh, atmosphere, copernicus, esa, eu, knmi, pollution, s5p, sentinel, tropomi, uvai
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

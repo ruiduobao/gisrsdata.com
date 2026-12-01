@@ -20,6 +20,12 @@ tags:
 
 # 哥白尼全球土地覆盖 LC100 第 2 集合（2015，已弃用）
 
+<!-- imgpipe:hero -->
+![哥白尼全球土地覆盖 LC100 第 2 集合（2015，已弃用） 示例图](/img/datasets/df79d207.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/Landcover/100m/Proba-V/Global），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Land Cover Layers: CGLS-LC100 Collection 2 [deprecated]
 
 ## 这是什么数据

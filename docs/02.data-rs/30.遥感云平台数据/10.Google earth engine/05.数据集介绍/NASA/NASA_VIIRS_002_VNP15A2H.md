@@ -17,6 +17,12 @@ tags:
 
 # VNP15A2H：LAI/FPAR 8 天四级全球 500 米 SIN 格网
 
+<!-- imgpipe:hero -->
+![VNP15A2H：LAI/FPAR 8 天四级全球 500 米 SIN 格网 示例图](/img/datasets/50cd4868.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP15A2H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP15A2H: LAI/FPAR 8-Day L4 Global 500m SIN Grid
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenLandMap Long-term Land Surface Temperature Monthly Day-Night Difference
 
+<!-- imgpipe:hero -->
+![OpenLandMap Long-term Land Surface Temperature Monthly Day-Night Difference sample image](/img/datasets/a6fac662.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenLandMap/CLM/CLM_LST_MOD11A2-DAYNIGHT_M/v01); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenLandMap Long-term Land Surface Temperature Monthly Day-Night Difference
 
 ## What this dataset is
@@ -24,7 +30,7 @@ or if you have a question please use the following channels:
 ## Coverage and time range
 
 - Coverage: Spatial: global (excluding Antarctica); temporal: long-term statistics 2000 to 2017 (monthly); resolution: 1,000 m.
-- Time range: 2000-01-01 至 2018-01-01
+- Time range: 2000-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -70,13 +76,13 @@ var dataset = ee.Image('OpenLandMap/CLM/CLM_LST_MOD11A2-DAYNIGHT_M/v01');
 
 - License: CC-BY-SA-4.0
 - Keywords: climate, day, envirometrix, lst, mod11a2, modis, monthly, night, opengeohub, openlandmap, weather-and-climate
-- 数据引用：Long-term MODIS LST day-time and night-time temperatures, sd and differences
+- Citation: Long-term MODIS LST day-time and night-time temperatures, sd and differences
 at 1 km based on the 2000-2017 time series
 [10.5281/zenodo.1420116](https://doi.org/10.5281/zenodo.1420114)
 
-- DOI：10.5281/zenodo.1420114
+- DOI: 10.5281/zenodo.1420114
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

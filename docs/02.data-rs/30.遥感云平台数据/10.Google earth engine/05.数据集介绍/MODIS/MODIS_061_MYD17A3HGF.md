@@ -22,6 +22,12 @@ tags:
 
 # MYD17A3HGF.061：Aqua 净初级生产填补年度全球 500 米
 
+<!-- imgpipe:hero -->
+![MYD17A3HGF.061：Aqua 净初级生产填补年度全球 500 米 示例图](/img/datasets/39219a3e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD17A3HGF），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD17A3HGF.061: Aqua Net Primary Production Gap-Filled Yearly Global 500m
 
 ## 这是什么数据

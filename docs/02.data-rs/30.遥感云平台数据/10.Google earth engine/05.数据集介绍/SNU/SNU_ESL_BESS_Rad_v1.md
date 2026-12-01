@@ -19,6 +19,12 @@ tags:
 
 # 呼吸地球系统模拟器（BESS）辐射 v1
 
+<!-- imgpipe:hero -->
+![呼吸地球系统模拟器（BESS）辐射 v1 示例图](/img/datasets/39b2b51f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（SNU/ESL/BESS/Rad/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Breathing Earth System Simulator (BESS) Radiation v1
 
 ## 这是什么数据

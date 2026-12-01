@@ -1,5 +1,5 @@
 ---
-title: "WRI/Google DeepMind Global Drivers of Forest Loss 2001-2025 v1.3"
+title: "WRI/Google DeepMind 全球森林损失驱动 2001–2025 v1.3"
 date: 2026-11-03 12:00:00
 permalink: /pages/a08e035d/
 categories:
@@ -16,103 +16,73 @@ tags:
   - "wri"
 ---
 
-# WRI/Google DeepMind Global Drivers of Forest Loss 2001-2025 v1.3
+# WRI/Google DeepMind 全球森林损失驱动 2001–2025 v1.3
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![WRI/Google DeepMind 全球森林损失驱动 2001–2025 v1.3 示例图](/img/datasets/a08e035d.jpg)
 
-This dataset maps the dominant driver of tree cover loss from 2001-2025 globally at 1 km resolution. 
-Produced by the World Resources Institute (WRI) and Google DeepMind, the data were developed using 
-a global neural network model (ResNet) trained on a set of samples collected through visual 
-interpretation of very high-resolution satellite imagery. The model used satellite imagery 
-(Landsat 7 & 8, Sentinel-2) and ancillary data to classify seven driver categories: 
-permanent agriculture, hard commodities, shifting cultivation, logging, wildfires, 
-settlements and infrastructure, and other natural disturbances. An independent stratified random 
-sample collected through interpretation of very high resolution satellite imagery was used to 
-estimate the accuracy of the map. 
+*示例图来源：Google Earth Engine 官方数据目录（projects/landandcarbon/assets/wri_gdm_drivers_forest_loss_1km/v1_3_2001_2025），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-A *driver* is defined as the direct cause of tree cover loss, and can include both temporary 
-disturbances (natural or anthropogenic) or permanent loss of tree cover due to a change to 
-a non-forest land use (e.g., deforestation).  The *dominant* driver is defined as the 
-direct driver that caused the majority of tree cover loss within each 1 km cell over the time 
-period. Classes are defined as follows:
+英文原名：WRI/Google DeepMind Global Drivers of Forest Loss 2001-2025 v1.3
 
-* Permanent agriculture: Long-term, permanent tree cover loss for small- to large-scale agriculture. 
-This includes perennial tree crops, as well as pasture and seasonal crops and cropping systems, 
-which may include a fallow period. Agricultural activities are considered "permanent" if there 
-is visible evidence that they persist following the tree cover loss event and are not a part of 
-a temporary cultivation cycle. 
-* Hard commodities: Loss due to the establishment or expansion of mining or energy infrastructure.
-* Shifting cultivation: Tree cover loss due to small- to medium-scale clearing for temporary 
-cultivation that is later abandoned and followed by subsequent regrowth of secondary forest or 
-vegetation.
-* Logging: Forest management and logging activities occurring within managed, natural or semi-natural 
-forests and plantations, often with evidence of forest regrowth or planting in subsequent years. 
-Includes clear-cut and selective logging, establishment of logging roads, forest thinning, and 
-salvage or sanitation logging. 
-* Wildfire: Tree cover loss due to fire with no visible human conversion or agricultural activity 
-afterward. Fires may be started by natural causes (e.g. lightning) or may be related to human 
-activities (accidental or deliberate).
-* Settlements and infrastructure: Tree cover loss due to expansion and intensification of roads, 
-settlements, urban areas, or built infrastructure (not associated with other classes).
-* Other natural disturbances: Tree cover loss due to other non-fire natural disturbances 
-(e.g., landslides, insect outbreaks, river meandering). If loss due to natural causes is followed 
-by salvage or sanitation logging, it is classified as logging.
+## 这是什么数据
 
-**Limitations**: This product does not distinguish between the loss of *natural forest* and *planted 
-trees* (e.g., plantations, tree crops, or agroforestry systems). While tree cover loss associated 
-with the *permanent agriculture*, *hard commodities*, and *settlements and infrastructure* classes represent 
-a close approximation of deforestation (permanent conversion of forest to another land use), these 
-classes may sometimes include the clearing of planted trees. For example, clearing and replanting an 
-orchard would be included in the *permanent agriculture* class, but is not deforestation of a natural forest. 
-Similarly, replacement of natural forest with wood fiber plantations is not distinguished from routine 
-harvesting within existing plantations established before 2000, as these are both included in the logging 
-class. 
+此数据集在全球以 1 公里分辨率制图 2001–2025 年树冠损失的主导驱动。数据由世界资源研究所（WRI）与 Google DeepMind 生产，使用全球神经网络模型（ResNet）开发，该模型在一组通过甚高分辨率卫星影像视觉解译收集的样本上训练。模型使用卫星影像（Landsat 7 与 8、Sentinel-2）与辅助数据将七个驱动类别分类：永久农业、硬商品、轮垦、采伐、野火、定居点与基础设施以及其他自然扰动。通过甚高分辨率卫星影像解译收集的独立分层随机样本用于估计图的精度。
 
-This product shows the dominant driver in each 1km cell over the entire period. It does not show 
-multiple drivers if they occur in the same cell at smaller scales, nor does it detail the sequence of 
-drivers if multiple occurred at different times within the period. Additionally, these data are limited 
-in scope to attributing drivers to tree cover loss as mapped by the 
-[Global Forest Change v1.13](https://www.science.org/doi/10.1126/science.1244693) tree cover loss product, 
-and therefore the detection of loss is subject to the accuracy of that product. 
+「驱动」定义为树冠损失的直接原因，可包括临时扰动（自然或人为）或因转变为非森林土地利用导致的树冠永久损失（如毁林）。「主导」驱动定义为在该时段内造成每个 1 公里单元内大部分树冠损失的直接驱动。类别定义如下：
 
-**For a full description of the methods, technical specifications, definitions, accuracy, and 
-limitations, please see the publication**: 
-[https://doi.org/10.1088/1748-9326/add606](https://doi.org/10.1088/1748-9326/add606). 
-The data is also available for download on [Zenodo](https://zenodo.org/records/19485190) and 
-the [WRI Data Explorer](https://datasets.wri.org/datasets/dominant-drivers-of-tree-cover-loss-at-1km).
+* 永久农业：为小到大规模农业的长期、永久树冠损失。包括多年生树木作物，以及牧场与季节性作物和种植系统，可能包括休耕期。若农业活动有可见证据表明在树冠损失事件后持续且不属于临时种植周期的一部分，则视为「永久」。* 硬商品：因采矿或能源基础设施的建立或扩张导致的损失。* 轮垦：为临时种植的小到中规模清理，之后被遗弃，随后次生林或植被再生长。* 采伐：在受管理的、天然或半天然森林与人工林中发生的森林经营与采伐活动，常有随后年份森林再生长或种植的证据。包括皆伐与择伐、采伐道路的建立、森林疏伐以及抢救或卫生采伐。* 野火：火灾导致的树冠损失，之后无可见的人类转变或农业活动。火灾可能由自然原因（如闪电）引发，也可能与人类活动相关（意外或故意）。* 定居点与基础设施：因道路、定居点、城市区或建成基础设施的扩张与集约化导致的树冠损失（不与其他类别关联）。* 其他自然扰动：因其他非火自然扰动（如滑坡、虫灾、河流改道）导致的树冠损失。若自然原因导致的损失之后有抢救或卫生采伐，则分类为采伐。
 
-## 基本信息
+**局限**：此产品不区分*天然林*与*种植树木*（如人工林、树木作物或农林系统）的损失。虽然与*永久农业*、*硬商品*以及*定居点与基础设施*类别关联的树冠损失是毁林（森林向另一土地利用的永久转变）的近似表示，这些类别有时可能包括种植树木的清理。例如，清理并重植果园将被包括在*永久农业*类别中，但不是天然林的毁林。同样，天然林被木纤维人工林替代与 2000 年前已建立人工林内的例行采伐不做区分，因为两者都包括在采伐类别中。
 
-- 数据集编号（Earth Engine ID）：`projects/landandcarbon/assets/wri_gdm_drivers_forest_loss_1km/v1_3_2001_2025`
-- 数据类型：影像（Image）
-- 提供方：World Resources Institute、Google DeepMind、Google Earth Engine
+此产品显示整个时段内每个 1 公里单元的主导驱动。若多个驱动在同一单元内以更小尺度发生，它不显示多个驱动，也不详述多个驱动在时段内不同时间发生的序列。此外，这些数据的范围限于为 [Global Forest Change v1.13](https://www.science.org/doi/10.1126/science.1244693) 树冠损失产品所制图的树冠损失归因驱动，因此损失的检测受该产品精度的制约。
+
+**方法的完整说明、技术规格、定义、精度与局限见出版物**：[https://doi.org/10.1088/1748-9326/add606](https://doi.org/10.1088/1748-9326/add606)。数据也可在 [Zenodo](https://zenodo.org/records/19485190) 与 [WRI 数据浏览器](https://datasets.wri.org/datasets/dominant-drivers-of-tree-cover-loss-at-1km) 下载。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2001–2025 年；分辨率：1,111.95 米。
 - 时间范围：2001-01-01 至 2026-01-01
-- 空间分辨率：1111.95 米
-- 许可：CC-BY-4.0
-- 关键词：agriculture, deforestation, forest, forest-biomass, google, landuse, wri
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 1,111.95 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| classification | Most likely class based on raw probabilities. | 1111.95 |  |
-| probability_1 | Probability of "Permanent agriculture" class (scaled to [0-250]). | 1111.95 |  |
-| probability_2 | Probability of "Hard commodities" class (scaled to [0-250]). | 1111.95 |  |
-| probability_3 | Probability of "Shifting cultivation" class (scaled to [0-250]). | 1111.95 |  |
-| probability_4 | Probability of "Logging" class (scaled to [0-250]). | 1111.95 |  |
-| probability_5 | Probability of "Wildfire" class (scaled to [0-250]). | 1111.95 |  |
-| probability_6 | Probability of "Settlements and infrastructure" class (scaled to [0-250]). | 1111.95 |  |
-| probability_7 | Probability of "Other natural disturbances" class (scaled to [0-250]). | 1111.95 |  |
+| classification | 基于原始概率的最可能类别。 | 1111.95 |  |
+| probability_1 | 「永久农业」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_2 | 「硬商品」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_3 | 「轮垦」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_4 | 「采伐」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_5 | 「野火」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_6 | 「定居点与基础设施」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
+| probability_7 | 「其他自然扰动」类别的概率（缩放到 [0-250]）。 | 1111.95 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全球森林损失驱动归因。
+- 分析毁林与退化的主导原因。
+- 为森林政策与 REDD+ 提供数据。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('projects/landandcarbon/assets/wri_gdm_drivers_forest_loss_1km/v1_3_2001_2025');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/landandcarbon/assets/wri_gdm_drivers_forest_loss_1km/v1_3_2001_2025`
+- 提供方：World Resources Institute、Google DeepMind、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_3_2001_2025
+
+## 许可与引用
+
+- 许可：CC-BY-4.0
+- 关键词：agriculture, deforestation, forest, forest-biomass, google, landuse, wri
 - 数据引用：Sims, M.J., R. Stanimirova, A. Raichuk, M. Neumann, J. Richter, F. Follett, 
 J. MacCarthy, K. Lister, C. Randle, L. Sloat, E. Esipova, J. Jupiter, C. Stanton, 
 D. Morris, C.M. Slay, D. Purves, and N. Harris. 2025. 
@@ -120,5 +90,14 @@ D. Morris, C.M. Slay, D. Purves, and N. Harris. 2025.
 Environmental Research Letters 20 (7): 074027. 
 [doi:10.1088/1748-9326/add606](https://doi.org/10.1088/1748-9326/add606)
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [WRI/Google DeepMind Global Drivers of Forest Loss 2001-2022 v1.0](/pages/ecd487fd/)
+- [WRI/Google DeepMind Global Drivers of Forest Loss 2001-2023 v1.1](/pages/2abda7d3/)
+- [WRI/Google DeepMind Global Drivers of Forest Loss 2001-2024 v1.2](/pages/10be9544/)
+- [GFPLAIN250 米：全球 250 米洪泛区数据集](/pages/fcae03ea/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

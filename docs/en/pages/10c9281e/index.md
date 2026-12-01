@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # LUCAS Harmonized (Theoretical Location, 2006-2018) V1
 
+<!-- imgpipe:hero -->
+![LUCAS Harmonized (Theoretical Location, 2006-2018) V1 sample image](/img/datasets/10c9281e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/LUCAS_HARMO/THLOC/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: LUCAS Harmonized (Theoretical Location, 2006-2018) V1
 
 ## What this dataset is
@@ -35,7 +41,7 @@ See also
 ## Coverage and time range
 
 - Coverage: Coverage: the whole EU territory; time span: 2006 to 2019 (survey period); type: vector/table data.
-- Time range: 2006-02-05 至 2019-03-14
+- Time range: 2006-02-05 to 2019-03-14
 
 ## Resolution and specifications
 
@@ -146,13 +152,13 @@ var dataset = ee.FeatureCollection('JRC/LUCAS_HARMO/THLOC/V1');
 
 - License: CC-BY-4.0
 - Keywords: eu, jrc, landcover, landuse, landuse-landcover, lucas, table
-- 数据引用：d'Andrimont, R., Yordanov, M., Martinez-Sanchez, L. et al. Harmonised LUCAS
+- Citation: d'Andrimont, R., Yordanov, M., Martinez-Sanchez, L. et al. Harmonised LUCAS
 in-situ land cover and use database for field surveys from 2006 to 2018
 in the European Union. Sci Data 7, 352 (2020).
 [doi:10.1038/s41597-020-00675-z](https://doi.org/10.1038/s41597-020-00675-z)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

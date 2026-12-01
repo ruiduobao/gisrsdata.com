@@ -14,6 +14,12 @@ tags:
 
 # 爱沙尼亚 RGB 正射影像
 
+<!-- imgpipe:hero -->
+![爱沙尼亚 RGB 正射影像 示例图](/img/datasets/65b015a5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Estonia/Maamet/orthos/rgb），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Estonia RGB orthophotos
 
 ## 这是什么数据

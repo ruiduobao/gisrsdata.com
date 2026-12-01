@@ -1,5 +1,5 @@
 ---
-title: "WeatherNext 2 Mean"
+title: "WeatherNext 2 均值"
 date: 2026-11-03 12:00:00
 permalink: /pages/2ccb6205/
 categories:
@@ -16,190 +16,161 @@ tags:
   - "wind"
 ---
 
-# WeatherNext 2 Mean
+# WeatherNext 2 均值
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![WeatherNext 2 均值 示例图](/img/datasets/2ccb6205.jpg)
 
-WeatherNext 2 Mean is the **mean of 64 ensembles** of an experimental
-dataset of global medium-range ensemble weather forecasts produced by an
-operational version of Google DeepMind's [Functional Network Generative weather model](https://arxiv.org/abs/2506.10772).
-For a dataset containing all ensemble members, please see the (non-mean)
-[WeatherNext 2 dataset](projects_gcp-public-data-weathernext_assets_weathernext_2_0_0).
+*示例图来源：Google Earth Engine 官方数据目录（projects/gcp-public-data-weathernext/assets/weathernext_2_0_0_mean），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-The experimental dataset includes real-time and historic data. Real-time
-data is any data that relates to a time that is no more than 48 hours in
-the past ("Real-Time Experimental Data"), while historic data is any data
-that relates to a time that is more than 48 hours ago ("Historic
-Experimental Data"). This dataset includes major surface fields including
-temperature, wind, precipitation, humidity, geopotential, sea surface
-temperature, vertical velocity, and pressure. The spatial resolution is
-0.25 degrees. Forecast init times have 6 hour resolution (00z, 06z, 12z, 18z).
-Forecast lead times have 6 hour resolution up to a max lead time of 15 days.
+英文原名：WeatherNext 2 Mean
 
-If you are interested in accessing the experimental dataset, please fill
-out this [WeatherNext Data Request form](https://docs.google.com/forms/d/e/1FAIpQLSeCf1JY8G78UDWzbm0ly9kJxfSjUIJT5WyMR_HiNqCm-IHIBg/viewform).
+## 这是什么数据
 
-More information on the model is described in "[Skillful joint probabilistic weather forecasting from marginals](https://arxiv.org/abs/2506.10772)".
-The model used to produce this experimental dataset is an operational
-version derived from that research model. Please note that the accuracy
-of this operational model may not exactly correspond to the accuracy
-reported for the research model, and that additional variables may be
-included in this forecast dataset.
+WeatherNext 2 Mean 是 **64 个集合的均值**，该实验数据集是全球中期集合天气预报，由 Google DeepMind 函数网络生成天气模型的业务版本生产（[函数网络生成天气模型](https://arxiv.org/abs/2506.10772)）。包含所有集合成员的数据集见（非均值）[WeatherNext 2 数据集](projects_gcp-public-data-weathernext_assets_weathernext_2_0_0)。
 
-To learn more about WeatherNext, including model specifications and
-technical documentation, please visit our [WeatherNext developer's guide](http://developers.google.com/weathernext).
+实验数据集包括实时与历史数据。实时数据是与过去不超过 48 小时的时间相关的任何数据（「实时实验数据」），历史数据是与 48 小时以上之前的时间相关的任何数据（「历史实验数据」）。此数据集包括主要地表场，包括温度、风、降水、湿度、位势、海表温度、垂直速度与气压。空间分辨率 0.25 度。预报初始时间有 6 小时分辨率（00z、06z、12z、18z）。预报提前时间有 6 小时分辨率，最大提前时间 15 天。
 
-If you have any questions on using this experimental dataset, or would
-like to use it for purposes not currently permitted under the terms of use
-set out below, please contact weathernext@google.com. Any information collected
-via email will be used in accordance with [Google's privacy policy](https://policies.google.com/privacy).
+若你有兴趣访问实验数据集，请填写此 [WeatherNext 数据请求表](https://docs.google.com/forms/d/e/1FAIpQLSeCf1JY8G78UDWzbm0ly9kJxfSjUIJT5WyMR_HiNqCm-IHIBg/viewform)。
 
+模型的更多信息见「[从边缘分布做娴熟的联合概率天气预报](https://arxiv.org/abs/2506.10772)」。用于生产此实验数据集的模型是源自该研究模型的业务版本。请注意，此业务模型的精度可能与研究模型报告的精度不完全对应，预报数据集中可能包括附加变量。
 
-**Dissemination Schedule**
+要了解 WeatherNext 的更多信息，包括模型规格与技术文档，请访问我们的 [WeatherNext 开发者指南](http://developers.google.com/weathernext)。
 
-Ensemble mean of all steps are released at once. All times are in the UTC
-time zone and are rough estimates (with typical ± 15 minutes variance). On
-occasion, times may vary up to ± 60 minutes or more. If data delivery
-exceeds +60 minutes, please inform us via weathernext@google.com.
+若你对使用此实验数据集有任何问题，或想将其用于下述使用条款目前不允许的目的，请联系 weathernext@google.com。通过电子邮件收集的任何信息将按 [Google 的隐私政策](https://policies.google.com/privacy) 使用。
 
-Forecast runs (init time) | Forecast dissemination schedule
-:------------------------ | :------------------------------
-00:00                     | 07:30
-06:00                     | 13:30
-12:00                     | 19:30
-18:00                     | 01:30
+**发布时间表**
 
-**Accessing Raw Data (.zarr)**
+所有步骤的集合均值同时发布。所有时间均为 UTC 时区，是粗略估计（典型 ± 15 分钟方差）。偶尔，时间可能变化达 ± 60 分钟或更多。若数据交付超过 +60 分钟，请通过 weathernext@google.com 通知我们。
 
-A bucket containing the raw .zarr files for the 2022-present historical dataset
-("Historic Experimental Data") is available at `gs://weathernext/weathernext_2_0_0_mean/zarr`.
-To gain access to those resources, please request access through the same [WeatherNext Data Request form](https://docs.google.com/forms/d/e/1FAIpQLSeCf1JY8G78UDWzbm0ly9kJxfSjUIJT5WyMR_HiNqCm-IHIBg/viewform?usp=preview).
+预报运行（初始时间） | 预报发布时间表 :------------------------ | :------------------------------ 00:00 | 07:30 06:00 | 13:30 12:00 | 19:30 18:00 | 01:30
 
-**Acknowledgements**
+**访问原始数据（.zarr）**
 
-The experimental data was generated by models which communicate with and/or
-reference the following separate libraries and packages:
+包含 2022 年至今历史数据集（「历史实验数据」）原始 .zarr 文件的桶位于 `gs://weathernext/weathernext_2_0_0_mean/zarr`。要访问这些资源，请通过同一 [WeatherNext 数据请求表](https://docs.google.com/forms/d/e/1FAIpQLSeCf1JY8G78UDWzbm0ly9kJxfSjUIJT5WyMR_HiNqCm-IHIBg/viewform?usp=preview) 请求访问。
 
-*   Data and products of the European Centre for Medium-range Weather Forecasts
-    (ECMWF), as modified by Google.
-*   Modified Copernicus Climate Change Service information 2023. Neither the
-    European Commission nor ECMWF is responsible for any use that may be made of
-    the Copernicus information or data it contains.
-*   ECMWF HRES datasets
-    *   Copyright statement: Copyright "© 2023 European Centre for Medium-Range
-        Weather Forecasts (ECMWF)".
-    *   Source: [www.ecmwf.int](http://www.ecmwf.int)
-    *   License Statement: ECMWF open data is published under a Creative Commons
-        Attribution 4.0 International (CC BY 4.0).
-        [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
-    *   Disclaimer: ECMWF does not accept any liability whatsoever for any error
-        or omission in the data, their availability, or for any loss or damage
-        arising from their use.
+**致谢**
 
-## 基本信息
+实验数据由与以下独立库和包通信和/或引用它们的模型生成：
 
-- 数据集编号（Earth Engine ID）：`projects/gcp-public-data-weathernext/assets/weathernext_2_0_0_mean`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Google、Google Earth Engine
+* 欧洲中期天气预报中心（ECMWF）的数据与产品，经 Google 修改。* 修改的哥白尼气候变化服务信息 2023。欧洲委员会与 ECMWF 均不对哥白尼信息或其包含数据的任何使用负责。* ECMWF HRES 数据集 * 版权声明：版权「© 2023 欧洲中期天气预报中心（ECMWF）」。* 来源：[www.ecmwf.int](http://www.ecmwf.int) * 许可声明：ECMWF 开放数据以知识共享署名 4.0 国际（CC BY 4.0）发布。[https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) * 免责声明：ECMWF 不对数据中的任何错误或遗漏、其可用性，或因其使用引起的任何损失或损害承担任何责任。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2022 年至 2026 年（预报）；分辨率：0.25 度（约 27,830 米）。
 - 时间范围：2022-01-01 至 2026-11-02
-- 空间分辨率：27830 米
-- 许可：proprietary
-- 关键词：forecast, precipitation, temperature, weather, weather-and-climate, weathernext, wind
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 27,830 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| total_precipitation_6hr | Total precipitation over a 6-hour period  | 27830 |  |
-| 100m_u_component_of_wind | 100 meter U wind component  | 27830 |  |
-| 100m_v_component_of_wind | 100 meter V wind component  | 27830 |  |
-| 100m_wind_speed | 100 meter wind speed  | 27830 |  |
-| 10m_u_component_of_wind | 10 meter U wind component  | 27830 |  |
-| 10m_v_component_of_wind | 10 meter V wind component  | 27830 |  |
-| 10m_wind_speed | 10 meter wind speed  | 27830 |  |
-| 2m_temperature | 2 meter temperature  | 27830 |  |
-| mean_sea_level_pressure | Mean sea level pressure  | 27830 |  |
-| sea_surface_temperature | Sea surface temperature  | 27830 |  |
-| 50_geopotential | Geopotential at 50 hPa | 27830 |  |
-| 100_geopotential | Geopotential at 100 hPa | 27830 |  |
-| 150_geopotential | Geopotential at 150 hPa | 27830 |  |
-| 200_geopotential | Geopotential at 200 hPa | 27830 |  |
-| 250_geopotential | Geopotential at 250 hPa | 27830 |  |
-| 300_geopotential | Geopotential at 300 hPa | 27830 |  |
-| 400_geopotential | Geopotential at 400 hPa | 27830 |  |
-| 500_geopotential | Geopotential at 500 hPa | 27830 |  |
-| 600_geopotential | Geopotential at 600 hPa | 27830 |  |
-| 700_geopotential | Geopotential at 700 hPa | 27830 |  |
-| 850_geopotential | Geopotential at 850 hPa | 27830 |  |
-| 925_geopotential | Geopotential at 925 hPa | 27830 |  |
-| 1000_geopotential | Geopotential at 1000 hPa | 27830 |  |
-| 50_specific_humidity | Specific humidity at 50 hPa | 27830 |  |
-| 100_specific_humidity | Specific humidity at 100 hPa | 27830 |  |
-| 150_specific_humidity | Specific humidity at 150 hPa | 27830 |  |
-| 200_specific_humidity | Specific humidity at 200 hPa | 27830 |  |
-| 250_specific_humidity | Specific humidity at 250 hPa | 27830 |  |
-| 300_specific_humidity | Specific humidity at 300 hPa | 27830 |  |
-| 400_specific_humidity | Specific humidity at 400 hPa | 27830 |  |
-| 500_specific_humidity | Specific humidity at 500 hPa | 27830 |  |
-| 600_specific_humidity | Specific humidity at 600 hPa | 27830 |  |
-| 700_specific_humidity | Specific humidity at 700 hPa | 27830 |  |
-| 850_specific_humidity | Specific humidity at 850 hPa | 27830 |  |
-| 925_specific_humidity | Specific humidity at 925 hPa | 27830 |  |
-| 1000_specific_humidity | Specific humidity at 1000 hPa | 27830 |  |
-| 50_temperature | Temperature at 50 hPa | 27830 |  |
-| 100_temperature | Temperature at 100 hPa | 27830 |  |
-| 150_temperature | Temperature at 150 hPa | 27830 |  |
-| 200_temperature | Temperature at 200 hPa | 27830 |  |
-| 250_temperature | Temperature at 250 hPa | 27830 |  |
-| 300_temperature | Temperature at 300 hPa | 27830 |  |
-| 400_temperature | Temperature at 400 hPa | 27830 |  |
-| 500_temperature | Temperature at 500 hPa | 27830 |  |
-| 600_temperature | Temperature at 600 hPa | 27830 |  |
-| 700_temperature | Temperature at 700 hPa | 27830 |  |
-| 850_temperature | Temperature at 850 hPa | 27830 |  |
-| 925_temperature | Temperature at 925 hPa | 27830 |  |
-| 1000_temperature | Temperature at 1000 hPa | 27830 |  |
-| 50_u_component_of_wind | U wind component at 50 hPa | 27830 |  |
-| 100_u_component_of_wind | U wind component at 100 hPa | 27830 |  |
-| 150_u_component_of_wind | U wind component at 150 hPa | 27830 |  |
-| 200_u_component_of_wind | U wind component at 200 hPa | 27830 |  |
-| 250_u_component_of_wind | U wind component at 250 hPa | 27830 |  |
-| 300_u_component_of_wind | U wind component at 300 hPa | 27830 |  |
-| 400_u_component_of_wind | U wind component at 400 hPa | 27830 |  |
-| 500_u_component_of_wind | U wind component at 500 hPa | 27830 |  |
-| 600_u_component_of_wind | U wind component at 600 hPa | 27830 |  |
-| 700_u_component_of_wind | U wind component at 700 hPa | 27830 |  |
-| 850_u_component_of_wind | U wind component at 850 hPa | 27830 |  |
-| 925_u_component_of_wind | U wind component at 925 hPa | 27830 |  |
-| 1000_u_component_of_wind | U wind component at 1000 hPa | 27830 |  |
-| 50_v_component_of_wind | V wind component at 50 hPa | 27830 |  |
-| 100_v_component_of_wind | V wind component at 100 hPa | 27830 |  |
-| 150_v_component_of_wind | V wind component at 150 hPa | 27830 |  |
-| 200_v_component_of_wind | V wind component at 200 hPa | 27830 |  |
-| 250_v_component_of_wind | V wind component at 250 hPa | 27830 |  |
-| 300_v_component_of_wind | V wind component at 300 hPa | 27830 |  |
-| 400_v_component_of_wind | V wind component at 400 hPa | 27830 |  |
-| 500_v_component_of_wind | V wind component at 500 hPa | 27830 |  |
-| 600_v_component_of_wind | V wind component at 600 hPa | 27830 |  |
-| 700_v_component_of_wind | V wind component at 700 hPa | 27830 |  |
-| 850_v_component_of_wind | V wind component at 850 hPa | 27830 |  |
-| 925_v_component_of_wind | V wind component at 925 hPa | 27830 |  |
-| 1000_v_component_of_wind | V wind component at 1000 hPa | 27830 |  |
-| 50_vertical_velocity | Vertical velocity at 50 hPa | 27830 |  |
-| 100_vertical_velocity | Vertical velocity at 100 hPa | 27830 |  |
-| 150_vertical_velocity | Vertical velocity at 150 hPa | 27830 |  |
-| 200_vertical_velocity | Vertical velocity at 200 hPa | 27830 |  |
-| 250_vertical_velocity | Vertical velocity at 250 hPa | 27830 |  |
+| total_precipitation_6hr | 6 小时内的总降水 | 27830 |  |
+| 100m_u_component_of_wind | 100 米 U 风分量 | 27830 |  |
+| 100m_v_component_of_wind | 100 米 V 风分量 | 27830 |  |
+| 100m_wind_speed | 100 米风速 | 27830 |  |
+| 10m_u_component_of_wind | 10 米 U 风分量 | 27830 |  |
+| 10m_v_component_of_wind | 10 米 V 风分量 | 27830 |  |
+| 10m_wind_speed | 10 米风速 | 27830 |  |
+| 2m_temperature | 2 米温度 | 27830 |  |
+| mean_sea_level_pressure | 平均海平面气压 | 27830 |  |
+| sea_surface_temperature | 海表温度 | 27830 |  |
+| 50_geopotential | 50 hPa 的位势 | 27830 |  |
+| 100_geopotential | 100 hPa 的位势 | 27830 |  |
+| 150_geopotential | 150 hPa 的位势 | 27830 |  |
+| 200_geopotential | 200 hPa 的位势 | 27830 |  |
+| 250_geopotential | 250 hPa 的位势 | 27830 |  |
+| 300_geopotential | 300 hPa 的位势 | 27830 |  |
+| 400_geopotential | 400 hPa 的位势 | 27830 |  |
+| 500_geopotential | 500 hPa 的位势 | 27830 |  |
+| 600_geopotential | 600 hPa 的位势 | 27830 |  |
+| 700_geopotential | 700 hPa 的位势 | 27830 |  |
+| 850_geopotential | 850 hPa 的位势 | 27830 |  |
+| 925_geopotential | 925 hPa 的位势 | 27830 |  |
+| 1000_geopotential | 1000 hPa 的位势 | 27830 |  |
+| 50_specific_humidity | 50 hPa 的比湿 | 27830 |  |
+| 100_specific_humidity | 100 hPa 的比湿 | 27830 |  |
+| 150_specific_humidity | 150 hPa 的比湿 | 27830 |  |
+| 200_specific_humidity | 200 hPa 的比湿 | 27830 |  |
+| 250_specific_humidity | 250 hPa 的比湿 | 27830 |  |
+| 300_specific_humidity | 300 hPa 的比湿 | 27830 |  |
+| 400_specific_humidity | 400 hPa 的比湿 | 27830 |  |
+| 500_specific_humidity | 500 hPa 的比湿 | 27830 |  |
+| 600_specific_humidity | 600 hPa 的比湿 | 27830 |  |
+| 700_specific_humidity | 700 hPa 的比湿 | 27830 |  |
+| 850_specific_humidity | 850 hPa 的比湿 | 27830 |  |
+| 925_specific_humidity | 925 hPa 的比湿 | 27830 |  |
+| 1000_specific_humidity | 1000 hPa 的比湿 | 27830 |  |
+| 50_temperature | 50 hPa 的温度 | 27830 |  |
+| 100_temperature | 100 hPa 的温度 | 27830 |  |
+| 150_temperature | 150 hPa 的温度 | 27830 |  |
+| 200_temperature | 200 hPa 的温度 | 27830 |  |
+| 250_temperature | 250 hPa 的温度 | 27830 |  |
+| 300_temperature | 300 hPa 的温度 | 27830 |  |
+| 400_temperature | 400 hPa 的温度 | 27830 |  |
+| 500_temperature | 500 hPa 的温度 | 27830 |  |
+| 600_temperature | 600 hPa 的温度 | 27830 |  |
+| 700_temperature | 700 hPa 的温度 | 27830 |  |
+| 850_temperature | 850 hPa 的温度 | 27830 |  |
+| 925_temperature | 925 hPa 的温度 | 27830 |  |
+| 1000_temperature | 1000 hPa 的温度 | 27830 |  |
+| 50_u_component_of_wind | 50 hPa 的U 风分量 | 27830 |  |
+| 100_u_component_of_wind | 100 hPa 的U 风分量 | 27830 |  |
+| 150_u_component_of_wind | 150 hPa 的U 风分量 | 27830 |  |
+| 200_u_component_of_wind | 200 hPa 的U 风分量 | 27830 |  |
+| 250_u_component_of_wind | 250 hPa 的U 风分量 | 27830 |  |
+| 300_u_component_of_wind | 300 hPa 的U 风分量 | 27830 |  |
+| 400_u_component_of_wind | 400 hPa 的U 风分量 | 27830 |  |
+| 500_u_component_of_wind | 500 hPa 的U 风分量 | 27830 |  |
+| 600_u_component_of_wind | 600 hPa 的U 风分量 | 27830 |  |
+| 700_u_component_of_wind | 700 hPa 的U 风分量 | 27830 |  |
+| 850_u_component_of_wind | 850 hPa 的U 风分量 | 27830 |  |
+| 925_u_component_of_wind | 925 hPa 的U 风分量 | 27830 |  |
+| 1000_u_component_of_wind | 1000 hPa 的U 风分量 | 27830 |  |
+| 50_v_component_of_wind | 50 hPa 的V 风分量 | 27830 |  |
+| 100_v_component_of_wind | 100 hPa 的V 风分量 | 27830 |  |
+| 150_v_component_of_wind | 150 hPa 的V 风分量 | 27830 |  |
+| 200_v_component_of_wind | 200 hPa 的V 风分量 | 27830 |  |
+| 250_v_component_of_wind | 250 hPa 的V 风分量 | 27830 |  |
+| 300_v_component_of_wind | 300 hPa 的V 风分量 | 27830 |  |
+| 400_v_component_of_wind | 400 hPa 的V 风分量 | 27830 |  |
+| 500_v_component_of_wind | 500 hPa 的V 风分量 | 27830 |  |
+| 600_v_component_of_wind | 600 hPa 的V 风分量 | 27830 |  |
+| 700_v_component_of_wind | 700 hPa 的V 风分量 | 27830 |  |
+| 850_v_component_of_wind | 850 hPa 的V 风分量 | 27830 |  |
+| 925_v_component_of_wind | 925 hPa 的V 风分量 | 27830 |  |
+| 1000_v_component_of_wind | 1000 hPa 的V 风分量 | 27830 |  |
+| 50_vertical_velocity | 50 hPa 的垂直速度 | 27830 |  |
+| 100_vertical_velocity | 100 hPa 的垂直速度 | 27830 |  |
+| 150_vertical_velocity | 150 hPa 的垂直速度 | 27830 |  |
+| 200_vertical_velocity | 200 hPa 的垂直速度 | 27830 |  |
+| 250_vertical_velocity | 250 hPa 的垂直速度 | 27830 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做中期天气预报与集合预报分析。
+- 为气象研究提供 AI 天气模型预报。
+- 评估降水、温度与风预报。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/gcp-public-data-weathernext/assets/weathernext_2_0_0_mean');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/gcp-public-data-weathernext/assets/weathernext_2_0_0_mean`
+- 提供方：Google、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_gcp-public-data-weathernext_assets_weathernext_2_0_0_mean
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：forecast, precipitation, temperature, weather, weather-and-climate, weathernext, wind
 - 数据引用：For Real-Time Experimental Data, please see the applicable Terms of Use
 for citation requirements.
 
@@ -211,5 +182,14 @@ under CC BY 4.0 licence terms. This data is intended for experimental
 modelling only and is not intended, validated, or approved for real
 world use."
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [WeatherNext 2](/pages/9e60b646/)
+- [WeatherNext Gen Forecasts [deprecated]](/pages/d3ee4ae4/)
+- [WeatherNext Graph Forecasts [deprecated]](/pages/16af4354/)
+- [CHIRPS 降水候：气候危害中心带站点的红外降水（2.0 版定版）](/pages/82b64c2f/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

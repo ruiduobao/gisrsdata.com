@@ -20,6 +20,12 @@ tags:
 
 # MCD43A3.006 MODIS 反照率日产品 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD43A3.006 MODIS 反照率日产品 500 米（已弃用） 示例图](/img/datasets/96c6f8ff.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MCD43A3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43A3.006 MODIS Albedo Daily 500m [deprecated]
 
 ## 这是什么数据

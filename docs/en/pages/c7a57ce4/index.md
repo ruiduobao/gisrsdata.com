@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # LandScan High Definition Data for Ukraine, January 2022
 
+<!-- imgpipe:hero -->
+![LandScan High Definition Data for Ukraine, January 2022 sample image](/img/datasets/c7a57ce4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (DOE/ORNL/LandScan_HD/Ukraine_202201); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: LandScan High Definition Data for Ukraine, January 2022
 
 ## What this dataset is
@@ -18,7 +24,7 @@ These subnational estimates were adjusted to the country total population provid
 ## Coverage and time range
 
 - Coverage: Ukraine
-- Time range: 2022-01-01 至 2022-02-01
+- Time range: 2022-01-01 to 2022-02-01
 
 ## Resolution and specifications
 
@@ -51,7 +57,7 @@ var dataset = ee.Image('DOE/ORNL/LandScan_HD/Ukraine_202201');
 
 - License: CC-BY-4.0
 - Keywords: landscan, population, ukraine
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

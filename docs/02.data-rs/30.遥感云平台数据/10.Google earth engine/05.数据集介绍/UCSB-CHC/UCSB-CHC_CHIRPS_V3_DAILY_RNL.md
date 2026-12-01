@@ -17,6 +17,12 @@ tags:
 
 # CHIRPS 降水逐日再分析：气候危害中心带站点的红外降水（3.0 版，基于 ERA5）
 
+<!-- imgpipe:hero -->
+![CHIRPS 降水逐日再分析：气候危害中心带站点的红外降水（3.0 版，基于 ERA5） 示例图](/img/datasets/11a19c2e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UCSB-CHC/CHIRPS/V3/DAILY_RNL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CHIRPS Precipitation Daily Reanalysis: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, ERA5-based)
 
 ## 这是什么数据

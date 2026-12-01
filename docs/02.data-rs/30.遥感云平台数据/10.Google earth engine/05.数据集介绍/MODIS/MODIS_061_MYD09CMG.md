@@ -16,6 +16,12 @@ tags:
 
 # MYD09CMG.061 Aqua 地表反射率日 L3 全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MYD09CMG.061 Aqua 地表反射率日 L3 全球 0.05 度 CMG 示例图](/img/datasets/b472e2a6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD09CMG），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09CMG.061 Aqua Surface Reflectance Daily L3 Global 0.05 Deg CMG
 
 ## 这是什么数据

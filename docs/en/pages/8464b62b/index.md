@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Spain RGB orthophotos 10 cm
 
+<!-- imgpipe:hero -->
+![Spain RGB orthophotos 10 cm sample image](/img/datasets/8464b62b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Spain/PNOA/PNOA10); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Spain RGB orthophotos 10 cm
 
 ## What this dataset is
@@ -20,7 +26,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Spatial: Spain; temporal: 2007 to 2019; resolution: 0.1 m.
-- Time range: 2007-01-01 至 2019-01-01
+- Time range: 2007-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -55,9 +61,9 @@ var dataset = ee.ImageCollection('Spain/PNOA/PNOA10');
 
 - License: proprietary
 - Keywords: orthophotos, pnoa, rgb, spain
-- 数据引用：National Geographic Institute Spain
+- Citation: National Geographic Institute Spain
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

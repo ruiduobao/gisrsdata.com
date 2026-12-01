@@ -19,6 +19,12 @@ tags:
 
 # GEDI L2A 表索引
 
+<!-- imgpipe:hero -->
+![GEDI L2A 表索引 示例图](/img/datasets/81e014ca.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI02_A_002_INDEX），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L2A table index
 
 ## 这是什么数据

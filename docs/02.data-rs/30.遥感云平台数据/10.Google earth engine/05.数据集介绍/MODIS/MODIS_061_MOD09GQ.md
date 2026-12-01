@@ -21,6 +21,12 @@ tags:
 
 # MOD09GQ.061 Terra 地表反射率日产品全球 250 米
 
+<!-- imgpipe:hero -->
+![MOD09GQ.061 Terra 地表反射率日产品全球 250 米 示例图](/img/datasets/9a4a37f2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD09GQ），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09GQ.061 Terra Surface Reflectance Daily Global 250m
 
 ## 这是什么数据

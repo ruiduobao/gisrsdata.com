@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OGIM: Oil and Gas Infrastructure Mapping Database vv2-4_RF06_RF08 [deprecated]
 
+<!-- imgpipe:hero -->
+![OGIM: Oil and Gas Infrastructure Mapping Database vv2-4_RF06_RF08 [deprecated] sample image](/img/datasets/60f47371.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EDF/OGIM/OGIM_v2-4_RF06_RF08); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OGIM: Oil and Gas Infrastructure Mapping Database vv2-4_RF06_RF08 [deprecated]
 
 ## What this dataset is
@@ -67,7 +73,7 @@ Contact the data provider for more information about the project at this link:
 ## Coverage and time range
 
 - Coverage: Permian Delaware sub-basin and Uinta Basin, USA
-- Time range: 2023-11-14 至 2023-11-14
+- Time range: 2023-11-14 to 2023-11-14
 
 ## Resolution and specifications
 
@@ -115,21 +121,21 @@ var dataset = ee.FeatureCollection('EDF/OGIM/OGIM_v2-4_RF06_RF08');
 
 - License: CC-BY-4.0
 - Keywords: edf, emissions, ghg, infrastructure-boundaries, methane, methaneair, methanesat, table
-- 数据引用：Omara, M., Gautam, R., O'Brien, M., Himmelberger, A., Franco, A.,
+- Citation: Omara, M., Gautam, R., O'Brien, M., Himmelberger, A., Franco, A.,
 Meisenhelder, K., Hauser, G., Lyon, D., Chulakadaba, A., Miller, C. and
 Franklin, J., 2023. Developing a spatially explicit global oil and gas
 infrastructure database for characterizing methane emission sources at high
 resolution. Earth System Science Data Discussions, 2023, pp.1-35.
 [doi:10.5194/essd-15-3761-2023](https://doi.org/10.5194/essd-15-3761-2023),
 
-- DOI：10.5194/essd-15-3761-2023
+- DOI: 10.5194/essd-15-3761-2023
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
 - [OGIM: Oil and Gas Infrastructure Mapping Database v2.5.1](/pages/ef98f7b4/)
-- [1比100万基础地理信息](/pages/ee94f8/)
+- [China 1:1,000,000 Public Basic Geographic Information Data](/en/pages/ee94f8/)
 - [Designation: USGS GAP PAD-US v2.0](/pages/3a617def/)
 - [ESA WorldCereal AEZ v100](/pages/1c72ec66/)
 

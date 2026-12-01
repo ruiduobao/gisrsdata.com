@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FAO GAUL 500m Simplified: Global Administrative Unit Layers 2025, Second-Level Administrative Units
 
+<!-- imgpipe:hero -->
+![FAO GAUL 500m Simplified: Global Administrative Unit Layers 2025, Second-Level Administrative Units sample image](/img/datasets/313e2d03.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FAO/GAUL_SIMPLIFIED_500m/2025/level2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FAO GAUL 500m Simplified: Global Administrative Unit Layers 2025, Second-Level Administrative Units
 
 ## What this dataset is
@@ -35,7 +41,7 @@ Note that some administrative units are multipolygon features.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2025-01-01 至 2025-12-31
+- Time range: 2025-01-01 to 2025-12-31
 
 ## Resolution and specifications
 
@@ -77,10 +83,10 @@ var dataset = ee.FeatureCollection('FAO/GAUL_SIMPLIFIED_500m/2025/level2');
 
 - License: CC-BY-4.0
 - Keywords: borders, county, districts, fao, gaul, infrastructure-boundaries, table, un
-- 数据引用：FAO. 2025. Global Administrative Unit Layers (GAUL). https://data.apps.fao.org. Licence: CC-BY-4.0
+- Citation: FAO. 2025. Global Administrative Unit Layers (GAUL). https://data.apps.fao.org. Licence: CC-BY-4.0
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

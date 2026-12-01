@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # IBGE: Brazil Macro Regions 2025
 
+<!-- imgpipe:hero -->
+![IBGE: Brazil Macro Regions 2025 sample image](/img/datasets/bc8e9520.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IBGE/REGIOES/V2025); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: IBGE: Brazil Macro Regions 2025
 
 ## What this dataset is
@@ -24,7 +30,7 @@ the [IBGE Municipal Mesh Documentation](https://www.ibge.gov.br/en/geosciences/t
 ## Coverage and time range
 
 - Coverage: Brazil
-- Time range: 2025-01-01 至 2026-01-01
+- Time range: 2025-01-01 to 2026-01-01
 
 ## Resolution and specifications
 
@@ -59,7 +65,7 @@ var dataset = ee.FeatureCollection('IBGE/REGIOES/V2025');
 
 - License: proprietary
 - Keywords: borders, boundaries, brazil, ibge, infrastructure-boundaries, table
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

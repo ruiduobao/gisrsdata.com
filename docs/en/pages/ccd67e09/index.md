@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MERRA-2 M2T1NXFLX: Surface Flux Diagnostics V5.12.4
 
+<!-- imgpipe:hero -->
+![MERRA-2 M2T1NXFLX: Surface Flux Diagnostics V5.12.4 sample image](/img/datasets/ccd67e09.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GSFC/MERRA/flx/2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MERRA-2 M2T1NXFLX: Surface Flux Diagnostics V5.12.4
 
 ## What this dataset is
@@ -31,7 +37,7 @@ of ~3 weeks after the end of a month.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1980 to 2026; resolution: 69,375 m.
-- Time range: 1980-01-01 至 2026-10-01
+- Time range: 1980-01-01 to 2026-10-01
 
 ## Resolution and specifications
 
@@ -109,7 +115,7 @@ var dataset = ee.ImageCollection('NASA/GSFC/MERRA/flx/2');
 
 - License: proprietary
 - Keywords: climate, merra, precipitation, sea-salt, so2, so4, soil-moisture, weather-and-climate
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

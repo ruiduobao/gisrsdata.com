@@ -19,6 +19,12 @@ tags:
 
 # TRMM 3B43：逐月降水估算
 
+<!-- imgpipe:hero -->
+![TRMM 3B43：逐月降水估算 示例图](/img/datasets/a7993ae1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TRMM/3B43V7），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TRMM 3B43: Monthly Precipitation Estimates
 
 ## 这是什么数据

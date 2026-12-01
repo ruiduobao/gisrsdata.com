@@ -21,6 +21,12 @@ tags:
 
 # MYD09GA.061 Aqua 地表反射率日产品全球 1 公里与 500 米
 
+<!-- imgpipe:hero -->
+![MYD09GA.061 Aqua 地表反射率日产品全球 1 公里与 500 米 示例图](/img/datasets/a0871702.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD09GA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09GA.061 Aqua Surface Reflectance Daily Global 1km and 500m
 
 ## 这是什么数据

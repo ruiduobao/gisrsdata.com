@@ -14,6 +14,12 @@ tags:
 
 # 加拿大森林林龄图 2019（Landsat 衍生）
 
+<!-- imgpipe:hero -->
+![加拿大森林林龄图 2019（Landsat 衍生） 示例图](/img/datasets/65b34141.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CANADA/NFIS/NTEMS/CA_FOREST_AGE），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat-derived forest age for Canada 2019
 
 ## 这是什么数据

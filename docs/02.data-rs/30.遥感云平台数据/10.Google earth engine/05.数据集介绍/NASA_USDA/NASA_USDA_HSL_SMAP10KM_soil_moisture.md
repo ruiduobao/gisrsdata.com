@@ -18,6 +18,12 @@ tags:
 
 # NASA-USDA 增强 SMAP 全球土壤水分数据 [已弃用]
 
+<!-- imgpipe:hero -->
+![NASA-USDA 增强 SMAP 全球土壤水分数据 [已弃用] 示例图](/img/datasets/7cc9ac3e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA_USDA/HSL/SMAP10KM_soil_moisture），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NASA-USDA Enhanced SMAP Global Soil Moisture Data [deprecated]
 
 ## 这是什么数据

@@ -14,6 +14,12 @@ tags:
 
 # GFPLAIN250 米：全球 250 米洪泛区数据集
 
+<!-- imgpipe:hero -->
+![GFPLAIN250 米：全球 250 米洪泛区数据集 示例图](/img/datasets/fcae03ea.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IAHS/GFPLAIN250/v0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GFPLAIN250m: Global 250m Floodplain Dataset
 
 ## 这是什么数据

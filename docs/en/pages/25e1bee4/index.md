@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRACE Monthly Mass Grids - Ocean EOFR
 
+<!-- imgpipe:hero -->
+![GRACE Monthly Mass Grids - Ocean EOFR sample image](/img/datasets/25e1bee4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GRACE/MASS_GRIDS/OCEAN_EOFR); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRACE Monthly Mass Grids - Ocean EOFR
 
 ## What this dataset is
@@ -40,7 +46,7 @@ noise in the mid latitudes where OBP variability is lower.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2016; resolution: 111,320 m.
-- Time range: 2002-12-31 至 2016-12-10
+- Time range: 2002-12-31 to 2016-12-10
 
 ## Resolution and specifications
 
@@ -75,12 +81,12 @@ var dataset = ee.ImageCollection('NASA/GRACE/MASS_GRIDS/OCEAN_EOFR');
 
 - License: proprietary
 - Keywords: crs, gfz, grace, gravity, jpl, mass, nasa, oceans, tellus, water
-- 数据引用：D.P. Chambers. 2012. GRACE MONTHLY OCEAN MASS GRIDS NETCDF
+- Citation: D.P. Chambers. 2012. GRACE MONTHLY OCEAN MASS GRIDS NETCDF
 RELEASE 5.0. Ver. 5.0. PO.DAAC, CA, USA. Dataset accessed
 [YYYY-MM-DD] at [doi:10.5067/TEOCN-0N005](https://doi.org/10.5067/TEOCN-0N005).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

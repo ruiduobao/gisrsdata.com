@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GFW (Global Fishing Watch) Daily Fishing Hours
 
+<!-- imgpipe:hero -->
+![GFW (Global Fishing Watch) Daily Fishing Hours sample image](/img/datasets/7dfa6e21.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GFW/GFF/V1/fishing_hours); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GFW (Global Fishing Watch) Daily Fishing Hours
 
 ## What this dataset is
@@ -21,7 +27,7 @@ information, fully interactive visualization maps, and impacts.
 ## Coverage and time range
 
 - Coverage: Global oceans
-- Time range: 2012-01-01 至 2017-01-01
+- Time range: 2012-01-01 to 2017-01-01
 
 ## Resolution and specifications
 
@@ -59,9 +65,9 @@ var dataset = ee.ImageCollection('GFW/GFF/V1/fishing_hours');
 
 - License: CC-BY-SA-4.0
 - Keywords: fishing, gfw, monthly, oceans
-- 数据引用：Global Fishing Watch, "Tracking the Global Footprint of Fisheries." Science 361.6378 (2018).
+- Citation: Global Fishing Watch, "Tracking the Global Footprint of Fisheries." Science 361.6378 (2018).
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

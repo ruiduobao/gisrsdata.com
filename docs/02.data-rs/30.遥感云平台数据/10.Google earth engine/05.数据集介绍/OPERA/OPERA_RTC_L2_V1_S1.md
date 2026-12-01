@@ -20,6 +20,12 @@ tags:
 
 # OPERA Sentinel-1 辐射地形校正 SAR 后向散射 V1.0
 
+<!-- imgpipe:hero -->
+![OPERA Sentinel-1 辐射地形校正 SAR 后向散射 V1.0 示例图](/img/datasets/8c150ee4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OPERA/RTC/L2_V1/S1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OPERA Radiometric Terrain-Corrected SAR Backscatter from Sentinel-1 V1.0
 
 ## 这是什么数据

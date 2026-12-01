@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ERA5 Monthly Aggregates — ECMWF Climate Reanalysis
 
+<!-- imgpipe:hero -->
+![ERA5 Monthly Aggregates — ECMWF Climate Reanalysis sample image](/img/datasets/87085b9b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/ERA5/MONTHLY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ERA5 Monthly Aggregates - Latest Climate Reanalysis Produced by ECMWF / Copernicus Climate Change Service
 
 ## What this dataset is
@@ -33,7 +39,7 @@ of each parameter.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1979-01-01 至 2020-06-01
+- Time range: 1979-01-01 to 2020-06-01
 - Cadence: Monthly
 
 ## Resolution and specifications
@@ -75,16 +81,16 @@ var dataset = ee.ImageCollection('ECMWF/ERA5/MONTHLY');
 
 - License: proprietary
 - Keywords: climate, copernicus, dewpoint, ecmwf, era5, precipitation, pressure, reanalysis, surface, temperature, weather-and-climate, wind
-- 数据引用：Copernicus Climate Change Service (C3S) (2017): ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate.
+- Citation: Copernicus Climate Change Service (C3S) (2017): ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate.
 Copernicus Climate Change Service Climate Data Store (CDS), (date of access), [https://cds.climate.copernicus.eu/cdsapp#!/home](https://cds.climate.copernicus.eu/cdsapp#!/home)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
 - [ERA5 Daily Aggregates — ECMWF Climate Reanalysis](/en/pages/9ae9975a/)
-- [CHELSA气象数据](/pages/1849d6/)
+- [CHELSA Climate Data](/en/pages/1849d6/)
 - [CHIRPS Precipitation Daily Near-Real-Time: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, IMERG-based)](/pages/09ea3f30/)
 - [CHIRPS Precipitation Daily Reanalysis: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, ERA5-based)](/pages/11a19c2e/)
 

@@ -16,6 +16,12 @@ tags:
 
 # WaPOR 日参考蒸散发 3.0
 
+<!-- imgpipe:hero -->
+![WaPOR 日参考蒸散发 3.0 示例图](/img/datasets/c0820d5a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/WAPOR/3/L1_RET_E），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：WAPOR Daily Reference Evapotranspiration 3.0
 
 ## 这是什么数据

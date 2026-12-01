@@ -17,6 +17,12 @@ tags:
 
 # Landsat 全球土地调查 1975
 
+<!-- imgpipe:hero -->
+![Landsat 全球土地调查 1975 示例图](/img/datasets/67260c17.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/GLS1975），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Global Land Survey 1975
 
 ## 这是什么数据

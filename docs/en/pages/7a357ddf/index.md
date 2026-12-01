@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # HLSL30: HLS-2 Landsat Operational Land Imager Surface Reflectance and TOA Brightness Daily Global 30m
 
+<!-- imgpipe:hero -->
+![HLSL30: HLS-2 Landsat Operational Land Imager Surface Reflectance and TOA Brightness Daily Global 30m sample image](/img/datasets/7a357ddf.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/HLS/HLSL30/v002); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: HLSL30: HLS-2 Landsat Operational Land Imager Surface Reflectance and TOA Brightness Daily Global 30m
 
 ## What this dataset is
@@ -34,7 +40,7 @@ Bidirectional Reflectance Distribution Function (BRDF), Adjusted Reflectance
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2013 to 2026; resolution: 30 m.
-- Time range: 2013-04-11 至 2026-10-31
+- Time range: 2013-04-11 to 2026-10-31
 
 ## Resolution and specifications
 
@@ -83,14 +89,14 @@ var dataset = ee.ImageCollection('NASA/HLS/HLSL30/v002');
 
 - License: proprietary
 - Keywords: landsat, nasa, satellite-imagery, sentinel, usgs
-- 数据引用：Masek, J., Ju, J., Roger, J., Skakun, S., Vermote, E., Claverie, M., Dungan,
+- Citation: Masek, J., Ju, J., Roger, J., Skakun, S., Vermote, E., Claverie, M., Dungan,
 J., Yin, Z., Freitag, B., Justice, C. (2021). HLS Operational Land Imager
 Surface Reflectance and TOA Brightness Daily Global 30m v2.0 [Data set].
 NASA EOSDIS Land Processes Distributed Active Archive Center.
 Accessed 2023-09-12 from https://doi.org/10.5067/HLS/HLSL30.002
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

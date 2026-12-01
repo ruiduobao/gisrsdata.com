@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD10A1.061 Aqua Snow Cover Daily Global 500m
 
+<!-- imgpipe:hero -->
+![MYD10A1.061 Aqua Snow Cover Daily Global 500m sample image](/img/datasets/fb16b7df.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MYD10A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD10A1.061 Aqua Snow Cover Daily Global 500m
 
 ## What this dataset is
@@ -20,7 +26,7 @@ and other criteria tests.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2026; resolution: 500 m.
-- Time range: 2002-07-04 至 2026-10-30
+- Time range: 2002-07-04 to 2026-10-30
 
 ## Resolution and specifications
 
@@ -61,14 +67,14 @@ var dataset = ee.ImageCollection('MODIS/061/MYD10A1');
 
 - License: proprietary
 - Keywords: albedo, aqua, cryosphere, daily, geophysical, global, modis, myd10a1, nasa, nsidc, snow
-- 数据引用：Hall, D. K., V. V. Salomonson, and G. A. Riggs. 2016. MODIS/Terra
+- Citation: Hall, D. K., V. V. Salomonson, and G. A. Riggs. 2016. MODIS/Terra
 Snow Cover Daily L3 Global 500m Grid. Version 6. Boulder, Colorado
 USA: NASA National Snow and Ice Data Center Distributed Active
 Archive Center.
 
-- DOI：10.5067/MODIS/MYD10A1.061
+- DOI: 10.5067/MODIS/MYD10A1.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

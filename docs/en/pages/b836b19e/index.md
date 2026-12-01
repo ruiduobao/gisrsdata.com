@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ALOS-2 PALSAR-2 StripMap Level 2.1
 
+<!-- imgpipe:hero -->
+![ALOS-2 PALSAR-2 StripMap Level 2.1 sample image](/img/datasets/b836b19e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/ALOS/PALSAR-2/Level2_1/StripMap_202401); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ALOS-2 PALSAR-2 StripMap Level 2.1
 
 ## What this dataset is
@@ -36,7 +42,7 @@ Obs date                   | Frame     |  Beam     | A/D
 ## Coverage and time range
 
 - Coverage: Coverage: around Japan (January 2024 Noto Peninsula earthquake emergency observation areas and some archive areas); time span: 26 September 2022 to 8 January 2024; resolution: 3 m.
-- Time range: 2022-09-26 至 2024-01-08
+- Time range: 2022-09-26 to 2024-01-08
 
 ## Resolution and specifications
 
@@ -69,11 +75,11 @@ var dataset = ee.ImageCollection('JAXA/ALOS/PALSAR-2/Level2_1/StripMap_202401');
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: alos2, eroc, jaxa, palsar2, radar, sar, satellite-imagery
-- 数据引用：The data used for this paper have been provided by Earth Observation
+- Citation: The data used for this paper have been provided by Earth Observation
 Research Center (EORC) of Japan Aerospace Exploration Agency (JAXA).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

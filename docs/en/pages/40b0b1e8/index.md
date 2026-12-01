@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Tsinghua FROM-GLC Year of Change to Impervious Surface
 
+<!-- imgpipe:hero -->
+![Tsinghua FROM-GLC Year of Change to Impervious Surface sample image](/img/datasets/40b0b1e8.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Tsinghua/FROM-GLC/GAIA/v10); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Tsinghua FROM-GLC Year of Change to Impervious Surface
 
 ## What this dataset is
@@ -24,7 +30,7 @@ about the mapping approach and assessment, see
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 1985 to 2018; resolution: 30 m.
-- Time range: 1985-01-01 至 2018-12-31
+- Time range: 1985-01-01 to 2018-12-31
 
 ## Resolution and specifications
 
@@ -57,12 +63,12 @@ var dataset = ee.Image('Tsinghua/FROM-GLC/GAIA/v10');
 
 - License: CC-BY-4.0
 - Keywords: built, development, impervious, population, tsinghua, urban
-- 数据引用：Gong, P., Li, X., Wang, J., Bai, Y., Chen, B., Hu, T., ... & Zhou, Y. (2020).
+- Citation: Gong, P., Li, X., Wang, J., Bai, Y., Chen, B., Hu, T., ... & Zhou, Y. (2020).
 Annual maps of global artificial impervious area (GAIA) between 1985 and 2018.
 Remote Sensing of Environment, 236, 111510.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

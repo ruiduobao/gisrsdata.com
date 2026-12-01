@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TNC Global Human Modification v3 (Change-Consistent 300m)
 
+<!-- imgpipe:hero -->
+![TNC Global Human Modification v3 (Change-Consistent 300m) sample image](/img/datasets/17c59e77.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TNC/HM/v3/300m_c); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TNC Global Human Modification v3 (Change-Consistent 300m)
 
 ## What this dataset is
@@ -21,7 +27,7 @@ Float32 ranging from 0.0 to 1.0.
 ## Coverage and time range
 
 - Coverage: Spatial: global land (excluding Antarctica); temporal: 1990 to 2020 (seven years); resolution: 300 m.
-- Time range: 1990-01-01 至 2020-12-31
+- Time range: 1990-01-01 to 2020-12-31
 
 ## Resolution and specifications
 
@@ -62,13 +68,13 @@ var dataset = ee.ImageCollection('TNC/HM/v3/300m_c');
 
 - License: CC-BY-4.0
 - Keywords: fragmentation, human-modification, landcover, landscape-gradient, population, stressors, tnc
-- 数据引用：Theobald, D. M., Oakleaf, J. R., Moncrieff, G., Voigt, M., Kiesecker, J., & Kennedy, C. M. (2025).
+- Citation: Theobald, D. M., Oakleaf, J. R., Moncrieff, G., Voigt, M., Kiesecker, J., & Kennedy, C. M. (2025).
 Global extent and change in human modification of terrestrial ecosystems from 1990 to 2022.
 Scientific Data, 12, 489. [doi:10.1038/s41597-025-04892-2](https://doi.org/10.1038/s41597-025-04892-2)
 
-- DOI：10.1038/s41597-025-04892-2
+- DOI: 10.1038/s41597-025-04892-2
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

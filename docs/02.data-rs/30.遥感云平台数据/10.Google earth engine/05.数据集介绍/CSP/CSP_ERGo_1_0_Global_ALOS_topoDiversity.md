@@ -21,6 +21,12 @@ tags:
 
 # 全球 ALOS 地形多样性
 
+<!-- imgpipe:hero -->
+![全球 ALOS 地形多样性 示例图](/img/datasets/14e817f0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/ALOS_topoDiversity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global ALOS Topographic Diversity
 
 ## 这是什么数据

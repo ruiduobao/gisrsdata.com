@@ -17,6 +17,12 @@ tags:
 
 # VNP14A1.002：热异常/火逐日三级全球 1 千米 SIN 格网
 
+<!-- imgpipe:hero -->
+![VNP14A1.002：热异常/火逐日三级全球 1 千米 SIN 格网 示例图](/img/datasets/ef413f33.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP14A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP14A1.002: Thermal Anomalies/Fire Daily L3 Global 1km SIN Grid
 
 ## 这是什么数据

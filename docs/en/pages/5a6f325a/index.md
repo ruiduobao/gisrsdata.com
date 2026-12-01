@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Accessibility to Healthcare 2019 [deprecated]
 
+<!-- imgpipe:hero -->
+![Accessibility to Healthcare 2019 [deprecated] sample image](/img/datasets/5a6f325a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Oxford/MAP/accessibility_to_healthcare_2019); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Accessibility to Healthcare 2019 [deprecated]
 
 ## What this dataset is
@@ -57,7 +63,7 @@ Source dataset credits are as described in the accompanying paper.
 ## Coverage and time range
 
 - Coverage: Spatial: global land (85°N to 60°S); temporal: 2019; resolution: 927.67 m.
-- Time range: 2019-01-01 至 2020-01-01
+- Time range: 2019-01-01 to 2020-01-01
 
 ## Resolution and specifications
 
@@ -91,14 +97,14 @@ var dataset = ee.Image('Oxford/MAP/accessibility_to_healthcare_2019');
 
 - License: CC-BY-4.0
 - Keywords: accessibility, jrc, map, oxford, population, twente
-- 数据引用：D.J. Weiss, A. Nelson, C.A. Vargas-Ruiz, K. Gligori&cacute;, S. Bavadekar,
+- Citation: D.J. Weiss, A. Nelson, C.A. Vargas-Ruiz, K. Gligori&cacute;, S. Bavadekar,
 E. Gabrilovich, A. Bertozzi-Villa, J. Rozier, H.S. Gibson, T. Shekel,
 C. Kamath, A. Lieber, K. Schulman, Y. Shao, V. Qarkaxhija, A.K. Nandi,
 S.H. Keddie, S. Rumisha, E. Cameron, K.E. Battle, S. Bhatt, P.W. Gething.
 Global maps of travel time to healthcare facilities. Nature Medicine (2020).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

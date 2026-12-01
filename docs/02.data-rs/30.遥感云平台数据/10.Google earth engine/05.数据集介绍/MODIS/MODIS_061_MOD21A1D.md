@@ -20,6 +20,12 @@ tags:
 
 # MOD21A1D.061 Terra 地表温度与三波段发射率日产品全球 1 公里
 
+<!-- imgpipe:hero -->
+![MOD21A1D.061 Terra 地表温度与三波段发射率日产品全球 1 公里 示例图](/img/datasets/ea336063.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD21A1D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD21A1D.061 Terra Land Surface Temperature and 3-Band Emissivity Daily Global 1km
 
 ## 这是什么数据

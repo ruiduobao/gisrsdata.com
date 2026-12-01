@@ -18,6 +18,12 @@ tags:
 
 # TNC 全球人类改造 v3（变化一致 300 米）
 
+<!-- imgpipe:hero -->
+![TNC 全球人类改造 v3（变化一致 300 米） 示例图](/img/datasets/17c59e77.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TNC/HM/v3/300m_c），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TNC Global Human Modification v3 (Change-Consistent 300m)
 
 ## 这是什么数据

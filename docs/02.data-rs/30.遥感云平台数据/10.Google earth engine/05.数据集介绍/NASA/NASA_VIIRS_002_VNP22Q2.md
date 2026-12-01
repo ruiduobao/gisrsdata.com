@@ -22,6 +22,12 @@ tags:
 
 # VNP22Q2.002：地表物候年度三级全球 500 米 SIN 格网
 
+<!-- imgpipe:hero -->
+![VNP22Q2.002：地表物候年度三级全球 500 米 SIN 格网 示例图](/img/datasets/1fdf80f4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP22Q2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP22Q2.002: Land Surface Phenology Yearly L3 Global 500m SIN Grid
 
 ## 这是什么数据

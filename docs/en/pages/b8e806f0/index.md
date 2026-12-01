@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SWISSIMAGE 10 cm RGB imagery
 
+<!-- imgpipe:hero -->
+![SWISSIMAGE 10 cm RGB imagery sample image](/img/datasets/b8e806f0.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Switzerland/SWISSIMAGE/orthos/10cm); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SWISSIMAGE 10 cm RGB imagery
 
 ## What this dataset is
@@ -24,7 +30,7 @@ sample distance of 0.1 m.
 ## Coverage and time range
 
 - Coverage: Spatial: Switzerland; temporal: 2017 to 2021 (updated annually); resolution: 0.1 m.
-- Time range: 2017-01-01 至 2021-01-01
+- Time range: 2017-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -59,9 +65,9 @@ var dataset = ee.ImageCollection('Switzerland/SWISSIMAGE/orthos/10cm');
 
 - License: proprietary
 - Keywords: orthophotos, rgb, swissimage, swisstopo
-- 数据引用：Copyright Federal Office of Topography swisstopo
+- Citation: Copyright Federal Office of Topography swisstopo
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

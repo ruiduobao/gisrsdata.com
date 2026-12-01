@@ -23,6 +23,12 @@ tags:
 
 # USGS Landsat 4 二级 Collection 2 Tier 1
 
+<!-- imgpipe:hero -->
+![USGS Landsat 4 二级 Collection 2 Tier 1 示例图](/img/datasets/f614ca66.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/LT04/C02/T1_L2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：USGS Landsat 4 Level 2, Collection 2, Tier 1
 
 ## 这是什么数据

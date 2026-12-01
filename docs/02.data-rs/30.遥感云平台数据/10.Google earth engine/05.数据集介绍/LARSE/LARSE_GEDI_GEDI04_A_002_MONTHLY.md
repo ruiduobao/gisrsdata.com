@@ -18,6 +18,12 @@ tags:
 
 # GEDI L4A 栅格地上生物量密度，版本 2.1
 
+<!-- imgpipe:hero -->
+![GEDI L4A 栅格地上生物量密度，版本 2.1 示例图](/img/datasets/51933d34.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI04_A_002_MONTHLY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L4A Raster Aboveground Biomass Density, Version 2.1
 
 ## 这是什么数据

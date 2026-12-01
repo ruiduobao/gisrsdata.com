@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GLCF: Landsat Tree Cover Continuous Fields [deprecated]
 
+<!-- imgpipe:hero -->
+![GLCF: Landsat Tree Cover Continuous Fields [deprecated] sample image](/img/datasets/c133e62e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GLCF/GLS_TCC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GLCF: Landsat Tree Cover Continuous Fields [deprecated]
 
 ## What this dataset is
@@ -37,7 +43,7 @@ an image in the collection for each available WRS2 path/row.
 ## Coverage and time range
 
 - Coverage: Global land
-- Time range: 2000-01-01 至 2010-12-31
+- Time range: 2000-01-01 to 2010-12-31
 
 ## Resolution and specifications
 
@@ -72,10 +78,10 @@ var dataset = ee.ImageCollection('GLCF/GLS_TCC');
 
 - License: proprietary
 - Keywords: forest, forest-biomass, glcf, landsat-derived, nasa, umd
-- 数据引用：Data citation: Tree Canopy Cover, {Year, ...}, Global Land Cover Facility.
+- Citation: Data citation: Tree Canopy Cover, {Year, ...}, Global Land Cover Facility.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

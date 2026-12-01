@@ -21,6 +21,12 @@ tags:
 
 # MOD44B.061 Terra 植被连续场年度全球 250 米
 
+<!-- imgpipe:hero -->
+![MOD44B.061 Terra 植被连续场年度全球 250 米 示例图](/img/datasets/6ca60ab0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD44B），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD44B.061 Terra Vegetation Continuous Fields Yearly Global 250m
 
 ## 这是什么数据

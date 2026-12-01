@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEDI L4A Aboveground Biomass Density, Version 2.1
 
+<!-- imgpipe:hero -->
+![GEDI L4A Aboveground Biomass Density, Version 2.1 sample image](/img/datasets/d6d5821d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GEDI04_A_002); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEDI L4A Aboveground Biomass Density, Version 2.1
 
 ## What this dataset is
@@ -55,7 +61,7 @@ L4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)
 ## Coverage and time range
 
 - Coverage: Coverage: 51.6° N to 51.6° S globally; time span: 2019 to 2024; footprint about 25 m.
-- Time range: 2019-04-18 至 2024-11-28
+- Time range: 2019-04-18 to 2024-11-28
 
 ## Resolution and specifications
 
@@ -145,15 +151,15 @@ var dataset = ee.ImageCollection('LARSE/GEDI/GEDI04_A_002');
 
 - License: proprietary
 - Keywords: elevation, forest-biomass, gedi, larse, nasa, tree-cover, usgs
-- 数据引用：GEDI L4A Footprint Level Aboveground Biomass Density, Version 2.1.
+- Citation: GEDI L4A Footprint Level Aboveground Biomass Density, Version 2.1.
 Dubayah, R.O., J. Armston, J.R. Kellner, L. Duncanson, S.P. Healey,
 P.L. Patterson, S. Hancock, H. Tang, J. Bruening, M.A. Hofton, J.B. Blair,
 and S.B. Luthcke. 2022. ORNL DAAC, Oak Ridge, Tennessee, USA.
 [doi:10.3334/ORNLDAAC/2056](https://doi.org/10.3334/ORNLDAAC/2056)
 
-- DOI：10.5067/GEDI/GEDI04_A.002
+- DOI: 10.5067/GEDI/GEDI04_A.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

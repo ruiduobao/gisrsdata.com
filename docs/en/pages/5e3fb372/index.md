@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET PT-JPL Monthly Evapotranspiration v2.0
 
+<!-- imgpipe:hero -->
+![OpenET PT-JPL Monthly Evapotranspiration v2.0 sample image](/img/datasets/5e3fb372.jpg)
+
+*Sample image from the Google Earth Engine data catalog (projects/openet/assets/ptjpl/conus/gridmet/monthly/v2_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET PT-JPL Monthly Evapotranspiration v2.0
 
 ## What this dataset is
@@ -33,7 +39,7 @@ heat flux as opposed to soil heat flux.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 1999 to 2025 (monthly); resolution: 30 m.
-- Time range: 1999-10-01 至 2025-01-01
+- Time range: 1999-10-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -67,15 +73,15 @@ var dataset = ee.ImageCollection('projects/openet/assets/ptjpl/conus/gridmet/mon
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Fisher, J.B., Tu, K.P. and Baldocchi, D.D., 2008. Global estimates of the
+- Citation: Fisher, J.B., Tu, K.P. and Baldocchi, D.D., 2008. Global estimates of the
 land–atmosphere water flux based on monthly AVHRR and ISLSCP-II data,
 validated at 16 FLUXNET sites. Remote Sensing of Environment, 112(3),
 pp.901-919.
 [doi:10.1016/j.rse.2007.06.025](https://doi.org/10.1016/j.rse.2007.06.025)
 
-- DOI：10.1016/j.rse.2007.06.025
+- DOI: 10.1016/j.rse.2007.06.025
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

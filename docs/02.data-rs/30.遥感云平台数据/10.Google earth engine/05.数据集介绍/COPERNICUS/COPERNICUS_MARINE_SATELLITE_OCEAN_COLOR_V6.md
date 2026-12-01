@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼卫星海洋水色逐日数据（V6）
 
+<!-- imgpipe:hero -->
+![哥白尼卫星海洋水色逐日数据（V6） 示例图](/img/datasets/78b315c3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/SATELLITE_OCEAN_COLOR/V6），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Satellite Ocean Color Daily Data
 
 ## 这是什么数据

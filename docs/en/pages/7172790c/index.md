@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MethaneAIR L3 Concentration v1
 
+<!-- imgpipe:hero -->
+![MethaneAIR L3 Concentration v1 sample image](/img/datasets/7172790c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EDF/MethaneSAT/MethaneAIR/L3concentration); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MethaneAIR L3 Concentration v1
 
 ## What this dataset is
@@ -67,7 +73,7 @@ link: [https://www.methanesat.org/contact/](https://www.methanesat.org/contact/)
 ## Coverage and time range
 
 - Coverage: Flight regions (mainly US oil and gas areas)
-- Time range: 2021-08-06 至 2023-10-14
+- Time range: 2021-08-06 to 2023-10-14
 
 ## Resolution and specifications
 
@@ -103,7 +109,7 @@ var dataset = ee.ImageCollection('EDF/MethaneSAT/MethaneAIR/L3concentration');
 
 - License: proprietary
 - Keywords: atmosphere, climate, edf, emissions, ghg, methane, methaneair, methanesat
-- 数据引用：Chan Miller, C., Roche, S., Wilzewski, J. S., Liu, X., Chance, K., Souri,
+- Citation: Chan Miller, C., Roche, S., Wilzewski, J. S., Liu, X., Chance, K., Souri,
 A. H., Conway, E., Luo, B., Samra, J., Hawthorne, J., Sun, K., Staebell, C.,
 Chulakadabba, A., Sargent, M., Benmergui, J. S., Franklin, J. E., Daube, B.
 C., Li, Y., Laughner, J. L., Baier, B. C., Gautam, R., Omara, M., and Wofsy,
@@ -112,7 +118,7 @@ A demonstration for the upcoming MethaneSAT mission, EGUsphere [preprint].
 [doi:10.5194/egusphere-2023-19623](https://doi.org/10.5194/egusphere-2023-1962),
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

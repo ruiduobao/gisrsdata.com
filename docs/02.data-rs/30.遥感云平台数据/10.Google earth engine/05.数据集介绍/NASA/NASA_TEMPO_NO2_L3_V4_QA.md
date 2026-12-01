@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网 NO2（QA 过滤）对流层与平流层柱 V04
 
+<!-- imgpipe:hero -->
+![TEMPO 格网 NO2（QA 过滤）对流层与平流层柱 V04 示例图](/img/datasets/1239d51f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/NO2_L3_V4_QA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded NO2 (QA filtered) tropospheric and stratospheric columns V04
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FAO GAUL: Global Administrative Unit Layers 2015, First-Level Administrative Units [deprecated]
 
+<!-- imgpipe:hero -->
+![FAO GAUL: Global Administrative Unit Layers 2015, First-Level Administrative Units [deprecated] sample image](/img/datasets/2a1a3734.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FAO/GAUL/2015/level1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FAO GAUL: Global Administrative Unit Layers 2015, First-Level Administrative Units [deprecated]
 
 ## What this dataset is
@@ -29,7 +35,7 @@ Note that some administrative units are multipolygon features.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2014-12-19 至 2014-12-19
+- Time range: 2014-12-19 to 2014-12-19
 
 ## Resolution and specifications
 
@@ -70,7 +76,7 @@ var dataset = ee.FeatureCollection('FAO/GAUL/2015/level1');
 
 - License: proprietary
 - Keywords: borders, departments, fao, gaul, infrastructure-boundaries, provinces, states, table, un
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

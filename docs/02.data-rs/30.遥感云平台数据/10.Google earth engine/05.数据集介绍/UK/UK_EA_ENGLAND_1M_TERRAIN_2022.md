@@ -15,6 +15,12 @@ tags:
 
 # 英格兰 1 米合成 DTM/DSM（环境署）
 
+<!-- imgpipe:hero -->
+![英格兰 1 米合成 DTM/DSM（环境署） 示例图](/img/datasets/365d0f47.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UK/EA/ENGLAND_1M_TERRAIN/2022），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：England 1m Composite DTM/DSM (Environment Agency)
 
 ## 这是什么数据

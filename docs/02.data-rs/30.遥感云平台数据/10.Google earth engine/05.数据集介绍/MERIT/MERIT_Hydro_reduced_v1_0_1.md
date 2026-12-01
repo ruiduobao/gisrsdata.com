@@ -17,6 +17,12 @@ tags:
 
 # MERIT Hydro：补充可视化图层
 
+<!-- imgpipe:hero -->
+![MERIT Hydro：补充可视化图层 示例图](/img/datasets/e2d4c415.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MERIT/Hydro_reduced/v1_0_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MERIT Hydro: Supplementary Visualization Layers
 
 ## 这是什么数据

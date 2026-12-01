@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD11A1.005 Terra Land Surface Temperature and Emissivity Daily Global 1 km Grid SIN [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD11A1.005 Terra Land Surface Temperature and Emissivity Daily Global 1 km Grid SIN [deprecated] sample image](/img/datasets/fbc9aba9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MOD11A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD11A1.005 Terra Land Surface Temperature and Emissivity Daily Global 1 km Grid SIN [deprecated]
 
 ## What this dataset is
@@ -66,7 +72,7 @@ Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2017; resolution: 1 km.
-- Time range: 2000-03-05 至 2017-03-30
+- Time range: 2000-03-05 to 2017-03-30
 
 ## Resolution and specifications
 
@@ -110,7 +116,7 @@ var dataset = ee.ImageCollection('MODIS/MOD11A1');
 
 - License: proprietary
 - Keywords: daily, emissivity, global, landuse-landcover, lst, mod11a1, modis, surface-temperature, terra
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

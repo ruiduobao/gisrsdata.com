@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TEMPO gridded NO2 (QA filtered) tropospheric and stratospheric columns V04
 
+<!-- imgpipe:hero -->
+![TEMPO gridded NO2 (QA filtered) tropospheric and stratospheric columns V04 sample image](/img/datasets/1239d51f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/TEMPO/NO2_L3_V4_QA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TEMPO gridded NO2 (QA filtered) tropospheric and stratospheric columns V04
 
 ## What this dataset is
@@ -30,7 +36,7 @@ main data quality (flag > 0).
 ## Coverage and time range
 
 - Coverage: Coverage: North America (TEMPO field of regard); time span: 2023 to 2026; resolution: 2,226 m.
-- Time range: 2023-08-01 至 2026-11-02
+- Time range: 2023-08-01 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -98,13 +104,13 @@ var dataset = ee.ImageCollection('NASA/TEMPO/NO2_L3_V4_QA');
 
 - License: proprietary
 - Keywords: air-quality, nasa, nitrogen-dioxide, pollution, satellite-imagery, tempo, tropomi
-- 数据引用：NASA/LARC/SD/ASDC. (n.d.). TEMPO gridded NO2 tropospheric and
+- Citation: NASA/LARC/SD/ASDC. (n.d.). TEMPO gridded NO2 tropospheric and
 stratospheric columns V04 (PROVISIONAL) [Data set]. NASA Langley
 Atmospheric Science Data Center DAAC.
 Retrieved from https://doi.org/10.5067/IS-40e/TEMPO/NO2_L3.004
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

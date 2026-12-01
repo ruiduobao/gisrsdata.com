@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-1 SAR GRD: C-band Ground Range Detected (log scaling)
 
+<!-- imgpipe:hero -->
+![Sentinel-1 SAR GRD: C-band Ground Range Detected (log scaling) sample image](/img/datasets/5986ee6b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S1_GRD); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-1 SAR GRD: C-band Synthetic Aperture Radar Ground Range Detected, log scaling
 
 ## What this dataset is
@@ -22,7 +28,7 @@ This collection is computed on-the-fly. If you want to use the underlying collec
 ## Coverage and time range
 
 - Coverage: Global land and coastal areas
-- Time range: 2014-10-03 至 2026-11-03
+- Time range: 2014-10-03 to 2026-11-03
 - Cadence: Updated daily; new assets ingested within two days of availability
 
 ## Resolution and specifications
@@ -59,7 +65,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S1_GRD');
 
 - License: proprietary
 - Keywords: backscatter, copernicus, esa, eu, polarization, radar, sar, satellite-imagery, sentinel
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

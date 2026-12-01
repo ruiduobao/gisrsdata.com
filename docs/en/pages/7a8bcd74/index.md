@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 4 TM Collection 2 Tier 1 Raw Scenes
 
+<!-- imgpipe:hero -->
+![USGS Landsat 4 TM Collection 2 Tier 1 Raw Scenes sample image](/img/datasets/7a8bcd74.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LT04/C02/T1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 4 TM Collection 2 Tier 1 Raw Scenes
 
 ## What this dataset is
@@ -25,7 +31,7 @@ docs](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collections)
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1982 to 1993; resolution: 30 m (thermal 60 m).
-- Time range: 1982-08-22 至 1993-12-14
+- Time range: 1982-08-22 to 1993-12-14
 
 ## Resolution and specifications
 
@@ -69,7 +75,7 @@ var dataset = ee.ImageCollection('LANDSAT/LT04/C02/T1');
 
 - License: PDDL-1.0
 - Keywords: c2, global, l4, landsat, lt4, radiance, satellite-imagery, t1, tier1, tm, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

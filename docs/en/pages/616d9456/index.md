@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3
 
+<!-- imgpipe:hero -->
+![VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3 sample image](/img/datasets/616d9456.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/AOD_EDR/V3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3
 
 ## What this dataset is
@@ -26,7 +32,7 @@ For more details and access to raw data, see:
 ## Coverage and time range
 
 - Coverage: Spatial: global (85°S to 85°N); temporal: 2022 to present; resolution: 750 m.
-- Time range: 2022-10-29 至 2026-10-30
+- Time range: 2022-10-29 to 2026-10-30
 
 ## Resolution and specifications
 
@@ -107,7 +113,7 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/AOD_EDR/V3');
 
 - License: proprietary
 - Keywords: aerosol, aod, atmosphere, noaa, viirs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

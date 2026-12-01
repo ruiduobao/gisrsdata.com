@@ -22,6 +22,12 @@ tags:
 
 # DMSP OLS：全球辐射校准夜间灯光版本 4
 
+<!-- imgpipe:hero -->
+![DMSP OLS：全球辐射校准夜间灯光版本 4 示例图](/img/datasets/a2c92c1d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/DMSP-OLS/CALIBRATED_LIGHTS_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：DMSP OLS: Global Radiance-Calibrated Nighttime Lights Version 4, Defense Meteorological Program Operational Linescan System
 
 ## 这是什么数据

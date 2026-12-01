@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GPWv4.11: Population Count
 
+<!-- imgpipe:hero -->
+![GPWv4.11: Population Count sample image](/img/datasets/9cd921b2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CIESIN/GPWv411/GPW_Population_Count); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GPWv411: Population Count (Gridded Population of the World Version 4.11)
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The Gridded Population of the World, Version 4 (GPWv4), Revision 11 models the d
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2000-01-01 至 2020-01-01
+- Time range: 2000-01-01 to 2020-01-01
 
 ## Resolution and specifications
 
@@ -51,15 +57,15 @@ var dataset = ee.ImageCollection('CIESIN/GPWv411/GPW_Population_Count');
 
 - License: CC-BY-4.0
 - Keywords: ciesin, gpw, nasa, population
-- 数据引用：Center for International Earth Science Information Network - CIESIN -
+- Citation: Center for International Earth Science Information Network - CIESIN -
 Columbia University. 2018. Gridded Population of the World, Version 4
 (GPWv4): Population Count, Revision 11. Palisades, NY: NASA Socioeconomic Data and
 Applications Center (SEDAC). [https://doi.org/10.7927/H4JW8BX5](https://doi.org/10.7927/H4JW8BX5).
 Accessed DAY MONTH YEAR.
 
-- DOI：10.7927/H4JW8BX5
+- DOI: 10.7927/H4JW8BX5
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

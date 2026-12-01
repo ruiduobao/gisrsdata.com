@@ -15,6 +15,12 @@ tags:
 
 # 欧盟 JRC 2020 年全球森林覆盖图 V4
 
+<!-- imgpipe:hero -->
+![欧盟 JRC 2020 年全球森林覆盖图 V4 示例图](/img/datasets/da4e266d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GFC2020/V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EC JRC global map of forest cover 2020, V4
 
 ## 这是什么数据

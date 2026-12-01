@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SPL3SMP_E.005 SMAP L3 Radiometer Global Daily 9 km Soil Moisture
 
+<!-- imgpipe:hero -->
+![SPL3SMP_E.005 SMAP L3 Radiometer Global Daily 9 km Soil Moisture sample image](/img/datasets/ff73e36e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/SMAP/SPL3SMP_E/005); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SPL3SMP_E.005 SMAP L3 Radiometer Global Daily 9 km Soil Moisture
 
 ## What this dataset is
@@ -55,7 +61,7 @@ tutorials to learn how to use SMAP data in Earth Engine.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2015 to 2023; resolution: 9,000 m.
-- Time range: 2015-03-31 至 2023-12-03
+- Time range: 2015-03-31 to 2023-12-03
 
 ## Resolution and specifications
 
@@ -103,7 +109,7 @@ var dataset = ee.ImageCollection('NASA/SMAP/SPL3SMP_E/005');
 
 - License: proprietary
 - Keywords: drought, nasa, smap, soil, soil-moisture, surface, weather
-- 数据引用：**O'Neill, P. E., S. Chan, E. G. Njoku, T. Jackson, R. Bindlish,
+- Citation: **O'Neill, P. E., S. Chan, E. G. Njoku, T. Jackson, R. Bindlish,
 J. Chaubell, and A. Colliander. 2021. SMAP Enhanced L3 Radiometer Global
 and Polar Grid Daily 9 km EASE-Grid Soil Moisture, Version 5.
 [Indicate subset used]. Boulder, Colorado USA. NASA National Snow and Ice
@@ -111,7 +117,7 @@ Data Center Distributed Active Archive Center.
 [doi:10.5067/4DQ54OUIJ9DL](https://doi.org/10.5067/4DQ54OUIJ9DL)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -23,6 +23,12 @@ tags:
 
 # GLDAS-2.2：全球陆地数据同化系统
 
+<!-- imgpipe:hero -->
+![GLDAS-2.2：全球陆地数据同化系统 示例图](/img/datasets/9e033fa6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GLDAS/V022/CLSM/G025/DA1D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GLDAS-2.2: Global Land Data Assimilation System
 
 ## 这是什么数据

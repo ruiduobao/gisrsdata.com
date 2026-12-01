@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 逐月降水
 
+<!-- imgpipe:hero -->
+![OpenLandMap 逐月降水 示例图](/img/datasets/13ce8975.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/CLM/CLM_PRECIPITATION_SM2RAIN_M/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Precipitation Monthly
 
 ## 这是什么数据

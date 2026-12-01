@@ -15,6 +15,12 @@ tags:
 
 # 牛津 MAP：疟疾地图项目 IGBP 分数土地覆盖
 
+<!-- imgpipe:hero -->
+![牛津 MAP：疟疾地图项目 IGBP 分数土地覆盖 示例图](/img/datasets/fbd9fbca.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/IGBP_Fractional_Landcover_5km_Annual），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Oxford MAP: Malaria Atlas Project Fractional International Geosphere-Biosphere Programme Landcover
 
 ## 这是什么数据

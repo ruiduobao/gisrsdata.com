@@ -19,6 +19,12 @@ tags:
 
 # NOAA CDR：海洋热通量，版本 2
 
+<!-- imgpipe:hero -->
+![NOAA CDR：海洋热通量，版本 2 示例图](/img/datasets/ab47b752.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/HEAT_FLUXES/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR: Ocean Heat Fluxes, Version 2
 
 ## 这是什么数据

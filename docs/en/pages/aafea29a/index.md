@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MethaneAIR L4 Point Sources 2021 [deprecated]
 
+<!-- imgpipe:hero -->
+![MethaneAIR L4 Point Sources 2021 [deprecated] sample image](/img/datasets/aafea29a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EDF/MethaneSAT/MethaneAIR/methaneair-L4point-2021); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MethaneAIR L4 Point Sources 2021 [deprecated]
 
 ## What this dataset is
@@ -41,7 +47,7 @@ Contact the data provider for more information about the project at this link:
 ## Coverage and time range
 
 - Coverage: Permian Delaware sub-basin and Uinta Basin, USA
-- Time range: 2021-08-07 至 2021-08-11
+- Time range: 2021-08-07 to 2021-08-11
 
 ## Resolution and specifications
 
@@ -75,7 +81,7 @@ var dataset = ee.FeatureCollection('EDF/MethaneSAT/MethaneAIR/methaneair-L4point
 
 - License: proprietary
 - Keywords: atmosphere, climate, edf, emissions, ghg, methane, methaneair, methanesat, table
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

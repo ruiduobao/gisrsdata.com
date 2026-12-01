@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CHIRTS Temperature Daily: Climate Hazards Center InfraRed Temperature with Stations daily data product
 
+<!-- imgpipe:hero -->
+![CHIRTS Temperature Daily: Climate Hazards Center InfraRed Temperature with Stations daily data product sample image](/img/datasets/b88bfce7.jpg)
+
+*Sample image from the Google Earth Engine data catalog (UCSB-CHG/CHIRTS/DAILY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CHIRTS Temperature Daily: Climate Hazards Center InfraRed Temperature with Stations daily data product
 
 ## What this dataset is
@@ -51,7 +57,7 @@ the period from 1983 to 2016.
 ## Coverage and time range
 
 - Coverage: Spatial: quasi-global (60°S to 70°N); temporal: 1983 to 2016 (daily); resolution: 5,566 m (0.05 degree).
-- Time range: 1983-01-01 至 2016-12-31
+- Time range: 1983-01-01 to 2016-12-31
 
 ## Resolution and specifications
 
@@ -89,13 +95,13 @@ var dataset = ee.ImageCollection('UCSB-CHG/CHIRTS/DAILY');
 
 - License: CC0-1.0
 - Keywords: chg, climate, daily, era5, geophysical, reanalysis, temperature, ucsb, weather-and-climate, wind
-- 数据引用：Verdin, A., C. Funk, P. Peterson, M. Landsfeld, C. Tuholske, and Grace, K.,
+- Citation: Verdin, A., C. Funk, P. Peterson, M. Landsfeld, C. Tuholske, and Grace, K.,
 2020: Development and validation of the CHIRTS-daily quasi-global
 high-resolution daily temperature data set. Scientific Data, 7(1), 303.
 [doi: 10.1038/s41597-020-00643-7](https://doi.org/10.1038/s41597-020-00643-7)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

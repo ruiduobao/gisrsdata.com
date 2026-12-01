@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # RTMA: Real-Time Mesoscale Analysis
 
+<!-- imgpipe:hero -->
+![RTMA: Real-Time Mesoscale Analysis sample image](/img/datasets/d0d6c80e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/NWS/RTMA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: RTMA: Real-Time Mesoscale Analysis
 
 ## What this dataset is
@@ -16,7 +22,7 @@ includes hourly analyses at 2.5 km for CONUS.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 2011 to present (hourly); resolution: 2,500 m.
-- Time range: 2011-01-01 至 2026-11-02
+- Time range: 2011-01-01 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -61,7 +67,7 @@ var dataset = ee.ImageCollection('NOAA/NWS/RTMA');
 
 - License: proprietary
 - Keywords: atmosphere, climate, cloud, geophysical, humidity, noaa, nws, precipitation, pressure, rtma, surface, temperature, visibility, weather, wind
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -23,6 +23,12 @@ tags:
 
 # MYD08_M3.061 Aqua 大气月产品全球 1 度 CMG
 
+<!-- imgpipe:hero -->
+![MYD08_M3.061 Aqua 大气月产品全球 1 度 CMG 示例图](/img/datasets/515181f9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD08_M3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD08_M3.061 Aqua Atmosphere Monthly Global Product
 
 ## 这是什么数据

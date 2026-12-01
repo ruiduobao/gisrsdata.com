@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # AHN3 Netherlands 0.5 m Elevation (DSM & DTM)
 
+<!-- imgpipe:hero -->
+![AHN3 Netherlands 0.5 m Elevation (DSM & DTM) sample image](/img/datasets/9769c309.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AHN/AHN3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: AHN3: Netherlands AHN 0.5m
 
 ## What this dataset is
@@ -16,7 +22,7 @@ AHN3 contains the 0.5 m DSM and DTM variables for the period 2014–2019. The Di
 ## Coverage and time range
 
 - Coverage: The Netherlands
-- Time range: 2014-01-01 至 2019-01-01
+- Time range: 2014-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -50,7 +56,7 @@ var dataset = ee.ImageCollection('AHN/AHN3');
 
 - License: CC0-1.0
 - Keywords: ahn, dem, elevation, elevation-topography, geophysical, lidar, netherlands
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -22,6 +22,12 @@ tags:
 
 # GRACE 月度质量格网 - 海洋 [已弃用]
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网 - 海洋 [已弃用] 示例图](/img/datasets/bb65f4de.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS/OCEAN），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids - Ocean [deprecated]
 
 ## 这是什么数据

@@ -21,6 +21,12 @@ tags:
 
 # MYD15A2H.061：Aqua 叶面积指数/FPAR 8 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MYD15A2H.061：Aqua 叶面积指数/FPAR 8 天全球 500 米 示例图](/img/datasets/700eab21.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD15A2H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD15A2H.061: Aqua Leaf Area Index/FPAR 8-Day Global 500m
 
 ## 这是什么数据

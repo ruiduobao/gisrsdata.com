@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NASADEM: NASA 30m Digital Elevation Model
 
+<!-- imgpipe:hero -->
+![NASADEM: NASA 30m Digital Elevation Model sample image](/img/datasets/f9ac1729.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/NASADEM_HGT/001); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NASADEM: NASA 30m Digital Elevation Model
 
 ## What this dataset is
@@ -18,7 +24,7 @@ phase unwrapping and using ICESat GLAS data for control.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: February 11 to 22, 2000; resolution: 30 m.
-- Time range: 2000-02-11 至 2000-02-22
+- Time range: 2000-02-11 to 2000-02-22
 
 ## Resolution and specifications
 
@@ -54,11 +60,11 @@ var dataset = ee.Image('NASA/NASADEM_HGT/001');
 
 - License: proprietary
 - Keywords: dem, elevation, elevation-topography, geophysical, nasa, nasadem, srtm, topography, usgs
-- 数据引用：NASA JPL (2020). NASADEM Merged DEM Global 1 arc second V001 [Data set]. NASA EOSDIS Land
+- Citation: NASA JPL (2020). NASADEM Merged DEM Global 1 arc second V001 [Data set]. NASA EOSDIS Land
 Processes DAAC. Accessed 2020-12-30 from [doi:10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001](https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

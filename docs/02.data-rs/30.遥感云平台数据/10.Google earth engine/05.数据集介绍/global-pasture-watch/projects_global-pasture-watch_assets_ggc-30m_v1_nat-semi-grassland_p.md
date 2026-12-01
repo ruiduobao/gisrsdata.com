@@ -1,5 +1,5 @@
 ---
-title: "GPW Annual Probabilities of Natural/Semi-natural Grasslands v1"
+title: "GPW 自然/半自然草地年度概率 v1"
 date: 2026-11-03 12:00:00
 permalink: /pages/a9fff33d/
 categories:
@@ -17,93 +17,65 @@ tags:
   - "vegetation"
 ---
 
-# GPW Annual Probabilities of Natural/Semi-natural Grasslands v1
+# GPW 自然/半自然草地年度概率 v1
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![GPW 自然/半自然草地年度概率 v1 示例图](/img/datasets/a9fff33d.jpg)
 
-This dataset provides global annual probability maps of natural/semi-natural
-grassland from 2000 to 2022 at 30-m spatial resolution. 
-Produced by the Land &#38;
-Carbon Lab Global Pasture Watch initiative, the mapped grassland extent
-includes any land cover type, which contains at least 30% of dry or wet
-low vegetation, dominated by grasses and forbs (less than 3 meters) 
-and a:
+*示例图来源：Google Earth Engine 官方数据目录（projects/global-pasture-watch/assets/ggc-30m/v1/nat-semi-grassland_p），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-- maximum of 50% tree canopy cover (greater than 5 meters),
-- maximum of 70% of other woody vegetation (scrubs and open shrubland), and
-- maximum of 50% active cropland cover in mosaic landscapes of cropland
- &#38; other vegetation.
+英文原名：GPW Annual Probabilities of Natural/Semi-natural Grasslands v1
 
-The grassland extent is classified into two classes:
-- **Cultivated grassland**: Areas where grasses and other forage plants have
-been intentionally planted and managed, as well as areas of native 
-grassland-type vegetation where they clearly exhibit active and
-heavy management for specific human-directed uses, such as directed
-grazing of livestock.
-- **Natural/Semi-natural grassland**: Relatively undisturbed native
-grasslands/short-height vegetation, such as steppes and tundra, 
-as well as areas that have experienced varying degrees of human 
-activity in the past, which may contain a mix of native and 
-introduced species due to historical land use and natural processes. 
-In general, they exhibit natural-looking patterns of varied vegetation 
-and clearly ordered hydrological relationships throughout the landscape.
+## 这是什么数据
 
-The implemented methodology considered [GLAD Landsat ARD-2 images 
-](https://glad.umd.edu/ard) (processed into cloud-free bi-monthly 
-aggregates, see [Consoli et al, 2024](https://doi.org/10.7717/peerj.18585)
-), accompanied by climatic, landform and proximity covariates, 
-spatiotemporal machine learning (per-class Random Forest) and over 
-2.3 million reference samples (visually interpreted in Very High 
-Resolution imagery). Custom probability thresholds (based on five-fold 
-spatial cross-validation and balanced precision and recall values) 
-were used to derive dominant class maps, 0.32 and 0.42 for 
-cultivated and natural/semi-natural grassland probability thresholds, respectively.
+此数据集提供 2000 至 2022 年全球自然/半自然草地年度概率图，空间分辨率 30 米。由陆地与碳实验室全球牧场观察（Global Pasture Watch）倡议生产，所制图的草地范围包括任何包含至少 30% 干或湿低植被（以草与杂类草为主，低于 3 米）的土地覆盖类型，且：
 
-**Limitations:** Grassland extent is partly under-predicted in southeastern
-Africa (Zimbabwe and Mozambique) and in eastern Australia (shrublands and
-woodlands of the Mulga ecoregion). Cropland is misclassified as grassland
-in parts of northern Africa, the Arabian Peninsula, Western Australia, 
-New Zealand, the center of Bolivia, and Mato Grosso state (Brazil). Due 
-to the Landsat 7 SLC failure, regular stripes of grassland probabilities 
-are visible at parcel-level, particularly in the year 2012. The usage of 
-coarser resolution layers (accessibility maps and MODIS products) 
-introduced curvilinear macroscopic errors (due to the downscaling 
-strategy based on cubicspline) in Uruguay, Southwest Argentina, South 
-of Angola and in the Sahel region in Africa. Users need to be aware 
-of the limitations and known issues; whilst considering them 
-carefully to ensure appropriate use of maps at this initial prediction 
-stage. GPW is working actively to collect systematic feedback via the [Geo-Wiki 
-platform](https://www.geo-wiki.org), validate the current version 
-and improve future versions of the dataset.
+- 树冠覆盖（高于 5 米）最多 50%，- 其他木本植被（灌木与开放灌木地）最多 70%，以及 - 农田与其他植被镶嵌景观中活跃农田覆盖最多 50%。
 
-**For more information see [Parente et. al, 2024](http://doi.org/10.1038/s41597-024-04139-6),
-[Zenodo](https://zenodo.org/records/13890401) and 
-[Global Pasture Watch GitHub site](https://github.com/wri/global-pasture-watch)**
+草地范围分类为两类：- **耕作草地**：草与其他牧草植物被有意种植与管理的区域，以及原生草地型植被中明显表现出针对特定人类导向用途（如定向放牧牲畜）的主动与重度管理的区域。- **自然/半自然草地**：相对未扰动的原生草地/矮高植被，如草原与苔原，以及过去经历过不同程度人类活动、可能由于历史土地利用与自然过程而包含原生与引入物种混合的区域。一般而言，它们在整个景观中表现出外观自然的多样植被格局与明显有序的水文关系。
 
-## 基本信息
+所实施的方法考虑了 [GLAD Landsat ARD-2 影像](https://glad.umd.edu/ard)（处理为无云双月聚合，见 [Consoli 等，2024](https://doi.org/10.7717/peerj.18585)），伴随气候、地形与邻近协变量、时空机器学习（逐类随机森林）与超过 230 万个参考样本（在甚高分辨率影像中视觉解译）。定制概率阈值（基于五折空间交叉验证与平衡的精确率与召回率）用于导出主导类图，耕作与自然/半自然草地概率阈值分别为 0.32 与 0.42。
 
-- 数据集编号（Earth Engine ID）：`projects/global-pasture-watch/assets/ggc-30m/v1/nat-semi-grassland_p`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Land and Carbon Lab Global Pasture Watch、Google Earth Engine
+**局限：** 草地范围在非洲东南部（津巴布韦与莫桑比克）与澳大利亚东部（Mulga 生态区的灌木地与林地）部分被低估。农田在北非部分地区、阿拉伯半岛、西澳大利亚、新西兰、玻利维亚中部与马托格罗索州（巴西）被误分类为草地。由于 Landsat 7 SLC 故障，草地概率的规则条纹在地块级可见，特别是在 2012 年。较粗分辨率图层（可达性图与 MODIS 产品）的使用在乌拉圭、阿根廷西南部、安哥拉南部与非洲萨赫勒地区引入了曲线宏观误差（由于基于三次样条的降尺度策略）。用户需要意识到这些局限与已知问题，并在使用此初始预测阶段的地图时仔细考虑。GPW 正积极通过 [Geo-Wiki 平台](https://www.geo-wiki.org) 收集系统反馈，验证当前版本并改进数据集的未来版本。
+
+**更多信息见 [Parente 等，2024](http://doi.org/10.1038/s41597-024-04139-6)、[Zenodo](https://zenodo.org/records/13890401) 与 [Global Pasture Watch GitHub 站点](https://github.com/wri/global-pasture-watch)**
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2000 年至 2022 年（逐年）；分辨率：30 米。
 - 时间范围：2000-01-01 至 2023-01-01
-- 许可：CC-BY-4.0
-- 关键词：global, land, landcover, landuse, landuse-landcover, pasture, rangeland, vegetation
 
-## 波段信息
+## 分辨率与规格
+
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| probability | Natural/Semi-natural grassland probability value derived through Random Forest. | 30 |  |
+| probability | 通过随机森林导出的自然/半自然草地概率值。 | 30 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全球草地范围与分类制图。
+- 分析耕作草地与自然草地分布。
+- 为牧场管理与碳评估提供数据。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/global-pasture-watch/assets/ggc-30m/v1/nat-semi-grassland_p');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/global-pasture-watch/assets/ggc-30m/v1/nat-semi-grassland_p`
+- 提供方：Land and Carbon Lab Global Pasture Watch、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_global-pasture-watch_assets_ggc-30m_v1_nat-semi-grassland_p
+
+## 许可与引用
+
+- 许可：CC-BY-4.0
+- 关键词：global, land, landcover, landuse, landuse-landcover, pasture, rangeland, vegetation
 - 数据引用：Parente, L., Sloat, L., Mesquita, V., et al. (2024) 
 Global Pasture Watch - Annual grassland class and extent 
 maps at 30-m spatial resolution (2000—2022) (Version v1) 
@@ -111,5 +83,14 @@ maps at 30-m spatial resolution (2000—2022) (Version v1)
 [doi:https://doi.org/10.5281/zenodo.13890401](https://doi.org/10.5281/zenodo.13890401)
 
 - DOI：10.5281/zenodo.13890401
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [GPW 耕作草地年度概率 v1](/pages/56d5400c/)
+- [GPW Annual Dominant Class of Grasslands v1](/pages/2d5999d1/)
+- [GPW Annual livestock headcount FAOSTAT-adjusted v1](/pages/8143047b/)
+- [GPW Annual short vegetation height v1](/pages/8806b69b/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

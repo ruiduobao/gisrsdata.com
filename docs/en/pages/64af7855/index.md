@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 3 MSS Collection 2 Tier 1 Raw Scenes
 
+<!-- imgpipe:hero -->
+![USGS Landsat 3 MSS Collection 2 Tier 1 Raw Scenes sample image](/img/datasets/64af7855.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LM03/C02/T1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 3 MSS Collection 2 Tier 1 Raw Scenes
 
 ## What this dataset is
@@ -25,7 +31,7 @@ docs](https://www.usgs.gov/core-science-systems/nli/landsat/landsat-collections)
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1978 to 1983; resolution: 60 m.
-- Time range: 1978-06-03 至 1983-02-23
+- Time range: 1978-06-03 to 1983-02-23
 
 ## Resolution and specifications
 
@@ -62,7 +68,7 @@ var dataset = ee.ImageCollection('LANDSAT/LM03/C02/T1');
 
 - License: PDDL-1.0
 - Keywords: c2, global, l3, landsat, lm3, mss, radiance, satellite-imagery, t1, tier1, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TIGER: US Census States 2016
 
+<!-- imgpipe:hero -->
+![TIGER: US Census States 2016 sample image](/img/datasets/e17691bc.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TIGER/2016/States); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TIGER: US Census States 2016
 
 ## What this dataset is
@@ -23,7 +29,7 @@ technical documentation](https://www2.census.gov/geo/pdfs/maps-data/data/tiger/t
 ## Coverage and time range
 
 - Coverage: Spatial: United States; temporal: 2016; type: vector/table.
-- Time range: 2016-01-01 至 2017-01-02
+- Time range: 2016-01-01 to 2017-01-02
 
 ## Resolution and specifications
 
@@ -68,12 +74,12 @@ var dataset = ee.FeatureCollection('TIGER/2016/States');
 
 - License: proprietary
 - Keywords: census, infrastructure-boundaries, state, states, table, tiger, us
-- 数据引用：For the creation of any reports, publications, new data sets, derived
+- Citation: For the creation of any reports, publications, new data sets, derived
 products, or services resulting from the data set, users should
 [cite the US Census Bureau](https://www.census.gov/about/policies/citation.html).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenLandMap Precipitation Monthly
 
+<!-- imgpipe:hero -->
+![OpenLandMap Precipitation Monthly sample image](/img/datasets/13ce8975.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenLandMap/CLM/CLM_PRECIPITATION_SM2RAIN_M/v01); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenLandMap Precipitation Monthly
 
 ## What this dataset is
@@ -29,7 +35,7 @@ or if you have a question please use the following channels:
 ## Coverage and time range
 
 - Coverage: Spatial: global (excluding Antarctica); temporal: 2007 to 2019 (monthly); resolution: 1,000 m.
-- Time range: 2007-01-01 至 2019-01-01
+- Time range: 2007-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -75,12 +81,12 @@ var dataset = ee.Image('OpenLandMap/CLM/CLM_PRECIPITATION_SM2RAIN_M/v01');
 
 - License: CC-BY-SA-4.0
 - Keywords: envirometrix, imerg, monthly, opengeohub, openlandmap, precipitation
-- 数据引用：Monthly precipitation in mm at 1 km resolution based on SM2RAIN-ASCAT 2007-2018 and IMERG 2014-2018
+- Citation: Monthly precipitation in mm at 1 km resolution based on SM2RAIN-ASCAT 2007-2018 and IMERG 2014-2018
 [10.5281/zenodo.1435912](https://doi.org/10.5281/zenodo.1435912)
 
-- DOI：10.5281/zenodo.1435912
+- DOI: 10.5281/zenodo.1435912
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

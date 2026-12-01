@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR VIIRS LAI FAPAR: Leaf Area Index and Fraction of Absorbed Photosynthetically Active Radiation, Version 1
 
+<!-- imgpipe:hero -->
+![NOAA CDR VIIRS LAI FAPAR: Leaf Area Index and Fraction of Absorbed Photosynthetically Active Radiation, Version 1 sample image](/img/datasets/8b7e1f94.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/VIIRS/LAI_FAPAR/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR VIIRS LAI FAPAR: Leaf Area Index and Fraction of Absorbed Photosynthetically Active Radiation, Version 1
 
 ## What this dataset is
@@ -40,7 +46,7 @@ these products from 2014-present.
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 2014 to 2026; resolution: 5,566 m.
-- Time range: 2014-01-01 至 2026-10-29
+- Time range: 2014-01-01 to 2026-10-29
 
 ## Resolution and specifications
 
@@ -75,16 +81,16 @@ var dataset = ee.ImageCollection('NOAA/CDR/VIIRS/LAI_FAPAR/V1');
 
 - License: proprietary
 - Keywords: cdr, daily, fapar, lai, land, noaa, plant-productivity, viirs
-- 数据引用：Cite as: Claverie, Martin; Vermote, Eric; Justice, Chris; Csiszar, Ivan;
+- Citation: Cite as: Claverie, Martin; Vermote, Eric; Justice, Chris; Csiszar, Ivan;
 Myneni, Ranga; Baret, Frederic; Masuoka, Ed; Wolfe, Robert; Ray, James P.;
 NOAA CDR Program. (2023): NOAA Climate Data Record (CDR) of VIIRS Leaf Area
 Index (LAI) and Fraction of Absorbed Photosynthetically Active Radiation
 (FAPAR), Version 1. [indicate subset used]. NOAA National Centers for
 Environmental Information. [https://doi.org/10.25921/9x3m-0e02](https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C01706/html).
 
-- DOI：10.25921/9x3m-0e02
+- DOI: 10.25921/9x3m-0e02
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

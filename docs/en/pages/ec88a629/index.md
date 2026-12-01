@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SoilGrids250m 2.0 - Volumetric Water Content
 
+<!-- imgpipe:hero -->
+![SoilGrids250m 2.0 - Volumetric Water Content sample image](/img/datasets/ec88a629.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ISRIC/SoilGrids250m/v2_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SoilGrids250m 2.0 - Volumetric Water Content
 
 ## What this dataset is
@@ -32,7 +38,7 @@ the uncertainty from the ratio between the inter-quantile range
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 1905 to 2016 (source soil-profile observations); resolution: 250 m.
-- Time range: 1905-04-01 至 2016-07-05
+- Time range: 1905-04-01 to 2016-07-05
 
 ## Resolution and specifications
 
@@ -89,15 +95,15 @@ var dataset = ee.ImageCollection('ISRIC/SoilGrids250m/v2_0');
 
 - License: CC-BY-4.0
 - Keywords: soil, soil-moisture, water
-- 数据引用：Global mapping of volumetric water retention at 100, 330 and 15000 cm
+- Citation: Global mapping of volumetric water retention at 100, 330 and 15000 cm
 suction using the WoSIS database
 Turek M.E., Poggio L., Batjes N.H., Armindo R.A., de Jong van Lier Q.,
 de Sousa L., Heuvelink G.B.M. (2023)
 International Soil and Water Conservation Research, 11 (2), pp. 225-239.
 
-- DOI：10.1016/j.iswcr.2022.08.001
+- DOI: 10.1016/j.iswcr.2022.08.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

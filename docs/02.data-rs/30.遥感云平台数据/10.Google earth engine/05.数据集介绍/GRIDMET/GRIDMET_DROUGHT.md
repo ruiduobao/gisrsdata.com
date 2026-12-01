@@ -23,6 +23,12 @@ tags:
 
 # GRIDMET 干旱指数：美国本土干旱指数
 
+<!-- imgpipe:hero -->
+![GRIDMET 干旱指数：美国本土干旱指数 示例图](/img/datasets/f6533466.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GRIDMET/DROUGHT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRIDMET DROUGHT: CONUS Drought Indices
 
 ## 这是什么数据

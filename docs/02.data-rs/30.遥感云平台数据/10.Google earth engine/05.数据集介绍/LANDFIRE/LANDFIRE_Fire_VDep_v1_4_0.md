@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE VDep（植被偏离）v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE VDep（植被偏离）v1.4.0 示例图](/img/datasets/626007d9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/VDep/v1_4_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE VDep (Vegetation Departure) v1.4.0
 
 ## 这是什么数据

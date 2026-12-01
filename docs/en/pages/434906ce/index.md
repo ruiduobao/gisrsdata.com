@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global Human Settlement Layers, Population Grid 1975-1990-2000-2015 (P2016) [deprecated]
 
+<!-- imgpipe:hero -->
+![GHSL: Global Human Settlement Layers, Population Grid 1975-1990-2000-2015 (P2016) [deprecated] sample image](/img/datasets/434906ce.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2016/POP_GPW_GLOBE_V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global Human Settlement Layers, Population Grid 1975-1990-2000-2015 (P2016) [deprecated]
 
 ## What this dataset is
@@ -39,7 +45,7 @@ the planet.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: epochs 1975, 1990, 2000 and 2015; resolution: 250 m; projection: World Mollweide (EPSG:54009).
-- Time range: 1975-01-01 至 2015-12-31
+- Time range: 1975-01-01 to 2015-12-31
 
 ## Resolution and specifications
 
@@ -72,14 +78,14 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2016/POP_GPW_GLOBE_V1');
 
 - License: proprietary
 - Keywords: ciesin-derived, ghsl, jrc, population
-- 数据引用：European Commission, Joint Research Centre (JRC); Columbia University,
+- Citation: European Commission, Joint Research Centre (JRC); Columbia University,
 Center for International Earth Science Information Network - CIESIN (2015):
 GHS population grid, derived from GPW4, multitemporal (1975, 1990, 2000,
 2015). European Commission, Joint Research Centre (JRC) [Dataset]
 PID: [https://data.europa.eu/89h/jrc-ghsl-ghs_pop_gpw4_globe_r2015a](https://data.europa.eu/89h/jrc-ghsl-ghs_pop_gpw4_globe_r2015a)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

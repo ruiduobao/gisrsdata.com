@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GlobCover: Global Land Cover Map
 
+<!-- imgpipe:hero -->
+![GlobCover: Global Land Cover Map sample image](/img/datasets/09ad841c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/GLOBCOVER_L4_200901_200912_V2_3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GlobCover: Global Land Cover Map
 
 ## What this dataset is
@@ -16,7 +22,7 @@ resolution mode with a spatial resolution of approximately 300 meters.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2009-01-01 至 2010-01-01
+- Time range: 2009-01-01 to 2010-01-01
 
 ## Resolution and specifications
 
@@ -50,9 +56,9 @@ var dataset = ee.Image('ESA/GLOBCOVER_L4_200901_200912_V2_3');
 
 - License: proprietary
 - Keywords: esa, globcover, landcover, landuse-landcover
-- 数据引用：ESA 2010 and UCLouvain. [http://due.esrin.esa.int/page_globcover.php](http://due.esrin.esa.int/page_globcover.php)
+- Citation: ESA 2010 and UCLouvain. [http://due.esrin.esa.int/page_globcover.php](http://due.esrin.esa.int/page_globcover.php)
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

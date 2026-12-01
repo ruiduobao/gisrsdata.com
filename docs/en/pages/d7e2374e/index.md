@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Gridded GEDI Vegetation Structure Metrics and Biomass Density, 1KM pixel size
 
+<!-- imgpipe:hero -->
+![Gridded GEDI Vegetation Structure Metrics and Biomass Density, 1KM pixel size sample image](/img/datasets/d7e2374e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GRIDDEDVEG_002/V1/1KM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Gridded GEDI Vegetation Structure Metrics and Biomass Density, 1KM pixel size
 
 ## What this dataset is
@@ -51,7 +57,7 @@ This dataset uses the pixel size of 1KM.
 ## Coverage and time range
 
 - Coverage: Coverage: about 52° N to 52° S globally; time span: 2019 to 2023; resolution: 1 km.
-- Time range: 2019-04-17 至 2023-03-16
+- Time range: 2019-04-17 to 2023-03-16
 
 ## Resolution and specifications
 
@@ -91,12 +97,12 @@ var dataset = ee.ImageCollection('LARSE/GEDI/GRIDDEDVEG_002/V1/1KM');
 
 - License: proprietary
 - Keywords: biomass, canopy, forest, forest-biomass, gedi, larse, lidar, nasa, vegetation
-- 数据引用：Burns, P., Hakkenberg, C.R. & Goetz, S.J. Multi-resolution gridded maps of
+- Citation: Burns, P., Hakkenberg, C.R. & Goetz, S.J. Multi-resolution gridded maps of
 vegetation structure from GEDI. Sci Data 11, 881 (2024).
 [doi:10.1038/s41597-024-03668-4](https://doi.org/10.1038/s41597-024-03668-4)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 基岩深度
 
+<!-- imgpipe:hero -->
+![iSDAsoil 基岩深度 示例图](/img/datasets/d2d6b77f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/bedrock_depth），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Depth to Bedrock
 
 ## 这是什么数据

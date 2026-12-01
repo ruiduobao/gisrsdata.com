@@ -22,6 +22,12 @@ tags:
 
 # MOD11A1.006 Terra 地表温度与发射率日产品全球 1 公里（已弃用）
 
+<!-- imgpipe:hero -->
+![MOD11A1.006 Terra 地表温度与发射率日产品全球 1 公里（已弃用） 示例图](/img/datasets/9c921324.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD11A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD11A1.006 Terra Land Surface Temperature and Emissivity Daily Global 1km [deprecated]
 
 ## 这是什么数据

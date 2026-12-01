@@ -22,6 +22,12 @@ tags:
 
 # 全球四类 PALSAR-2/PALSAR 森林/非森林图
 
+<!-- imgpipe:hero -->
+![全球四类 PALSAR-2/PALSAR 森林/非森林图 示例图](/img/datasets/9f66b2fd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/PALSAR/YEARLY/FNF4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global 4-class PALSAR-2/PALSAR Forest/Non-Forest Map
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # TIGER：美国人口普查区人口统计——概况 1
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查区人口统计——概况 1 示例图](/img/datasets/da325dd6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2010/Tracts_DP1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census Tracts Demographic - Profile 1
 
 ## 这是什么数据

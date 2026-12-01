@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SRTM Digital Elevation Data Version 4
 
+<!-- imgpipe:hero -->
+![SRTM Digital Elevation Data Version 4 sample image](/img/datasets/81d193ff.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CGIAR/SRTM90_V4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SRTM Digital Elevation Data Version 4
 
 ## What this dataset is
@@ -14,7 +20,7 @@ The Shuttle Radar Topography Mission (SRTM) digital elevation dataset was origin
 ## Coverage and time range
 
 - Coverage: Near-global
-- Time range: 2000-02-11 至 2000-02-22
+- Time range: 2000-02-11 to 2000-02-22
 
 ## Resolution and specifications
 
@@ -46,12 +52,12 @@ var dataset = ee.Image('CGIAR/SRTM90_V4');
 
 - License: proprietary
 - Keywords: cgiar, dem, elevation, elevation-topography, geophysical, srtm, topography
-- 数据引用：Jarvis, A., H.I. Reuter, A. Nelson, E. Guevara. 2008. Hole-filled
+- Citation: Jarvis, A., H.I. Reuter, A. Nelson, E. Guevara. 2008. Hole-filled
 SRTM for the globe Version 4, available from the CGIAR-CSI SRTM
 90m Database: [https://srtm.csi.cgiar.org](https://srtm.csi.cgiar.org).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

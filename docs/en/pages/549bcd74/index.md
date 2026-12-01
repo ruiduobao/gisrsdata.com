@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # HYCOM: Hybrid Coordinate Ocean Model, Sea Surface Elevation
 
+<!-- imgpipe:hero -->
+![HYCOM: Hybrid Coordinate Ocean Model, Sea Surface Elevation sample image](/img/datasets/549bcd74.jpg)
+
+*Sample image from the Google Earth Engine data catalog (HYCOM/sea_surface_elevation); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: HYCOM: Hybrid Coordinate Ocean Model, Sea Surface Elevation
 
 ## What this dataset is
@@ -35,7 +41,7 @@ For more information, see:
 ## Coverage and time range
 
 - Coverage: Global oceans (80.48°S–80.48°N)
-- Time range: 1992-10-02 至 2024-09-05
+- Time range: 1992-10-02 to 2024-09-05
 
 ## Resolution and specifications
 
@@ -67,12 +73,12 @@ var dataset = ee.ImageCollection('HYCOM/sea_surface_elevation');
 
 - License: proprietary
 - Keywords: elevation, hycom, nopp, oceans, ssh, water
-- 数据引用：J. A. Cummings and O. M. Smedstad. 2013: Variational Data Assimilation for
+- Citation: J. A. Cummings and O. M. Smedstad. 2013: Variational Data Assimilation for
 the Global Ocean. Data Assimilation for Atmospheric, Oceanic and Hydrologic
 Applications vol II, chapter 13, 303-343.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

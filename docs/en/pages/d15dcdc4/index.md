@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Brandenburg (Germany) RGBN orthophotos 20 cm
 
+<!-- imgpipe:hero -->
+![Brandenburg (Germany) RGBN orthophotos 20 cm sample image](/img/datasets/d15dcdc4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Germany/Brandenburg/orthos/20cm); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Brandenburg (Germany) RGBN orthophotos 20 cm
 
 ## What this dataset is
@@ -24,7 +30,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Brandenburg, Germany
-- Time range: 2021-08-23 至 2023-01-20
+- Time range: 2021-08-23 to 2023-01-20
 
 ## Resolution and specifications
 
@@ -60,9 +66,9 @@ var dataset = ee.ImageCollection('Germany/Brandenburg/orthos/20cm');
 
 - License: proprietary
 - Keywords: brandenburg, germany, orthophotos, rgbn
-- 数据引用：Data License Germany - Attribution - Version 2.0
+- Citation: Data License Germany - Attribution - Version 2.0
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

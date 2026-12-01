@@ -18,6 +18,12 @@ tags:
 
 # 哥白尼大气监测服务（CAMS）全球近实时数据
 
+<!-- imgpipe:hero -->
+![哥白尼大气监测服务（CAMS）全球近实时数据 示例图](/img/datasets/4ff1abc5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/CAMS/NRT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time
 
 ## 这是什么数据

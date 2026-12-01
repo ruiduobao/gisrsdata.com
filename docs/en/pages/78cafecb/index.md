@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Marine In Situ Observations — Drifters
 
+<!-- imgpipe:hero -->
+![Copernicus Marine In Situ Observations — Drifters sample image](/img/datasets/78cafecb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/INSITU_MULTI_4KM/DRIFTER); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Global In-situ Observations of Ocean Currents - Drifter
 
 ## What this dataset is
@@ -18,7 +24,7 @@ For more details refer to the [user manual](https://documentation.marine.coperni
 ## Coverage and time range
 
 - Coverage: Global ocean (in-situ observations)
-- Time range: 2025-03-28 至 至今
+- Time range: 2025-03-28 to present
 
 ## Resolution and specifications
 
@@ -80,7 +86,7 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/INSITU_MULTI_4KM/DRIFTER');
 
 - License: CC-BY-4.0
 - Keywords: copernicus, currents, insitu, oceans
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Netherlands orthophotos
 
+<!-- imgpipe:hero -->
+![Netherlands orthophotos sample image](/img/datasets/15c7de2b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Netherlands/Beeldmateriaal/LUCHTFOTO_RGB); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Netherlands orthophotos
 
 ## What this dataset is
@@ -20,7 +26,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Spatial: the Netherlands; temporal: 2021 to 2022 (two flights per year); resolution: 0.08 m.
-- Time range: 2021-01-01 至 2022-12-31
+- Time range: 2021-01-01 to 2022-12-31
 
 ## Resolution and specifications
 
@@ -55,9 +61,9 @@ var dataset = ee.ImageCollection('Netherlands/Beeldmateriaal/LUCHTFOTO_RGB');
 
 - License: CC-BY-4.0
 - Keywords: netherlands, orthophotos, rgb
-- 数据引用：opendata.beeldmaterial.nl
+- Citation: opendata.beeldmaterial.nl
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

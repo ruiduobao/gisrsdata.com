@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Marine Physics 2D Daily Mean Fields
 
+<!-- imgpipe:hero -->
+![Copernicus Marine Physics 2D Daily Mean Fields sample image](/img/datasets/208ecbda.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_PHY_DAILY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Ocean Physics Analysis and Forecast Daily
 
 ## What this dataset is
@@ -16,7 +22,7 @@ The operational Mercator global ocean analysis and forecast system provides 10 d
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2022-06-01 至 2026-11-06
+- Time range: 2022-06-01 to 2026-11-06
 
 ## Resolution and specifications
 
@@ -62,11 +68,11 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_PHY_
 
 - License: CC-BY-4.0
 - Keywords: copernicus, daily, forecast, oceans
-- 数据引用：E.U. Copernicus Marine Service Information (2024). Global Ocean Physics Analysis and Forecast.
+- Citation: E.U. Copernicus Marine Service Information (2024). Global Ocean Physics Analysis and Forecast.
 [doi:10.48670/moi-00016](https://doi.org/10.48670/moi-00016)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

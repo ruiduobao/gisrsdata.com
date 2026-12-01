@@ -17,6 +17,12 @@ tags:
 
 # MCD12C1.061 MODIS 土地覆盖类型年度全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MCD12C1.061 MODIS 土地覆盖类型年度全球 0.05 度 CMG 示例图](/img/datasets/3c641846.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD12C1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD12C1.061 MODIS Land Cover Type Yearly Global 0.05 Deg CMG
 
 ## 这是什么数据

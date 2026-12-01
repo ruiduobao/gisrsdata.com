@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FIRMS: Fire Information for Resource Management System
 
+<!-- imgpipe:hero -->
+![FIRMS: Fire Information for Resource Management System sample image](/img/datasets/4ae50fa9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FIRMS); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FIRMS: Fire Information for Resource Management System
 
 ## What this dataset is
@@ -31,7 +37,7 @@ NOTE: VIIRS FIRMS datasets from NOAA20 and SUOMI are also available:
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2000-11-01 至 2026-11-01
+- Time range: 2000-11-01 to 2026-11-01
 
 ## Resolution and specifications
 
@@ -68,12 +74,12 @@ var dataset = ee.ImageCollection('FIRMS');
 
 - License: proprietary
 - Keywords: eosdis, fire, firms, geophysical, hotspot, lance, modis, nasa, thermal
-- 数据引用：MODIS Collection 6 NRT Hotspot / Active Fire Detections MCD14DL.
+- Citation: MODIS Collection 6 NRT Hotspot / Active Fire Detections MCD14DL.
 Available on-line [https://earthdata.nasa.gov/firms](https://earthdata.nasa.gov/firms).
 [doi:10.5067/FIRMS/MODIS/MCD14DL.NRT.006](https://doi.org/10.5067/FIRMS/MODIS/MCD14DL.NRT.006)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

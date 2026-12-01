@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Landsat Global Land Survey 1975
 
+<!-- imgpipe:hero -->
+![Landsat Global Land Survey 1975 sample image](/img/datasets/67260c17.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/GLS1975); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Landsat Global Land Survey 1975
 
 ## What this dataset is
@@ -22,7 +28,7 @@ the NIR band, displayed as red, highlights vegetation.
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 1972 to 1987 (image acquisition period); resolution: 60 m.
-- Time range: 1972-07-25 至 1983-02-20
+- Time range: 1972-07-25 to 1983-02-20
 
 ## Resolution and specifications
 
@@ -58,9 +64,9 @@ var dataset = ee.ImageCollection('LANDSAT/GLS1975');
 
 - License: proprietary
 - Keywords: global, gls, landsat, radiance, satellite-imagery, usgs
-- 数据引用：GLS 1975 image courtesy of the U.S. Geological Survey
+- Citation: GLS 1975 image courtesy of the U.S. Geological Survey
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

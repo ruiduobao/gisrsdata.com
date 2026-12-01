@@ -23,6 +23,12 @@ tags:
 
 # ERA5-Land 月平均数据 — ECMWF 气候再分析（已弃用）
 
+<!-- imgpipe:hero -->
+![ERA5-Land 月平均数据 — ECMWF 气候再分析（已弃用） 示例图](/img/datasets/24424004.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/ERA5_LAND/MONTHLY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ERA5-Land Monthly Averaged - ECMWF Climate Reanalysis [deprecated]
 
 ## 这是什么数据

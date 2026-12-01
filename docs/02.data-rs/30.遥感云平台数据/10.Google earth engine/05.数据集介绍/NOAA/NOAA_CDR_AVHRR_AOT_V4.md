@@ -21,6 +21,12 @@ tags:
 
 # NOAA CDR AVHRR AOT：全球海洋逐日气溶胶光学厚度 v04
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR AOT：全球海洋逐日气溶胶光学厚度 v04 示例图](/img/datasets/a9811dc6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/AVHRR/AOT/V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR AVHRR AOT: Daily Aerosol Optical Thickness Over Global Oceans, v04
 
 ## 这是什么数据

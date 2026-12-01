@@ -20,6 +20,12 @@ tags:
 
 # TRMM 3B42：3 小时降水估算
 
+<!-- imgpipe:hero -->
+![TRMM 3B42：3 小时降水估算 示例图](/img/datasets/cd7d24df.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TRMM/3B42），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TRMM 3B42: 3-Hourly Precipitation Estimates
 
 ## 这是什么数据

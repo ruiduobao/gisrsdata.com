@@ -17,6 +17,12 @@ tags:
 
 # IBTrACS：全球热带气旋最佳路径数据
 
+<!-- imgpipe:hero -->
+![IBTrACS：全球热带气旋最佳路径数据 示例图](/img/datasets/d0121e5a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/IBTrACS/v4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：International Best Track Archive for Climate Stewardship Project
 
 ## 这是什么数据

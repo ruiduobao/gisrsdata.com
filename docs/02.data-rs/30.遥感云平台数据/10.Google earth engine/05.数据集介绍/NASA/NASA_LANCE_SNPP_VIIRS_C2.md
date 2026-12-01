@@ -21,6 +21,12 @@ tags:
 
 # VNP14IMGTDL_NRT 每日栅格：VIIRS（S-NPP）375 米活火
 
+<!-- imgpipe:hero -->
+![VNP14IMGTDL_NRT 每日栅格：VIIRS（S-NPP）375 米活火 示例图](/img/datasets/7cb75763.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/LANCE/SNPP_VIIRS/C2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP14IMGTDL_NRT Daily Raster: VIIRS (S-NPP) Band 375m Active Fire
 
 ## 这是什么数据

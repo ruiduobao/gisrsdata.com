@@ -20,6 +20,12 @@ tags:
 
 # 澳大利亚实际蒸散发（CMRSET Landsat V2.1）[已弃用]
 
+<!-- imgpipe:hero -->
+![澳大利亚实际蒸散发（CMRSET Landsat V2.1）[已弃用] 示例图](/img/datasets/d90a1c7b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TERN/AET/CMRSET_LANDSAT_V2_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Actual Evapotranspiration for Australia (CMRSET Landsat V2.1) [deprecated]
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # 海洋水色 SMI：标准映射影像 SeaWiFS 数据
 
+<!-- imgpipe:hero -->
+![海洋水色 SMI：标准映射影像 SeaWiFS 数据 示例图](/img/datasets/402b2c43.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/OCEANDATA/SeaWiFS/L3SMI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Ocean Color SMI: Standard Mapped Image SeaWiFS Data
 
 ## 这是什么数据

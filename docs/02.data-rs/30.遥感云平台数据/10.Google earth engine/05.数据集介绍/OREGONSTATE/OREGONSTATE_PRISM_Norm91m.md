@@ -21,6 +21,12 @@ tags:
 
 # PRISM 长期气候态数据集 Norm91m
 
+<!-- imgpipe:hero -->
+![PRISM 长期气候态数据集 Norm91m 示例图](/img/datasets/65fc7dbe.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OREGONSTATE/PRISM/Norm91m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PRISM Long-Term Normals Dataset Norm91m
 
 ## 这是什么数据

@@ -16,6 +16,12 @@ tags:
 
 # GHSL：住区格网 1975/1990/2000/2014（P2016，已弃用）
 
+<!-- imgpipe:hero -->
+![GHSL：住区格网 1975/1990/2000/2014（P2016，已弃用） 示例图](/img/datasets/ed72f33a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2016/SMOD_POP_GLOBE_V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global Human Settlement Layers, Settlement Grid 1975-1990-2000-2014 (P2016) [deprecated]
 
 ## 这是什么数据

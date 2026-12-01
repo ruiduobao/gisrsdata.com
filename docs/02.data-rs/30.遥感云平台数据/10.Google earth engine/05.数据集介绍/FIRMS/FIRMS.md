@@ -20,6 +20,12 @@ tags:
 
 # FIRMS：资源管理火灾信息系统
 
+<!-- imgpipe:hero -->
+![FIRMS：资源管理火灾信息系统 示例图](/img/datasets/4ae50fa9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FIRMS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FIRMS: Fire Information for Resource Management System
 
 ## 这是什么数据

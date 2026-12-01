@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # JRC Global River Flood Hazard Maps Version 2.1
 
+<!-- imgpipe:hero -->
+![JRC Global River Flood Hazard Maps Version 2.1 sample image](/img/datasets/c512c2e1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/CEMS_GLOFAS/FloodHazard/v2_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: JRC Global River Flood Hazard Maps Version 2.1
 
 ## What this dataset is
@@ -37,7 +43,7 @@ bands for permanent water class and spurious depth category are included.
 ## Coverage and time range
 
 - Coverage: Coverage: global (excluding Greenland, Antarctica and small islands with river basins smaller than 500 km2); resolution: 90 m.
-- Time range: 2024-03-16 至 2024-03-16
+- Time range: 2024-03-16 to 2024-03-16
 
 ## Resolution and specifications
 
@@ -85,7 +91,7 @@ var dataset = ee.ImageCollection('JRC/CEMS_GLOFAS/FloodHazard/v2_1');
 
 - License: CC-BY-4.0
 - Keywords: flood, monitoring, surface-ground-water, wri
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

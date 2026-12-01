@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Satellite Ocean Colour Daily Data (V6)
 
+<!-- imgpipe:hero -->
+![Copernicus Satellite Ocean Colour Daily Data (V6) sample image](/img/datasets/78b315c3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/SATELLITE_OCEAN_COLOR/V6); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Satellite Ocean Color Daily Data
 
 ## What this dataset is
@@ -20,7 +26,7 @@ This dataset is produced using the processing chain software developed by the Oc
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 1997-01-01 至 2026-03-31
+- Time range: 1997-01-01 to 2026-03-31
 - Cadence: Daily composites
 
 ## Resolution and specifications
@@ -74,13 +80,13 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/SATELLITE_OCEAN_COLOR/V6');
 
 - License: CC-BY-4.0
 - Keywords: chlorophyll-a, copernicus, daily, oceans
-- 数据引用：Copernicus Climate Change Service (2019): Ocean colour daily data from 1997
+- Citation: Copernicus Climate Change Service (2019): Ocean colour daily data from 1997
 to present derived from satellite observations. Copernicus Climate Change
 Service (C3S) Climate Data Store (CDS). 
 [doi:10.24381/cds.f85b319d](https://doi.org/10.24381/cds.f85b319d)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

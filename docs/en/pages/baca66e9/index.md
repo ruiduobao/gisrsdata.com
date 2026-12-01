@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Estonia Mono Orthophotos
 
+<!-- imgpipe:hero -->
+![Estonia Mono Orthophotos sample image](/img/datasets/baca66e9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Estonia/Maamet/orthos/mono); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Estonia mono orthophotos
 
 ## What this dataset is
@@ -29,7 +35,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Estonia, nationwide
-- Time range: 1993-01-01 至 2021-06-16
+- Time range: 1993-01-01 to 2021-06-16
 
 ## Resolution and specifications
 
@@ -62,9 +68,9 @@ var dataset = ee.ImageCollection('Estonia/Maamet/orthos/mono');
 
 - License: proprietary
 - Keywords: estonia, orthophotos
-- 数据引用：Map data: Estonian Land Board
+- Citation: Map data: Estonian Land Board
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

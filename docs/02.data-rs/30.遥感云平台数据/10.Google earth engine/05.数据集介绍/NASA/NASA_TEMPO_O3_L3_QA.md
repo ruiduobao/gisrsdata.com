@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网臭氧总柱 V03（临时）[已弃用]
 
+<!-- imgpipe:hero -->
+![TEMPO 格网臭氧总柱 V03（临时）[已弃用] 示例图](/img/datasets/611f8aee.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/O3_L3_QA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded ozone total column V03 (PROVISIONAL) [deprecated]
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # GCOM-C/SGLI 三级地表温度产品（V2）
 
+<!-- imgpipe:hero -->
+![GCOM-C/SGLI 三级地表温度产品（V2） 示例图](/img/datasets/92e78526.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/GCOM-C/L3/LAND/LST/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GCOM-C/SGLI L3 Land Surface Temperature (V2)
 
 ## 这是什么数据

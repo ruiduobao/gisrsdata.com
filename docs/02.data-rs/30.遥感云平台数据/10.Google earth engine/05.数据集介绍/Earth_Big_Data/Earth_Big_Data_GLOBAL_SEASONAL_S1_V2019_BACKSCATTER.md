@@ -21,6 +21,12 @@ tags:
 
 # 全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：后向散射
 
+<!-- imgpipe:hero -->
+![全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：后向散射 示例图](/img/datasets/0fd3af2c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Earth_Big_Data/GLOBAL_SEASONAL_S1/V2019/BACKSCATTER），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Backscatter
 
 ## 这是什么数据

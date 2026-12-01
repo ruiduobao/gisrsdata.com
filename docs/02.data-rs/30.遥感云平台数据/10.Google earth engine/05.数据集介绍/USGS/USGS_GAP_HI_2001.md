@@ -1,5 +1,5 @@
 ---
-title: "USGS GAP Hawaii 2001"
+title: "USGS GAP 夏威夷 2001"
 date: 2026-11-03 12:00:00
 permalink: /pages/28a481ca/
 categories:
@@ -15,49 +15,79 @@ tags:
   - "vegetation"
 ---
 
-# USGS GAP Hawaii 2001
+# USGS GAP 夏威夷 2001
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![USGS GAP 夏威夷 2001 示例图](/img/datasets/28a481ca.jpg)
 
-The GAP/LANDFIRE National Terrestrial Ecosystems data represents a detailed
-vegetation and land cover classification for the Conterminous U.S., Alaska,
-Hawaii, and Puerto Rico.GAP/LF 2011 Ecosystems for the Conterminous U.S. is
-an update of the National Gap Analysis Program Land Cover Data - Version 2.2.
-Alaska ecosystems have been updated by LANDFIRE to 2012 conditions (LANDFIRE 2012).
-Hawaii and Puerto Rico data represent the 2001 time-frame (Gon et al. 2006, Gould et al. 2008).
-The classification scheme used for the Alaska and the lower 48 states is based
-on NatureServe's Ecological System Classification (Comer et al. 2003), while
-Puerto Rico and Hawaii's map legend are based on island specific classification
-systems (Gon et al. 2006, Gould et al. 2008).
+*示例图来源：Google Earth Engine 官方数据目录（USGS/GAP/HI/2001），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-## 基本信息
+英文原名：USGS GAP Hawaii 2001
 
-- 数据集编号（Earth Engine ID）：`USGS/GAP/HI/2001`
-- 数据类型：影像（Image）
-- 提供方：USGS、Google Earth Engine
+## 这是什么数据
+
+GAP/LANDFIRE 国家陆地生态系统数据是美国本土、阿拉斯加、夏威夷与波多黎各的详细植被与土地覆盖分类。美国本土的 GAP/LF 2011 生态系统是国家差距分析计划土地覆盖数据 2.2 版的更新。阿拉斯加生态系统已由 LANDFIRE 更新到 2012 年条件（LANDFIRE 2012）。夏威夷与波多黎各数据表示 2001 年时间框架（Gon 等 2006，Gould 等 2008）。阿拉斯加与本土 48 州使用的分类方案基于 NatureServe 的生态系统分类（Comer 等 2003），而波多黎各与夏威夷的图例基于岛屿特定的分类系统（Gon 等 2006，Gould 等 2008）。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：夏威夷；时间：2001 年；分辨率：30 米。
 - 时间范围：2001-01-01 至 2002-01-01
-- 空间分辨率：30 米
-- 许可：proprietary
-- 关键词：ecosystems, gap, landcover, landfire, usgs, vegetation
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 30 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| landcover | Landcover class descriptions | 30 |  |
+| landcover | 土地覆盖类别描述 | 30 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做生态系统与植被制图。
+- 为生物多样性保护规划提供土地覆盖。
+- 分析物种栖息地分布。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('USGS/GAP/HI/2001');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`USGS/GAP/HI/2001`
+- 提供方：USGS、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/USGS_GAP_HI_2001
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：ecosystems, gap, landcover, landfire, usgs, vegetation
 - 数据引用：Gon, S.M., A. Allison, R. J. Cannarella, J. D. Jacobi, K. Y. Kaneshiro,
 M. H. Kido, M. Lane-Kamehele, S. E. Miller.  2006.  The Hawaii Gap Analysis
 Project Final Report. 487 pp.
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 精确空间范围：经度 -160.267° 至 -154.67°，纬度 18.8517° 至 22.2952°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：2001-01-01 至 2002-01-01。〔来源：STAC extent.temporal.interval〕
+- 原生地面采样距离（GSD）：30 米（与金字塔名义像元大小口径可能不同，引用分辨率时请注明）。〔来源：STAC summaries.gsd〕
+- 官方推荐可视化参数：GAP Hawaii（波段 landcover，拉伸 1 – 37）。〔来源：STAC summaries.gee:visualizations〕
+- 使用条款原文：Most U.S. Geological Survey (USGS) information resides in the public domain and may be used without restriction. Additional information on [Acknowledging or Crediting USGS as Information Source](https://www.usgs.gov/information-policies-and-instructions/crediting-usgs) is available.（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：gee:status = ready；version = 2001。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：USGS（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/USGS/USGS_GAP_HI_2001.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [USGS GAP Alaska 2001](/pages/9142dddd/)
+- [USGS GAP CONUS 2011](/pages/907bae80/)
+- [USGS GAP Puerto Rico 2001](/pages/38065de9/)
+- [BigEarthNet v1（Sentinel-2 基准档案）](/pages/06aa410b/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

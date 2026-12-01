@@ -17,6 +17,12 @@ tags:
 
 # 全球森林覆盖变化（GFCC）树木覆盖多年全球 30 米
 
+<!-- imgpipe:hero -->
+![全球森林覆盖变化（GFCC）树木覆盖多年全球 30 米 示例图](/img/datasets/3d80ca78.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/MEASURES/GFCC/TC/v3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Forest Cover Change (GFCC) Tree Cover Multi-Year Global 30m
 
 ## 这是什么数据

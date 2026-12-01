@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NEX-DCP30: NASA Earth Exchange Downscaled Climate Projections
 
+<!-- imgpipe:hero -->
+![NEX-DCP30: NASA Earth Exchange Downscaled Climate Projections sample image](/img/datasets/e49726fc.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/NEX-DCP30); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NEX-DCP30: NASA Earth Exchange Downscaled Climate Projections
 
 ## What this dataset is
@@ -34,7 +40,7 @@ Center for Climate Simulation (NCCS).
 ## Coverage and time range
 
 - Coverage: Coverage: conterminous United States; time span: 1950 to 2099; resolution: 927.67 m.
-- Time range: 1950-01-01 至 2099-12-01
+- Time range: 1950-01-01 to 2099-12-01
 
 ## Resolution and specifications
 
@@ -69,13 +75,13 @@ var dataset = ee.ImageCollection('NASA/NEX-DCP30');
 
 - License: proprietary
 - Keywords: cag, climate, cmip5, geophysical, ipcc, nasa, nex, precipitation, temperature, weather-and-climate
-- 数据引用：Thrasher, B., J. Xiong, W. Wang, F. Melton, A. Michaelis and R. Nemani
+- Citation: Thrasher, B., J. Xiong, W. Wang, F. Melton, A. Michaelis and R. Nemani
 (2013), Downscaled Climate Projections Suitable for Resource Management,
 Eos Trans. AGU, 94(37), 321.
 [doi:10.1002/2013EO370002](https://doi.org/10.1002/2013EO370002)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

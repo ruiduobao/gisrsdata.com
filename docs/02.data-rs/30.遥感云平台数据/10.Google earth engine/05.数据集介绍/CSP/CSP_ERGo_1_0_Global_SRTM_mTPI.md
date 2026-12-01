@@ -21,6 +21,12 @@ tags:
 
 # 全球 SRTM 多尺度地形位置指数（mTPI）
 
+<!-- imgpipe:hero -->
+![全球 SRTM 多尺度地形位置指数（mTPI） 示例图](/img/datasets/552bde5d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/SRTM_mTPI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global SRTM mTPI (Multi-Scale Topographic Position Index)
 
 ## 这是什么数据

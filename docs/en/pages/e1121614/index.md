@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Dynamic Surface Water Extent from Sentinel-1 (DSWx-S1) V1
 
+<!-- imgpipe:hero -->
+![Dynamic Surface Water Extent from Sentinel-1 (DSWx-S1) V1 sample image](/img/datasets/e1121614.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OPERA/DSWX/L3_V1/S1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Dynamic Surface Water Extent from Sentinel-1 (DSWx-S1) V1
 
 ## What this dataset is
@@ -23,7 +29,7 @@ record began in Sept 2024.
 ## Coverage and time range
 
 - Coverage: Spatial: near-global land; temporal: 2024 to present (6-12 day revisit); resolution: 30 m.
-- Time range: 2024-08-01 至 2026-10-28
+- Time range: 2024-08-01 to 2026-10-28
 
 ## Resolution and specifications
 
@@ -62,13 +68,13 @@ var dataset = ee.ImageCollection('OPERA/DSWX/L3_V1/S1');
 
 - License: proprietary
 - Keywords: geophysical, nasa, opera, sentinel1-derived, surface, surface-ground-water, water
-- 数据引用：OPERA . 2024. OPERA Dynamic Surface Water Extent from Sentinel-1 product
+- Citation: OPERA . 2024. OPERA Dynamic Surface Water Extent from Sentinel-1 product
 (Version 1). Ver. 1.0. PO.DAAC, CA, USA. Dataset accessed [YYYY-MM-DD]
 at https://doi.org/10.5067/OPDSWS1-L3V1
 
-- DOI：10.5067/OPDSWS1-L3V1
+- DOI: 10.5067/OPDSWS1-L3V1
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

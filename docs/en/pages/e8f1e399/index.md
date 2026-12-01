@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # EC JRC global map of forest cover 2020, V1 [deprecated]
 
+<!-- imgpipe:hero -->
+![EC JRC global map of forest cover 2020, V1 [deprecated] sample image](/img/datasets/e8f1e399.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GFC2020/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: EC JRC global map of forest cover 2020, V1 [deprecated]
 
 ## What this dataset is
@@ -60,7 +66,7 @@ Please also refer to the [list of known issues](https://forobs.jrc.ec.europa.eu/
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 2020; resolution: 10 m.
-- Time range: 2020-12-31 至 2020-12-31
+- Time range: 2020-12-31 to 2020-12-31
 
 ## Resolution and specifications
 
@@ -93,13 +99,13 @@ var dataset = ee.ImageCollection('JRC/GFC2020/V1');
 
 - License: proprietary
 - Keywords: eudr, forest, forest-biomass, jrc
-- 数据引用：Bourgoin, Clement; Ameztoy, Iban; Verhegghen, Astrid; Carboni, Silvia;
+- Citation: Bourgoin, Clement; Ameztoy, Iban; Verhegghen, Astrid; Carboni, Silvia;
 Colditz, Rene R.; Achard, Frederic (2023): Global map of forest cover 2020 -
 version 1. European Commission, Joint Research Centre (JRC) [Dataset] PID:
 [http://data.europa.eu/89h/10d1b337-b7d1-4938-a048-686c8185b290](http://data.europa.eu/89h/10d1b337-b7d1-4938-a048-686c8185b290).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ERA5 Daily Aggregates — ECMWF Climate Reanalysis
 
+<!-- imgpipe:hero -->
+![ERA5 Daily Aggregates — ECMWF Climate Reanalysis sample image](/img/datasets/9ae9975a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/ERA5/DAILY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ERA5 Daily Aggregates - Latest Climate Reanalysis Produced by ECMWF / Copernicus Climate Change Service
 
 ## What this dataset is
@@ -20,7 +26,7 @@ Provider's Note: Daily aggregates have been calculated based on the ERA5 hourly 
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1979-01-02 至 2020-07-09
+- Time range: 1979-01-02 to 2020-07-09
 - Cadence: Daily
 
 ## Resolution and specifications
@@ -62,16 +68,16 @@ var dataset = ee.ImageCollection('ECMWF/ERA5/DAILY');
 
 - License: proprietary
 - Keywords: climate, copernicus, dewpoint, ecmwf, era5, precipitation, pressure, reanalysis, surface, temperature, weather-and-climate, wind
-- 数据引用：Copernicus Climate Change Service (C3S) (2017): ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate.
+- Citation: Copernicus Climate Change Service (C3S) (2017): ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate.
 Copernicus Climate Change Service Climate Data Store (CDS), (date of access), [https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
 - [ERA5 Monthly Aggregates - Latest Climate Reanalysis Produced by ECMWF / Copernicus Climate Change Service](/pages/87085b9b/)
-- [CHELSA气象数据](/pages/1849d6/)
+- [CHELSA Climate Data](/en/pages/1849d6/)
 - [CHIRPS Precipitation Daily Near-Real-Time: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, IMERG-based)](/pages/09ea3f30/)
 - [CHIRPS Precipitation Daily Reanalysis: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, ERA5-based)](/pages/11a19c2e/)
 

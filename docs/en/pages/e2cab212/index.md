@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP13A1.001: VIIRS Vegetation Indices 16-Day 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP13A1.001: VIIRS Vegetation Indices 16-Day 500m [deprecated] sample image](/img/datasets/e2cab212.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP13A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP13A1.001: VIIRS Vegetation Indices 16-Day 500m [deprecated]
 
 ## What this dataset is
@@ -42,7 +48,7 @@ the [User Guide](https://lpdaac.usgs.gov/documents/1372/VNP13_User_Guide_ATBD_V2
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2012 to 2024 (16-day composites); resolution: 500 m.
-- Time range: 2012-01-17 至 2024-05-24
+- Time range: 2012-01-17 to 2024-05-24
 
 ## Resolution and specifications
 
@@ -91,12 +97,12 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP13A1');
 
 - License: proprietary
 - Keywords: 16-day, evi, nasa, ndvi, noaa, npp, vegetation, vegetation-indices, viirs, vnp13a1
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP13A1.001
+- DOI: 10.5067/VIIRS/VNP13A1.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 有效阳离子交换量
 
+<!-- imgpipe:hero -->
+![iSDAsoil 有效阳离子交换量 示例图](/img/datasets/c734392b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/cation_exchange_capacity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Effective Cation Exchange Capacity
 
 ## 这是什么数据

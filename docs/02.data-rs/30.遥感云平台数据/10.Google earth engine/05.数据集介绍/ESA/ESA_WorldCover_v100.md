@@ -17,6 +17,12 @@ tags:
 
 # ESA WorldCover 10 米 v100（2020）
 
+<!-- imgpipe:hero -->
+![ESA WorldCover 10 米 v100（2020） 示例图](/img/datasets/69070083.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/WorldCover/v100），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA WorldCover 10m v100
 
 ## 这是什么数据

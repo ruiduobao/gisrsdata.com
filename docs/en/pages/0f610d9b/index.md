@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SPOT Multispectral Imagery, Brazil (Raw)
 
+<!-- imgpipe:hero -->
+![SPOT Multispectral Imagery, Brazil (Raw) sample image](/img/datasets/0f610d9b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/MS/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SPOT Multispectral Imagery 10-20m, Brazil
 
 ## What this dataset is
@@ -16,7 +22,7 @@ A cloud mask can be added by linking the [MS_NC collection](https://developers.g
 ## Coverage and time range
 
 - Coverage: Brazil
-- Time range: 2007-01-01 至 2009-11-26
+- Time range: 2007-01-01 to 2009-11-26
 
 ## Resolution and specifications
 
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/MS/V1');
 
 - License: proprietary
 - Keywords: brazil, forest-code, google, multispectral, satellite-imagery, spot
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

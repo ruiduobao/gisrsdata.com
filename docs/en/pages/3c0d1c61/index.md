@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # DESS China Terrace Map v1
 
+<!-- imgpipe:hero -->
+![DESS China Terrace Map v1 sample image](/img/datasets/3c0d1c61.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Tsinghua/DESS/ChinaTerraceMap/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: DESS China Terrace Map v1
 
 ## What this dataset is
@@ -20,7 +26,7 @@ assessments.
 ## Coverage and time range
 
 - Coverage: Spatial: China; temporal: 2018; resolution: 30 m.
-- Time range: 2018-01-01 至 2019-01-01
+- Time range: 2018-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -52,15 +58,15 @@ var dataset = ee.Image('Tsinghua/DESS/ChinaTerraceMap/v1');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, china, dess, landcover, landuse, landuse-landcover, terrace, tsinghua
-- 数据引用：Cao, B., Yu, L., Naipal, V., Ciais, P., Li, W., Zhao, Y., Wei, W.,
+- Citation: Cao, B., Yu, L., Naipal, V., Ciais, P., Li, W., Zhao, Y., Wei, W.,
 Chen, D., Liu, Z., and Gong, P.: A 30 m terrace mapping in China using
 Landsat 8 imagery and digital elevation model based on the Google Earth
 Engine, Earth Syst. Sci. Data, 13, 2437-2456,
 [doi:10.5194/essd-13-2437-2021](https://doi.org/10.5194/essd-13-2437-2021), 2021.
 
-- DOI：10.5194/essd-13-2437-2021
+- DOI: 10.5194/essd-13-2437-2021
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

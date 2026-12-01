@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # US EPA Ecoregions (Level III)
 
+<!-- imgpipe:hero -->
+![US EPA Ecoregions (Level III) sample image](/img/datasets/3da07cd6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EPA/Ecoregions/2013/L3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: US EPA Ecoregions (Level III)
 
 ## What this dataset is
@@ -49,7 +55,7 @@ and Gallant and others (1989).
 ## Coverage and time range
 
 - Coverage: Conterminous United States
-- Time range: 2013-04-16 至 2013-04-17
+- Time range: 2013-04-16 to 2013-04-17
 
 ## Resolution and specifications
 
@@ -93,13 +99,13 @@ var dataset = ee.FeatureCollection('EPA/Ecoregions/2013/L3');
 
 - License: proprietary
 - Keywords: ecoregions, ecosystems, epa, table
-- 数据引用：Commission for Environmental Cooperation. 1997. Ecological regions
+- Citation: Commission for Environmental Cooperation. 1997. Ecological regions
 of North America: toward a common perspective. Commission for Environmental
 Cooperation, Montreal, Quebec, Canada. 71p. Map (scale 1:12,500,000).
 Revised 2006.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # UN FAO Drained Organic Soils Area (Annual) 1.0
 
+<!-- imgpipe:hero -->
+![UN FAO Drained Organic Soils Area (Annual) 1.0 sample image](/img/datasets/2e5790b1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FAO/GHG/1/DROSA_A); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: UN FAO Drained Organic Soils Area (Annual) 1.0
 
 ## What this dataset is
@@ -44,7 +50,7 @@ Organic Soils; Cropland; and Grassland).
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1992-01-01 至 2018-01-01
+- Time range: 1992-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -78,14 +84,14 @@ var dataset = ee.ImageCollection('FAO/GHG/1/DROSA_A');
 
 - License: proprietary
 - Keywords: agriculture, climate, climate-change, emissions, fao, ghg, organic-soils, weather-and-climate
-- 数据引用：FAO 2020. Drained organic soils 1990 - 2019. Global, regional and country
+- Citation: FAO 2020. Drained organic soils 1990 - 2019. Global, regional and country
 trends.  FAOSTAT Analytical Brief Series No 4, FAO, Rome.
 [http://www.fao.org/3/cb0489en/cb0489en.pdf](
   http://www.fao.org/3/cb0489en/cb0489en.pdf)
 
-- DOI：10.5194/essd-12-3113-2020
+- DOI: 10.5194/essd-12-3113-2020
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

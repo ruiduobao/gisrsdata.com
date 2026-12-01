@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GPWv4: Ancillary Data Grids [deprecated]
 
+<!-- imgpipe:hero -->
+![GPWv4: Ancillary Data Grids [deprecated] sample image](/img/datasets/ceffa7f4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CIESIN/GPWv4/ancillary-data-grids); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GPWv4: Gridded Population of the World Version 4, Ancillary Data Grids [deprecated]
 
 ## What this dataset is
@@ -16,7 +22,7 @@ These ancillary data grids bundle additional per-pixel information that can be u
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2000-01-01 至 2020-01-01
+- Time range: 2000-01-01 to 2020-01-01
 
 ## Resolution and specifications
 
@@ -54,16 +60,16 @@ var dataset = ee.Image('CIESIN/GPWv4/ancillary-data-grids');
 
 - License: CC-BY-4.0
 - Keywords: ciesin, gpw, population
-- 数据引用：Center for International Earth Science Information Network - CIESIN -
+- Citation: Center for International Earth Science Information Network - CIESIN -
 Columbia University. 2016. Gridded Population of the World, Version 4
 (GPWv4): Administrative Unit Center Points with Population Estimates.
 Palisades, NY: NASA Socioeconomic Data and Applications Center
 (SEDAC). [https://doi.org/10.7927/H4F47M2C](https://doi.org/10.7927/H4F47M2C).
 Accessed DAY MONTH YEAR.
 
-- DOI：10.7927/H4F47M2C
+- DOI: 10.7927/H4F47M2C
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

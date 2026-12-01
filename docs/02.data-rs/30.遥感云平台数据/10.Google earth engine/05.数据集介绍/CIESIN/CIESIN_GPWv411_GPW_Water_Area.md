@@ -16,6 +16,12 @@ tags:
 
 # 全球网格人口 GPWv4.11：水域面积
 
+<!-- imgpipe:hero -->
+![全球网格人口 GPWv4.11：水域面积 示例图](/img/datasets/0f13e587.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CIESIN/GPWv411/GPW_Water_Area），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPWv411: Water Area (Gridded Population of the World Version 4.11)
 
 ## 这是什么数据

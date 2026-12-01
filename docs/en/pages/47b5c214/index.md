@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR OISST v02r01: Optimum Interpolation Sea Surface Temperature
 
+<!-- imgpipe:hero -->
+![NOAA CDR OISST v02r01: Optimum Interpolation Sea Surface Temperature sample image](/img/datasets/47b5c214.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/OISST/V2_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR OISST v02r01: Optimum Interpolation Sea Surface Temperature
 
 ## What this dataset is
@@ -26,7 +32,7 @@ preliminary version.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1981 to 2026; resolution: 27,830 m.
-- Time range: 1981-09-01 至 2026-10-31
+- Time range: 1981-09-01 to 2026-10-31
 
 ## Resolution and specifications
 
@@ -62,15 +68,15 @@ var dataset = ee.ImageCollection('NOAA/CDR/OISST/V2_1');
 
 - License: proprietary
 - Keywords: avhrr, cdr, daily, ice, noaa, oceans, oisst, real-time, sst, temperature
-- 数据引用：Richard W. Reynolds, Viva F. Banzon, and NOAA CDR Program (2008): NOAA
+- Citation: Richard W. Reynolds, Viva F. Banzon, and NOAA CDR Program (2008): NOAA
 Optimum Interpolation 1/4 Degree Daily Sea Surface Temperature (OISST)
 Analysis, Version 2. [indicate subset used]. NOAA National Centers for
 Environmental Information. [doi:10.7289/V5SQ8XB5](https://doi.org/10.7289/V5SQ8XB5)
 [access date].
 
-- DOI：10.7289/V5SQ8XB5
+- DOI: 10.7289/V5SQ8XB5
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

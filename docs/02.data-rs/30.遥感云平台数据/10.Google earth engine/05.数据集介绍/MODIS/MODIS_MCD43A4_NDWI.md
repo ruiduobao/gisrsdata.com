@@ -22,6 +22,12 @@ tags:
 
 # MODIS 组合 16 天 NDWI [已弃用]
 
+<!-- imgpipe:hero -->
+![MODIS 组合 16 天 NDWI [已弃用] 示例图](/img/datasets/5a2149b5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MCD43A4_NDWI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Combined 16-Day NDWI [deprecated]
 
 ## 这是什么数据

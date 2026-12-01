@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 总碳
 
+<!-- imgpipe:hero -->
+![iSDAsoil 总碳 示例图](/img/datasets/9a678764.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/carbon_total），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Total Carbon
 
 ## 这是什么数据

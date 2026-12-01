@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # BLM AIM TerrADat Terrestrial Field Plots v1
 
+<!-- imgpipe:hero -->
+![BLM AIM TerrADat Terrestrial Field Plots v1 sample image](/img/datasets/53c74382.jpg)
+
+*Sample image from the Google Earth Engine data catalog (BLM/AIM/v1/TerrADat/TerrestrialAIM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: BLM AIM TerrADat TerrestrialAIM Point v1
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Data are collected by BLM field offices, districts and affiliated field crews fo
 ## Coverage and time range
 
 - Coverage: BLM lands, mainly the Western United States
-- Time range: 2011-05-10 至 2016-12-06
+- Time range: 2011-05-10 to 2016-12-06
 - Cadence: Archive updated annually
 
 ## Resolution and specifications
@@ -98,7 +104,7 @@ var dataset = ee.FeatureCollection('BLM/AIM/v1/TerrADat/TerrestrialAIM');
 
 - License: CC0-1.0
 - Keywords: aim, biota, blm, ecosystems, endangered, environment, grsg, health, hydrology, landscape, range, soil, table, terradat, terrestrialaim, vegetation, wildlife
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

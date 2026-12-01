@@ -18,6 +18,12 @@ tags:
 
 # FAO GAUL：全球行政区划图层 2015，国家边界
 
+<!-- imgpipe:hero -->
+![FAO GAUL：全球行政区划图层 2015，国家边界 示例图](/img/datasets/7e1341bc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GAUL/2015/level0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FAO GAUL: Global Administrative Unit Layers 2015, Country Boundaries
 
 ## 这是什么数据

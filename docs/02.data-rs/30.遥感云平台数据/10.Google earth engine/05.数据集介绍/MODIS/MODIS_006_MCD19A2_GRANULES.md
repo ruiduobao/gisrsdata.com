@@ -23,6 +23,12 @@ tags:
 
 # MCD19A2.006 Terra 与 Aqua MAIAC 陆地气溶胶光学厚度日产品 1 公里（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD19A2.006 Terra 与 Aqua MAIAC 陆地气溶胶光学厚度日产品 1 公里（已弃用） 示例图](/img/datasets/2dcc3bae.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MCD19A2_GRANULES），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD19A2.006: Terra & Aqua MAIAC Land Aerosol Optical Depth Daily 1km [deprecated]
 
 ## 这是什么数据

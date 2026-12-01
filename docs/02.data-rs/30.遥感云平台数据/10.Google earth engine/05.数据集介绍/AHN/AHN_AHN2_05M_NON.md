@@ -18,6 +18,12 @@ tags:
 
 # 荷兰 0.5 米高程模型 AHN2（未插值版）
 
+<!-- imgpipe:hero -->
+![荷兰 0.5 米高程模型 AHN2（未插值版） 示例图](/img/datasets/b4be923c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AHN/AHN2_05M_NON），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：AHN Netherlands 0.5m DEM, Non-Interpolated
 
 ## 这是什么数据

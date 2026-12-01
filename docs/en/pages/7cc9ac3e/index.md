@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NASA-USDA Enhanced SMAP Global Soil Moisture Data [deprecated]
 
+<!-- imgpipe:hero -->
+![NASA-USDA Enhanced SMAP Global Soil Moisture Data [deprecated] sample image](/img/datasets/7cc9ac3e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA_USDA/HSL/SMAP10KM_soil_moisture); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NASA-USDA Enhanced SMAP Global Soil Moisture Data [deprecated]
 
 ## What this dataset is
@@ -30,7 +36,7 @@ and Remote Sensing Lab.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2015 to 2022; resolution: 10,000 m.
-- Time range: 2015-04-02 至 2022-08-02
+- Time range: 2015-04-02 to 2022-08-02
 
 ## Resolution and specifications
 
@@ -67,7 +73,7 @@ var dataset = ee.ImageCollection('NASA_USDA/HSL/SMAP10KM_soil_moisture');
 
 - License: proprietary
 - Keywords: geophysical, hsl, nasa, smap, soil, soil-moisture, usda
-- 数据引用：
+- Citation: 
 **Sazib, N., J. D. Bolten, and I. E. Mladenova. 2021.**
 Leveraging NASA Soil Moisture Active Passive for Assessing Fire
 Susceptibility and Potential Impacts Over Australia and California.
@@ -82,7 +88,7 @@ global soil water balance model. *Front. Big Data*,
 [doi:10.3389/fdata.2020.00010](https://doi.org/10.3389/fdata.2020.00010)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

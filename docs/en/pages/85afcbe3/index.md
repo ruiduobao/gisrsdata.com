@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NEX-GDDP-CMIP6: NASA Earth Exchange Global Daily Downscaled Climate Projections
 
+<!-- imgpipe:hero -->
+![NEX-GDDP-CMIP6: NASA Earth Exchange Global Daily Downscaled Climate Projections sample image](/img/datasets/85afcbe3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GDDP-CMIP6); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NEX-GDDP-CMIP6: NASA Earth Exchange Global Daily Downscaled Climate Projections
 
 ## What this dataset is
@@ -39,7 +45,7 @@ and
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1950 to 2100; resolution: 27,830 m.
-- Time range: 1950-01-01 至 2100-12-31
+- Time range: 1950-01-01 to 2100-12-31
 
 ## Resolution and specifications
 
@@ -80,14 +86,14 @@ var dataset = ee.ImageCollection('NASA/GDDP-CMIP6');
 
 - License: CC0-1.0
 - Keywords: cag, climate, gddp, geophysical, ipcc, nasa, nex, precipitation, temperature, weather-and-climate
-- 数据引用：Thrasher, B., Maurer, E. P., McKellar, C., & Duffy, P. B., 2012:
+- Citation: Thrasher, B., Maurer, E. P., McKellar, C., & Duffy, P. B., 2012:
 Technical Note: Bias correcting climate model simulated daily temperature
 extremes with quantile mapping. Hydrology and Earth System Sciences,
 16(9), 3309-3314.
 [doi:10.5194/hess-16-3309-2012](https://doi.org/10.5194/hess-16-3309-2012)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -23,6 +23,12 @@ tags:
 
 # Daymet V4：逐日地表天气与气候学汇总
 
+<!-- imgpipe:hero -->
+![Daymet V4：逐日地表天气与气候学汇总 示例图](/img/datasets/7b6d050e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ORNL/DAYMET_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Daymet V4: Daily Surface Weather and Climatological Summaries
 
 ## 这是什么数据

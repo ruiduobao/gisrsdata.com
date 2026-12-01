@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global 2020 Forest Classification for IPCC Aboveground Biomass Tier 1 Estimates, V1
 
+<!-- imgpipe:hero -->
+![Global 2020 Forest Classification for IPCC Aboveground Biomass Tier 1 Estimates, V1 sample image](/img/datasets/750f4ec5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/ORNL/global_forest_classification_2020/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global 2020 Forest Classification for IPCC Aboveground Biomass Tier 1 Estimates, V1
 
 ## What this dataset is
@@ -65,7 +71,7 @@ plantations.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2020; resolution: 30 m.
-- Time range: 2020-01-01 至 2020-12-31
+- Time range: 2020-01-01 to 2020-12-31
 
 ## Resolution and specifications
 
@@ -98,7 +104,7 @@ var dataset = ee.ImageCollection('NASA/ORNL/global_forest_classification_2020/V1
 
 - License: proprietary
 - Keywords: aboveground, biomass, carbon, classification, forest, forest-biomass, ipcc, nasa, primary-forest, secondary-forest
-- 数据引用：Hunka, N., L. Duncanson, J. Armston, R.O. Dubayah, S.P. Healey, M.
+- Citation: Hunka, N., L. Duncanson, J. Armston, R.O. Dubayah, S.P. Healey, M.
 Santoro, P. May, A. Araza, C. Bourgain, P.M. Montesano, C.S. Neigh, H.
 Grantham, V. Potapov, S. Turubanova, A. Tyukavina, J. Richter, N. Harris, M.
 Urbazaev, A. Pascual, D. Requena Suarez, M. Herold, B. Poulter, S.N. Wilson,
@@ -107,9 +113,9 @@ of Global Forests for IPCC Aboveground Biomass Tier 1 Estimates, 2020. ORNL
 DAAC, Oak Ridge, Tennessee, USA.
 [https://doi.org/10.3334/ORNLDAAC/2345](https://doi.org/10.3334/ORNLDAAC/2345)
 
-- DOI：10.3334/ORNLDAAC/2345
+- DOI: 10.3334/ORNLDAAC/2345
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

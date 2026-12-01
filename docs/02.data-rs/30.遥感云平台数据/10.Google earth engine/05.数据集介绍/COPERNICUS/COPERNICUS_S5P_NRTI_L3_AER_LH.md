@@ -23,6 +23,12 @@ tags:
 
 # 哨兵-5P 近实时紫外气溶胶层高度（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 近实时紫外气溶胶层高度（L3） 示例图](/img/datasets/0d7ed24f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/NRTI/L3_AER_LH），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P NRTI AER LH: Near Real-Time UV Aerosol Layer Height
 
 ## 这是什么数据

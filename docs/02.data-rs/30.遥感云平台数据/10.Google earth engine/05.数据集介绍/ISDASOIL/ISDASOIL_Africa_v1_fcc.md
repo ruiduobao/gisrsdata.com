@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 肥力能力分类
 
+<!-- imgpipe:hero -->
+![iSDAsoil 肥力能力分类 示例图](/img/datasets/254f7207.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/fcc），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Fertility Capability Classification
 
 ## 这是什么数据

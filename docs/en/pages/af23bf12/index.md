@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global map of forest types 2020 V0 [deprecated]
 
+<!-- imgpipe:hero -->
+![Global map of forest types 2020 V0 [deprecated] sample image](/img/datasets/af23bf12.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GFC2020_subtypes/V0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global map of forest types 2020 V0 [deprecated]
 
 ## What this dataset is
@@ -73,7 +79,7 @@ For a list of known issues please refer to
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 2020; resolution: 10 m.
-- Time range: 2020-01-01 至 2020-12-31
+- Time range: 2020-01-01 to 2020-12-31
 
 ## Resolution and specifications
 
@@ -106,14 +112,14 @@ var dataset = ee.ImageCollection('JRC/GFC2020_subtypes/V0');
 
 - License: proprietary
 - Keywords: eudr, forest, forest-biomass, jrc, landcover, primary-forest
-- 数据引用：Bourgoin, Clement; Verhegghen, Astrid; Carboni, Silvia; Ameztoy, Iban;
+- Citation: Bourgoin, Clement; Verhegghen, Astrid; Carboni, Silvia; Ameztoy, Iban;
 Ceccherini, Guido; Colditz, Rene; Achard, Frederic (2024): Global map
 of forest types 2020 - version 0. European Commission, Joint Research Centre
 (JRC) [Dataset] PID:
 [http://data.europa.eu/89h/037ca376-ba92-49db-a8f7-0c277c1e5436](http://data.europa.eu/89h/037ca376-ba92-49db-a8f7-0c277c1e5436).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

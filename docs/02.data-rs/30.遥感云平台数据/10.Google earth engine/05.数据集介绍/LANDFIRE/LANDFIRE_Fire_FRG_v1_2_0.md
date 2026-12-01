@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE FRG（火灾制度组）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE FRG（火灾制度组）v1.2.0 示例图](/img/datasets/fe1e8477.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/FRG/v1_2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE FRG (Fire Regime Groups) v1.2.0
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # 加拿大数字高程模型
 
+<!-- imgpipe:hero -->
+![加拿大数字高程模型 示例图](/img/datasets/34572cde.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NRCan/CDEM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Canadian Digital Elevation Model
 
 ## 这是什么数据

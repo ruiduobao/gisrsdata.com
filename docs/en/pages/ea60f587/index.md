@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD13A3.061 Aqua Vegetation Indices Monthly L3 Global 1 km SIN Grid
 
+<!-- imgpipe:hero -->
+![MYD13A3.061 Aqua Vegetation Indices Monthly L3 Global 1 km SIN Grid sample image](/img/datasets/ea60f587.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MYD13A3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD13A3.061 Aqua Vegetation Indices Monthly L3 Global 1 km SIN Grid
 
 ## What this dataset is
@@ -19,7 +25,7 @@ average.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2026; resolution: 1 km.
-- Time range: 2002-07-01 至 2026-09-01
+- Time range: 2002-07-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -65,12 +71,12 @@ var dataset = ee.ImageCollection('MODIS/061/MYD13A3');
 
 - License: proprietary
 - Keywords: aqua, evi, global, modis, monthly, nasa, ndvi, usgs, vegetation, vegetation-indices
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MYD13A3.061
+- DOI: 10.5067/MODIS/MYD13A3.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -20,6 +20,12 @@ tags:
 
 # 格网 GEDI 植被结构指标与生物量密度（含 COUNTS 指标，1KM 像元）
 
+<!-- imgpipe:hero -->
+![格网 GEDI 植被结构指标与生物量密度（含 COUNTS 指标，1KM 像元） 示例图](/img/datasets/af43405d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GRIDDEDVEG_002/COUNTS/V1/1KM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Gridded GEDI Vegetation Structure Metrics and Biomass Density with COUNTS metrics, 1KM pixel size
 
 ## 这是什么数据

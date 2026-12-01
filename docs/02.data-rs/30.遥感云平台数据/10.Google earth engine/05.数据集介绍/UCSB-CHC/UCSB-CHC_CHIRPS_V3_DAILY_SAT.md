@@ -17,6 +17,12 @@ tags:
 
 # CHIRPS 降水逐日近实时：气候危害中心带站点的红外降水（3.0 版，基于 IMERG）
 
+<!-- imgpipe:hero -->
+![CHIRPS 降水逐日近实时：气候危害中心带站点的红外降水（3.0 版，基于 IMERG） 示例图](/img/datasets/09ea3f30.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UCSB-CHC/CHIRPS/V3/DAILY_SAT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CHIRPS Precipitation Daily Near-Real-Time: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, IMERG-based)
 
 ## 这是什么数据

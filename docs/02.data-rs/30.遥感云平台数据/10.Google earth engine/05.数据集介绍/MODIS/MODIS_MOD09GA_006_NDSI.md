@@ -20,6 +20,12 @@ tags:
 
 # MODIS Terra 每日 NDSI
 
+<!-- imgpipe:hero -->
+![MODIS Terra 每日 NDSI 示例图](/img/datasets/9468ea2c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD09GA_006_NDSI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Terra Daily NDSI
 
 ## 这是什么数据

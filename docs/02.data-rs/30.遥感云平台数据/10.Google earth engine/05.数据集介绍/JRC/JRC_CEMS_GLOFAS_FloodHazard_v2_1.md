@@ -15,6 +15,12 @@ tags:
 
 # JRC 全球河流洪水危害图第 2.1 版
 
+<!-- imgpipe:hero -->
+![JRC 全球河流洪水危害图第 2.1 版 示例图](/img/datasets/c512c2e1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/CEMS_GLOFAS/FloodHazard/v2_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：JRC Global River Flood Hazard Maps Version 2.1
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET Ensemble Monthly Evapotranspiration v2.0
 
+<!-- imgpipe:hero -->
+![OpenET Ensemble Monthly Evapotranspiration v2.0 sample image](/img/datasets/f842a55a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (projects/openet/assets/ensemble/conus/gridmet/monthly/v2_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET Ensemble Monthly Evapotranspiration v2.0
 
 ## What this dataset is
@@ -30,7 +36,7 @@ ensemble calculation in 1999 or 2000.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 1999 to 2025 (monthly); resolution: 30 m.
-- Time range: 1999-10-01 至 2025-01-01
+- Time range: 1999-10-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -68,7 +74,7 @@ var dataset = ee.ImageCollection('projects/openet/assets/ensemble/conus/gridmet/
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Melton, F., Huntington, J., Grimm, R., Herring, J., Hall, M., Rollison, D.,
+- Citation: Melton, F., Huntington, J., Grimm, R., Herring, J., Hall, M., Rollison, D.,
 Erickson, T., Allen, R., Anderson, M., Fisher, J., Kilic, A., Senay, G.,
 volk, J., Hain, C., Johnson, L., Ruhoff, A., Blankenau, P., Bromley, M.,
 Carrara, W., Daudert, B., Doherty, C., Dunkerly, C., Friedrichs, M., Guzman,
@@ -79,9 +85,9 @@ Critical Data Gap in Water Management for the Western United States.
 Journal of the American Water Resources Association, 2021 Nov 2.
 [doi:10.1111/1752-1688.12956](https://doi.org/10.1111/1752-1688.12956)
 
-- DOI：10.1111/1752-1688.12956
+- DOI: 10.1111/1752-1688.12956
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

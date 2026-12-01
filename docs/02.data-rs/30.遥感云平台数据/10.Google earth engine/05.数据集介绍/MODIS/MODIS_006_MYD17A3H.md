@@ -23,6 +23,12 @@ tags:
 
 # MYD17A3H.006 Aqua 净初级生产年度全球 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MYD17A3H.006 Aqua 净初级生产年度全球 500 米（已弃用） 示例图](/img/datasets/3bf8bc6d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MYD17A3H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD17A3H.006: Aqua Net Primary Production Yearly Global 500m [deprecated]
 
 ## 这是什么数据

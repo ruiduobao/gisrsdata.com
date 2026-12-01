@@ -18,6 +18,12 @@ tags:
 
 # TIGER：美国人口普查州 2018
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查州 2018 示例图](/img/datasets/b5382785.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2018/States），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census States 2018
 
 ## 这是什么数据

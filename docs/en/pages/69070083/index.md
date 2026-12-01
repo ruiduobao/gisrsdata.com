@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ESA WorldCover 10m v100
 
+<!-- imgpipe:hero -->
+![ESA WorldCover 10m v100 sample image](/img/datasets/69070083.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/WorldCover/v100); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ESA WorldCover 10m v100
 
 ## What this dataset is
@@ -22,7 +28,7 @@ See also:
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2020-01-01 至 2021-01-01
+- Time range: 2020-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -57,7 +63,7 @@ var dataset = ee.ImageCollection('ESA/WorldCover/v100');
 
 - License: CC-BY-4.0
 - Keywords: esa, landcover, landuse, landuse-landcover, sentinel1-derived, sentinel2-derived
-- 数据引用：Zanaga, D., Van De Kerchove, R., De Keersmaecker, W., Souverijns, N.,
+- Citation: Zanaga, D., Van De Kerchove, R., De Keersmaecker, W., Souverijns, N.,
 Brockmann, C., Quast, R., Wevers, J., Grosu, A., Paccini, A., Vergnaud, S.,
 Cartus, O., Santoro, M., Fritz, S., Georgieva, I., Lesiv, M., Carter, S.,
 Herold, M., Li, Linlin, Tsendbazar, N.E., Ramoino, F., Arino, O., 2021.
@@ -65,7 +71,7 @@ ESA WorldCover 10 m 2020 v100.
 ([doi:10.5281/zenodo.5571936](https://doi.org/10.5281/zenodo.5571936))
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

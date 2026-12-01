@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 可提取磷
 
+<!-- imgpipe:hero -->
+![iSDAsoil 可提取磷 示例图](/img/datasets/95d5cb54.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/phosphorus_extractable），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Extractable Phosphorus
 
 ## 这是什么数据

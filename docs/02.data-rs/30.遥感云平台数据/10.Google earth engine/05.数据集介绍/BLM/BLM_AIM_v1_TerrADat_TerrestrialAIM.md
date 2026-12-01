@@ -23,6 +23,12 @@ tags:
 
 # 美国 BLM 土地健康野外样地数据（AIM TerrADat）
 
+<!-- imgpipe:hero -->
+![美国 BLM 土地健康野外样地数据（AIM TerrADat） 示例图](/img/datasets/53c74382.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（BLM/AIM/v1/TerrADat/TerrestrialAIM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：BLM AIM TerrADat TerrestrialAIM Point v1
 
 ## 这是什么数据

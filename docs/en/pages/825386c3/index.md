@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global 3-class PALSAR-2/PALSAR Forest/Non-Forest Map
 
+<!-- imgpipe:hero -->
+![Global 3-class PALSAR-2/PALSAR Forest/Non-Forest Map sample image](/img/datasets/825386c3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/ALOS/PALSAR/YEARLY/FNF); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global 3-class PALSAR-2/PALSAR Forest/Non-Forest Map
 
 ## What this dataset is
@@ -38,7 +44,7 @@ Attention:
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2007 to 2018; resolution: 25 m.
-- Time range: 2007-01-01 至 2018-01-01
+- Time range: 2007-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -71,14 +77,14 @@ var dataset = ee.ImageCollection('JAXA/ALOS/PALSAR/YEARLY/FNF');
 
 - License: proprietary
 - Keywords: alos, alos2, classification, eroc, forest, forest-biomass, jaxa, landcover, palsar, palsar2, sar
-- 数据引用：Masanobu Shimada, Takuya Itoh, Takeshi Motooka, Manabu Watanabe,
+- Citation: Masanobu Shimada, Takuya Itoh, Takeshi Motooka, Manabu Watanabe,
 Shiraishi Tomohiro, Rajesh Thapa, and Richard Lucas, "New Global
 Forest/Non-forest Maps from ALOS PALSAR Data (2007-2010)", Remote Sensing
 of Environment, 155, pp. 13-31, December 2014.
 [doi:10.1016/j.rse.2014.04.014.](https://doi.org/10.1016/j.rse.2014.04.014)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

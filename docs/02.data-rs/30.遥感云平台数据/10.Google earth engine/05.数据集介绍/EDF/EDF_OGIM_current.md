@@ -19,6 +19,12 @@ tags:
 
 # OGIM：油气基础设施制图数据库 v2.5.1
 
+<!-- imgpipe:hero -->
+![OGIM：油气基础设施制图数据库 v2.5.1 示例图](/img/datasets/ef98f7b4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EDF/OGIM/current），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OGIM: Oil and Gas Infrastructure Mapping Database v2.5.1
 
 ## 这是什么数据

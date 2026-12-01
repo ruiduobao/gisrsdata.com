@@ -19,6 +19,12 @@ tags:
 
 # VNP64A1：火烧迹地逐月 L4 全球 500 米 SIN 网格 [已弃用]
 
+<!-- imgpipe:hero -->
+![VNP64A1：火烧迹地逐月 L4 全球 500 米 SIN 网格 [已弃用] 示例图](/img/datasets/b6a84ae2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP64A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP64A1: Burned Area Monthly L4 Global 500m SIN Grid [deprecated]
 
 ## 这是什么数据

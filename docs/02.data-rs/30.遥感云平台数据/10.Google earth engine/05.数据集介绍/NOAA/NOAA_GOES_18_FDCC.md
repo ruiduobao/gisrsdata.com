@@ -23,6 +23,12 @@ tags:
 
 # GOES-18 FDCC 系列 ABI 二级火/热点特征 CONUS
 
+<!-- imgpipe:hero -->
+![GOES-18 FDCC 系列 ABI 二级火/热点特征 CONUS 示例图](/img/datasets/6ba905f6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GOES/18/FDCC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GOES-18 FDCC Series ABI Level 2 Fire/Hot Spot Characterization CONUS
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # 欧洲 CORINE 土地覆盖 V20
 
+<!-- imgpipe:hero -->
+![欧洲 CORINE 土地覆盖 V20 示例图](/img/datasets/a9db0306.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/CORINE/V20/100m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus CORINE Land Cover
 
 ## 这是什么数据

@@ -17,6 +17,12 @@ tags:
 
 # Google 全球 Landsat CCDC 分段（1999–2019）
 
+<!-- imgpipe:hero -->
+![Google 全球 Landsat CCDC 分段（1999–2019） 示例图](/img/datasets/565d06a2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/GLOBAL_CCDC/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Google Global Landsat-based CCDC Segments (1999-2019)
 
 ## 这是什么数据

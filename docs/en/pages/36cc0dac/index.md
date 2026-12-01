@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # RGE ALTI: IGN RGE ALTI Digital Elevation 1m
 
+<!-- imgpipe:hero -->
+![RGE ALTI: IGN RGE ALTI Digital Elevation 1m sample image](/img/datasets/36cc0dac.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IGN/RGE_ALTI/1M/2_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: RGE ALTI: IGN RGE ALTI Digital Elevation 1m
 
 ## What this dataset is
@@ -45,7 +51,7 @@ See also:
 ## Coverage and time range
 
 - Coverage: Metropolitan France
-- Time range: 2009-01-01 至 2021-01-01
+- Time range: 2009-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -80,11 +86,11 @@ var dataset = ee.ImageCollection('IGN/RGE_ALTI/1M/2_0');
 
 - License: etalab-2.0
 - Keywords: dem, elevation, elevation-topography, geophysical
-- 数据引用：IGN (2021). RGE ALTI 1m [Data set]. Accessed 2022-07-01 from
+- Citation: IGN (2021). RGE ALTI 1m [Data set]. Accessed 2022-07-01 from
 [IGN website](https://geoservices.ign.fr/rgealti#telechargement1m)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

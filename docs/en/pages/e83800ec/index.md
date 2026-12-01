@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Reprocessed GLDAS-2.0: Global Land Data Assimilation System
 
+<!-- imgpipe:hero -->
+![Reprocessed GLDAS-2.0: Global Land Data Assimilation System sample image](/img/datasets/e83800ec.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GLDAS/V20/NOAH/G025/T3H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Reprocessed GLDAS-2.0: Global Land Data Assimilation System
 
 ## What this dataset is
@@ -42,7 +48,7 @@ forcing variables.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1948 to 2014; resolution: 27,830 m.
-- Time range: 1948-01-01 至 2014-12-31
+- Time range: 1948-01-01 to 2014-12-31
 
 ## Resolution and specifications
 
@@ -113,13 +119,13 @@ var dataset = ee.ImageCollection('NASA/GLDAS/V20/NOAH/G025/T3H');
 
 - License: proprietary
 - Keywords: 3-hourly, climate, cryosphere, evaporation, forcing, geophysical, gldas, humidity, ldas, nasa, precipitation, pressure, radiation, soil, soil-moisture, surface, temperature, water-vapor, weather-and-climate, wind
-- 数据引用：Rodell, M., P.R. Houser, U. Jambor, J. Gottschalck, K. Mitchell,
+- Citation: Rodell, M., P.R. Houser, U. Jambor, J. Gottschalck, K. Mitchell,
 C.-J. Meng, K. Arsenault, B. Cosgrove, J. Radakovich, M. Bosilovich,
 J.K. Entin, J.P. Walker, D. Lohmann, and D. Toll, The Global Land Data
 Assimilation System, Bull. Amer. Meteor. Soc., 85(3), 381-394, 2004.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

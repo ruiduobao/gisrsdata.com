@@ -19,6 +19,12 @@ tags:
 
 # FAO GAUL：全球行政区划图层 2015，二级行政区划（已弃用）
 
+<!-- imgpipe:hero -->
+![FAO GAUL：全球行政区划图层 2015，二级行政区划（已弃用） 示例图](/img/datasets/4cca3b45.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GAUL/2015/level2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FAO GAUL: Global Administrative Unit Layers 2015, Second-Level Administrative Units [deprecated]
 
 ## 这是什么数据

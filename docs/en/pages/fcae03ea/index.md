@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GFPLAIN250m: Global 250m Floodplain Dataset
 
+<!-- imgpipe:hero -->
+![GFPLAIN250m: Global 250m Floodplain Dataset sample image](/img/datasets/fcae03ea.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IAHS/GFPLAIN250/v0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GFPLAIN250m: Global 250m Floodplain Dataset
 
 ## What this dataset is
@@ -38,7 +44,7 @@ over time of floodplain and wetland habitats at risk.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2018-11-11 至 2018-11-12
+- Time range: 2018-11-11 to 2018-11-12
 
 ## Resolution and specifications
 
@@ -71,7 +77,7 @@ var dataset = ee.Image('IAHS/GFPLAIN250/v0');
 
 - License: CC-BY-4.0
 - Keywords: flood, monitoring, surface-ground-water
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

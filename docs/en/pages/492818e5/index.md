@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD08_M3.061 Terra Atmosphere Monthly Global Product
 
+<!-- imgpipe:hero -->
+![MOD08_M3.061 Terra Atmosphere Monthly Global Product sample image](/img/datasets/492818e5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD08_M3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD08_M3.061 Terra Atmosphere Monthly Global Product
 
 ## What this dataset is
@@ -22,7 +28,7 @@ subset of the bands, for a complete list see the [MOD08 Band List](https://devel
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 1 degree (about 111,320 m).
-- Time range: 2000-02-01 至 2026-09-01
+- Time range: 2000-02-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -68,13 +74,13 @@ var dataset = ee.ImageCollection('MODIS/061/MOD08_M3');
 
 - License: proprietary
 - Keywords: atmosphere, climate, geophysical, global, mod08, mod08-m3, modis, monthly, nasa, temperature, terra, usgs, weather-and-climate
-- 数据引用：Platnick, S., M. King, P. Hubanks, 2015. MODIS Atmosphere L3 Monthly
+- Citation: Platnick, S., M. King, P. Hubanks, 2015. MODIS Atmosphere L3 Monthly
 Product. NASA MODIS Adaptive Processing System, Goddard Space Flight
 Center, [doi:10.5067/MODIS/MOD08_M3.061](https://doi.org/10.5067/MODIS/MOD08_M3.061)
 
-- DOI：10.5067/MODIS/MOD08_M3.061
+- DOI: 10.5067/MODIS/MOD08_M3.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

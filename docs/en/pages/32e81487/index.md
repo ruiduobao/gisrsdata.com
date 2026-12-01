@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MethaneAIR L4 Point Sources v1
 
+<!-- imgpipe:hero -->
+![MethaneAIR L4 Point Sources v1 sample image](/img/datasets/32e81487.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EDF/MethaneSAT/MethaneAIR/L4point); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MethaneAIR L4 Point Sources v1
 
 ## What this dataset is
@@ -64,7 +70,7 @@ link: [https://www.methanesat.org/contact/](https://www.methanesat.org/contact/)
 ## Coverage and time range
 
 - Coverage: 13 US oil, gas and coal areas plus 3 urban areas
-- Time range: 2021-07-30 至 2023-10-13
+- Time range: 2021-07-30 to 2023-10-13
 
 ## Resolution and specifications
 
@@ -106,7 +112,7 @@ var dataset = ee.FeatureCollection('EDF/MethaneSAT/MethaneAIR/L4point');
 
 - License: proprietary
 - Keywords: atmosphere, climate, edf, emissions, ghg, methane, methaneair, methanesat, table
-- 数据引用：Chulakadabba, A., Sargent, M., Lauvaux, T., Benmergui, J. S., Franklin, J.
+- Citation: Chulakadabba, A., Sargent, M., Lauvaux, T., Benmergui, J. S., Franklin, J.
 E., Chan Miller, C., Wilzewski, J. S., Roche, S., Conway, E., Souri, A. H.,
 Sun, K., Luo, B., Hawthrone, J., Samra, J., Daube, B. C., Liu, X., Chance,
 K., Li, Y., Gautam, R., Omara, M., Rutherford, J. S., Sherwin, E. D.,
@@ -116,7 +122,7 @@ MethaneAIR: a new airborne imaging spectrometer, Atmos. Meas. Tech., 16,
 [doi:10.5194/amt-16-5771-2023](https://doi.org/10.5194/amt-16-5771-2023),
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

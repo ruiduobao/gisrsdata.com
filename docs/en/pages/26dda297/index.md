@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET SSEBop Monthly Evapotranspiration v2.0 (1985-1999)
 
+<!-- imgpipe:hero -->
+![OpenET SSEBop Monthly Evapotranspiration v2.0 (1985-1999) sample image](/img/datasets/26dda297.jpg)
+
+*Sample image from the Google Earth Engine data catalog (projects/openet/assets/ssebop/conus/gridmet/monthly/v2_0_pre2000); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET SSEBop Monthly Evapotranspiration v2.0 (1985-1999)
 
 ## What this dataset is
@@ -51,7 +57,7 @@ data whatsoever in the earlier years (1985-1993).
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 1984 to 1999 (monthly); resolution: 30 m.
-- Time range: 1984-10-01 至 1999-10-01
+- Time range: 1984-10-01 to 1999-10-01
 
 ## Resolution and specifications
 
@@ -85,15 +91,15 @@ var dataset = ee.ImageCollection('projects/openet/assets/ssebop/conus/gridmet/mo
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Senay, G.B., Parrish, G.E., Schauer, M., Friedrichs, M., Khand, K., Boiko,
+- Citation: Senay, G.B., Parrish, G.E., Schauer, M., Friedrichs, M., Khand, K., Boiko,
 O., Kagone, S., Dittmeier, R., Arab, S. and Ji, L., 2023. Improving the
 Operational Simplified Surface Energy Balance Evapotranspiration Model Using
 the Forcing and Normalizing Operation. Remote Sensing, 15(1), p.260.
 [doi:10.3390/rs15010260](https://doi.org/10.3390/rs15010260)
 
-- DOI：10.3390/rs15010260
+- DOI: 10.3390/rs15010260
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

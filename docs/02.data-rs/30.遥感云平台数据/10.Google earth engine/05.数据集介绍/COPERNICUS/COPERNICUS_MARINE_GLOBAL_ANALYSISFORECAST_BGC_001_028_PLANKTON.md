@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼全球海洋生物地球化学预报 PLANKTON（浮游动物）
 
+<!-- imgpipe:hero -->
+![哥白尼全球海洋生物地球化学预报 PLANKTON（浮游动物） 示例图](/img/datasets/11e18d90.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/PLANKTON），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Ocean Bio-Geo-Chemical Forecast - PLANKTON
 
 ## 这是什么数据

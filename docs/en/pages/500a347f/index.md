@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GLCF: Landsat Global Inland Water
 
+<!-- imgpipe:hero -->
+![GLCF: Landsat Global Inland Water sample image](/img/datasets/500a347f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GLCF/GLS_WATER); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GLCF: Landsat Global Inland Water
 
 ## What this dataset is
@@ -26,7 +32,7 @@ path/row.
 ## Coverage and time range
 
 - Coverage: Global land
-- Time range: 2000-01-01 至 2000-12-31
+- Time range: 2000-01-01 to 2000-12-31
 
 ## Resolution and specifications
 
@@ -61,11 +67,11 @@ var dataset = ee.ImageCollection('GLCF/GLS_WATER');
 
 - License: proprietary
 - Keywords: glcf, landsat-derived, nasa, surface-ground-water, umd, water
-- 数据引用：Data Citation: Global Inland Water, {Year, ...}, Global Land Cover
+- Citation: Data Citation: Global Inland Water, {Year, ...}, Global Land Cover
 Facility.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

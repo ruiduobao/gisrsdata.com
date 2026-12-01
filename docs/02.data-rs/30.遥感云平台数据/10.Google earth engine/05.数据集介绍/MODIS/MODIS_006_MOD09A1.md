@@ -21,6 +21,12 @@ tags:
 
 # MOD09A1.006 Terra 地表反射率 8 天全球 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MOD09A1.006 Terra 地表反射率 8 天全球 500 米（已弃用） 示例图](/img/datasets/abe0a2db.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD09A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09A1.006 Terra Surface Reflectance 8-Day Global 500m [deprecated]
 
 ## 这是什么数据

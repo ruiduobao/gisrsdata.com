@@ -15,6 +15,12 @@ tags:
 
 # 伊朗土地覆盖图 v1（13 类，2017）
 
+<!-- imgpipe:hero -->
+![伊朗土地覆盖图 v1（13 类，2017） 示例图](/img/datasets/3e7ad12e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（KNTU/LiDARLab/IranLandCover/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Iran Land Cover Map v1 13-class (2017)
 
 ## 这是什么数据

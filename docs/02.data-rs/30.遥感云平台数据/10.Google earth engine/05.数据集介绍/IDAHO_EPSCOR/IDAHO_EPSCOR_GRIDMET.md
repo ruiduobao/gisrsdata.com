@@ -23,6 +23,12 @@ tags:
 
 # GRIDMET：爱达荷大学格网地表气象数据集
 
+<!-- imgpipe:hero -->
+![GRIDMET：爱达荷大学格网地表气象数据集 示例图](/img/datasets/824ff3bb.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IDAHO_EPSCOR/GRIDMET），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRIDMET: University of Idaho Gridded Surface Meteorological Dataset
 
 ## 这是什么数据

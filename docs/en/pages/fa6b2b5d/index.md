@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # IUCN Global Ecosystem Typology Level 3: 1.0
 
+<!-- imgpipe:hero -->
+![IUCN Global Ecosystem Typology Level 3: 1.0 sample image](/img/datasets/fa6b2b5d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IUCN/GlobalEcosystemTypology/current); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: IUCN Global Ecosystem Typology Level 3: 1.0
 
 ## What this dataset is
@@ -39,7 +45,7 @@ table collapsed into geometries with 0 area and were removed.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 2023 (v1.0 release); type: vector/table data.
-- Time range: 2023-09-14 至 2023-09-14
+- Time range: 2023-09-14 to 2023-09-14
 
 ## Resolution and specifications
 
@@ -74,7 +80,7 @@ var dataset = ee.FeatureCollection('IUCN/GlobalEcosystemTypology/current');
 
 - License: CC-BY-4.0
 - Keywords: ecosystem, ecosystems, global, table
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

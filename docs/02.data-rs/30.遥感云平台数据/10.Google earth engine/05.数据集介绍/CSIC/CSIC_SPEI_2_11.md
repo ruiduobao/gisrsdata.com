@@ -21,6 +21,12 @@ tags:
 
 # 全球 SPEI 干旱指数数据库（2.11 版）
 
+<!-- imgpipe:hero -->
+![全球 SPEI 干旱指数数据库（2.11 版） 示例图](/img/datasets/2a1f609f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSIC/SPEI/2_11），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SPEIbase: Standardised Precipitation-Evapotranspiration Index database, Version 2.11
 
 ## 这是什么数据

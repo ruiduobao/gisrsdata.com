@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VIIRS Nighttime Day/Night Annual Band Composites V2.1
 
+<!-- imgpipe:hero -->
+![VIIRS Nighttime Day/Night Annual Band Composites V2.1 sample image](/img/datasets/98ca1d9b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/DNB/ANNUAL_V21); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VIIRS Nighttime Day/Night Annual Band Composites V2.1
 
 ## What this dataset is
@@ -34,7 +40,7 @@ datasets.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2012 to 2021 (annual); resolution: 463.83 m.
-- Time range: 2012-04-01 至 2021-01-01
+- Time range: 2012-04-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -74,14 +80,14 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/DNB/ANNUAL_V21');
 
 - License: proprietary
 - Keywords: annual, dnb, eog, lights, nighttime, noaa, population, viirs, visible
-- 数据引用：Elvidge, C.D, Zhizhin, M., Ghosh T., Hsu FC, Taneja J. Annual time series of
+- Citation: Elvidge, C.D, Zhizhin, M., Ghosh T., Hsu FC, Taneja J. Annual time series of
 global VIIRS nighttime lights derived from monthly averages:2012 to 2019.
 Remote Sensing 2021, 13(5), p.922, doi:10.3390/rs13050922
 [doi:10.3390/rs13050922](https://doi.org/10.3390/rs13050922)
 
-- DOI：10.3390/rs13050922
+- DOI: 10.3390/rs13050922
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

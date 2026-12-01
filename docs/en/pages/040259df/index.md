@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD16A2.061: Terra Net Evapotranspiration 8-Day Global 500m
 
+<!-- imgpipe:hero -->
+![MOD16A2.061: Terra Net Evapotranspiration 8-Day Global 500m sample image](/img/datasets/040259df.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD16A2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD16A2.061: Terra Net Evapotranspiration 8-Day Global 500m
 
 ## What this dataset is
@@ -53,7 +59,7 @@ observation replacing for the cloudy or poor quality observations.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2021 to 2026; resolution: 500 m.
-- Time range: 2021-01-01 至 2026-10-16
+- Time range: 2021-01-01 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -93,13 +99,13 @@ var dataset = ee.ImageCollection('MODIS/061/MOD16A2');
 
 - License: proprietary
 - Keywords: 8-day, evapotranspiration, global, mod16a2, modis, nasa, water-vapor
-- 数据引用：Please visit
+- Citation: Please visit
 [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD16A2.061
+- DOI: 10.5067/MODIS/MOD16A2.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

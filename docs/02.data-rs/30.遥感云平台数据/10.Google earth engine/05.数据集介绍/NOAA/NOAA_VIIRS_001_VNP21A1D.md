@@ -20,6 +20,12 @@ tags:
 
 # VNP21A1D.001：白天地表温度与发射率逐日 1 公里 [已弃用]
 
+<!-- imgpipe:hero -->
+![VNP21A1D.001：白天地表温度与发射率逐日 1 公里 [已弃用] 示例图](/img/datasets/a63db064.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP21A1D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP21A1D.001: Day Land Surface Temperature and Emissivity Daily 1km [deprecated]
 
 ## 这是什么数据

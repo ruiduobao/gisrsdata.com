@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Greenland DEM - Greenland Mapping Project (GIMP)
 
+<!-- imgpipe:hero -->
+![Greenland DEM - Greenland Mapping Project (GIMP) sample image](/img/datasets/3ac1f909.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OSU/GIMP/DEM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Greenland DEM - Greenland Mapping Project (GIMP)
 
 ## What this dataset is
@@ -40,7 +46,7 @@ over most ice surfaces to +/- 30 m in areas of high relief.
 ## Coverage and time range
 
 - Coverage: Spatial: Greenland; temporal: 1999 to 2002 (nominal date 2007); resolution: 30 m.
-- Time range: 1999-06-30 至 2002-09-04
+- Time range: 1999-06-30 to 2002-09-04
 
 ## Resolution and specifications
 
@@ -72,15 +78,15 @@ var dataset = ee.Image('OSU/GIMP/DEM');
 
 - License: proprietary
 - Keywords: arctic, elevation-topography, gimp, greenland, nasa, polar
-- 数据引用：Howat, I.M., A. Negrete, B.E. Smith, 2014, The Greenland Ice
+- Citation: Howat, I.M., A. Negrete, B.E. Smith, 2014, The Greenland Ice
 Mapping Project (GIMP) land classification and surface elevation
 datasets, The Cryosphere, 8, 1509-1518,
 [doi:10.5194/tc-8-1509-2014](https://doi.org/10.5194/tc-8-1509-2014)
 [article pdf](https://www.the-cryosphere.net/8/1509/2014/tc-8-1509-2014.pdf)
 
-- DOI：10.5067/NV34YUIXLP9W
+- DOI: 10.5067/NV34YUIXLP9W
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

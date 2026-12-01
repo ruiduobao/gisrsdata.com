@@ -20,6 +20,12 @@ tags:
 
 # GEDI L4D 填补波形，版本 2
 
+<!-- imgpipe:hero -->
+![GEDI L4D 填补波形，版本 2 示例图](/img/datasets/174064cf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI04_D_002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L4D Imputed Waveforms, Version 2
 
 ## 这是什么数据

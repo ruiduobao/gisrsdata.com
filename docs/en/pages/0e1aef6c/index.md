@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Global Ocean Biogeochemical Forecast — NUT
 
+<!-- imgpipe:hero -->
+![Copernicus Global Ocean Biogeochemical Forecast — NUT sample image](/img/datasets/0e1aef6c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/NUT); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Global Ocean Bio-Geo-Chemical Forecast - NUT
 
 ## What this dataset is
@@ -16,7 +22,7 @@ This dataset consists of nitrate, phosphate, dissolved silicate, and dissolved i
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2022-01-01 至 2025-09-26
+- Time range: 2022-01-01 to 2025-09-26
 
 ## Resolution and specifications
 
@@ -128,11 +134,11 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_
 
 - License: CC-BY-4.0
 - Keywords: copernicus, daily, forecast, oceans
-- 数据引用：E.U. Copernicus Marine Service Information.
+- Citation: E.U. Copernicus Marine Service Information.
 [https://doi.org/10.48670/moi-00015](https://doi.org/10.48670/moi-00015)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

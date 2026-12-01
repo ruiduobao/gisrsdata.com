@@ -20,6 +20,12 @@ tags:
 
 # MCD43A4.006 MODIS 天底 BRDF 调整反射率日产品 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD43A4.006 MODIS 天底 BRDF 调整反射率日产品 500 米（已弃用） 示例图](/img/datasets/23f81408.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MCD43A4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43A4.006 MODIS Nadir BRDF-Adjusted Reflectance Daily 500m [deprecated]
 
 ## 这是什么数据

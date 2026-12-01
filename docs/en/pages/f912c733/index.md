@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Satellite Embedding V1
 
+<!-- imgpipe:hero -->
+![Satellite Embedding V1 sample image](/img/datasets/f912c733.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Satellite Embedding V1
 
 ## What this dataset is
@@ -107,7 +113,7 @@ on.
 ## Coverage and time range
 
 - Coverage: Global terrestrial land surfaces and shallow waters
-- Time range: 2017-01-01 至 2025-01-01
+- Time range: 2017-01-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -203,7 +209,7 @@ var dataset = ee.ImageCollection('GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL');
 
 - License: CC-BY-4.0
 - Keywords: annual, global, google, landsat-derived, satellite-imagery, sentinel1-derived, sentinel2-derived
-- 数据引用：Brown, C. F., Kazmierski, M. R., Pasquarella, V J., Rucklidge, W. J.,
+- Citation: Brown, C. F., Kazmierski, M. R., Pasquarella, V J., Rucklidge, W. J.,
 Samsikova, M., Zhang, C., Shelhamer, E., Lahera, E.,  Wiles, O.,
 Ilyushchenko, S., Gorelick, N., Zhang, L. L., Alj, S.,  Schechter, E.,
 Askay, S., Guinan, O., Moore, R., Boukouvalas, A., & Kohli, P.(2025).
@@ -212,7 +218,7 @@ efficient global mapping from sparse label data. arXiv preprint
 arXiv.2507.22291. [doi:10.48550/arXiv.2507.22291](https://doi.org/10.48550/arXiv.2507.22291)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

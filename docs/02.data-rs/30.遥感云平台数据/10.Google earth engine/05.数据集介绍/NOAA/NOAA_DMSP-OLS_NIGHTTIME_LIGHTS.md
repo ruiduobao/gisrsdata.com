@@ -20,6 +20,12 @@ tags:
 
 # DMSP OLS：夜间灯光时间序列版本 4
 
+<!-- imgpipe:hero -->
+![DMSP OLS：夜间灯光时间序列版本 4 示例图](/img/datasets/65a6304d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/DMSP-OLS/NIGHTTIME_LIGHTS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：DMSP OLS: Nighttime Lights Time Series Version 4, Defense Meteorological Program Operational Linescan System
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # LUCAS Copernicus（带属性多边形，2018）V1
 
+<!-- imgpipe:hero -->
+![LUCAS Copernicus（带属性多边形，2018）V1 示例图](/img/datasets/3db665a7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/LUCAS_HARMO/COPERNICUS_POLYGONS/V1/2018），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LUCAS Copernicus (Polygons with attributes, 2018) V1
 
 ## 这是什么数据

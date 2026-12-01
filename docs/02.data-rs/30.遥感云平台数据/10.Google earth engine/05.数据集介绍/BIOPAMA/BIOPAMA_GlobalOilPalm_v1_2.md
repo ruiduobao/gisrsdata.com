@@ -22,6 +22,12 @@ tags:
 
 # 全球油棕分布与种植年份（1990–2021）v1.2
 
+<!-- imgpipe:hero -->
+![全球油棕分布与种植年份（1990–2021）v1.2 示例图](/img/datasets/36b9933f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（BIOPAMA/GlobalOilPalm/v1_2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Oil Palm Extent and Planting Year (1990-2021) v1.2
 
 ## 这是什么数据

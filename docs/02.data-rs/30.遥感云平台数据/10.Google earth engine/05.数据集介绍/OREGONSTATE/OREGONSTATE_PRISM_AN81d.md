@@ -21,6 +21,12 @@ tags:
 
 # PRISM 逐日空间数据集 AN81d [已弃用]
 
+<!-- imgpipe:hero -->
+![PRISM 逐日空间数据集 AN81d [已弃用] 示例图](/img/datasets/fd3b947f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OREGONSTATE/PRISM/AN81d），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PRISM Daily Spatial Dataset AN81d [deprecated]
 
 ## 这是什么数据
