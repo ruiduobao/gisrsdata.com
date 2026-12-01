@@ -36,6 +36,10 @@
     "link": "/en/pages/794cb1ab/"
    },
    {
+    "text": "3DEP LiDAR COPC",
+    "link": "/en/pages/e7cfb9/"
+   },
+   {
     "text": "AAFC Annual Crop Inventory (Canada)",
     "link": "/en/pages/ad6873e3/"
    },
@@ -2196,6 +2200,10 @@
     "link": "/en/pages/5849055c/"
    },
    {
+    "text": "Landsat Datasets",
+    "link": "/en/pages/03b25d/"
+   },
+   {
     "text": "Landsat Global Land Survey 1975",
     "link": "/en/pages/67260c17/"
    },
@@ -2960,6 +2968,10 @@
     "link": "/en/pages/5a2149b5/"
    },
    {
+    "text": "MODIS Datasets",
+    "link": "/en/pages/e1bcfc/"
+   },
+   {
     "text": "MODIS GPP CONUS",
     "link": "/en/pages/8307084a/"
    },
@@ -3010,6 +3022,10 @@
    {
     "text": "MODOCGA.006 Ocean Reflectance Daily",
     "link": "/en/pages/c8a03259/"
+   },
+   {
+    "text": "More Datasets",
+    "link": "/en/pages/fff037/"
    },
    {
     "text": "MTBS Burn Severity Images",
@@ -3924,6 +3940,10 @@
     "link": "/en/pages/03c0c2c1/"
    },
    {
+    "text": "Sentinel Datasets",
+    "link": "/en/pages/3259d8/"
+   },
+   {
     "text": "Sentinel-1 SAR GRD",
     "link": "/en/pages/5986ee6b/"
    },
@@ -4322,6 +4342,10 @@
    {
     "text": "USDA NASS CDL",
     "link": "/en/pages/913a0028/"
+   },
+   {
+    "text": "USGS 3DEP Seamless DEMs",
+    "link": "/en/pages/84faad/"
    },
    {
     "text": "VIIRS AOD EDR V3",
