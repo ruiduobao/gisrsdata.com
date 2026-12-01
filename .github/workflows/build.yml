@@ -1,7 +1,9 @@
-# gisrsdata.com build pilot (route B, 2026-12-01)
+# gisrsdata.com build (route B, formal switch 2026-12-01)
 # Manual trigger only. Builds the site on a GitHub-hosted runner,
 # uploads dist + sitemap as artifacts, and optionally deploys to a
-# Cloudflare Pages PREVIEW branch. Never deploys production.
+# Cloudflare Pages PREVIEW branch or, with deploy_production=true,
+# to the PRODUCTION branch (only from master, only after sitemap
+# checks pass locally — see ops runbook 批量进度.md).
 name: gisrsdata-build-pilot
 
 on:
@@ -9,6 +11,10 @@ on:
     inputs:
       deploy_preview:
         description: 'Deploy dist to Cloudflare Pages preview branch "pilot-actions"'
+        type: boolean
+        default: false
+      deploy_production:
+        description: 'Deploy dist to Cloudflare Pages PRODUCTION (master only)'
         type: boolean
         default: false
 
@@ -59,3 +65,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx -y wrangler@4 pages deploy docs/.vitepress/dist --project-name=gisrsdata-com --branch=pilot-actions --commit-dirty=true
+
+      - name: Deploy to Pages PRODUCTION (optional, master only)
+        if: ${{ inputs.deploy_production && github.ref == 'refs/heads/master' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx -y wrangler@4 pages deploy docs/.vitepress/dist --project-name=gisrsdata-com --branch=master --commit-dirty=true
