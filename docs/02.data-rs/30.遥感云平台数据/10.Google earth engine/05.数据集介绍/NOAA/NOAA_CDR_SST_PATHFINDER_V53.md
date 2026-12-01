@@ -19,6 +19,12 @@ tags:
 
 # NOAA AVHRR 探路者版本 5.3 拼接全球 4 千米海表温度
 
+<!-- imgpipe:hero -->
+![NOAA AVHRR 探路者版本 5.3 拼接全球 4 千米海表温度 示例图](/img/datasets/18f0f810.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/SST_PATHFINDER/V53），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA AVHRR Pathfinder Version 5.3 Collated Global 4km Sea Surface Temperature
 
 ## 这是什么数据

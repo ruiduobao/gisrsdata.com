@@ -20,6 +20,12 @@ tags:
 
 # LANDFIRE ESP 阿拉斯加（环境场地潜力）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE ESP 阿拉斯加（环境场地潜力）v1.2.0 示例图](/img/datasets/b2b4a475.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Vegetation/ESP/v1_2_0/AK），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE ESP AK (Environmental Site Potential) v1.2.0
 
 ## 这是什么数据

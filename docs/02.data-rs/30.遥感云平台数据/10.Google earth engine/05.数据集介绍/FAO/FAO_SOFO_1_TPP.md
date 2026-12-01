@@ -18,6 +18,12 @@ tags:
 
 # 树木邻近人口（TPP）1.0
 
+<!-- imgpipe:hero -->
+![树木邻近人口（TPP）1.0 示例图](/img/datasets/4e1ad679.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/SOFO/1/TPP），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Tree proximate people (TPP) 1.0
 
 ## 这是什么数据

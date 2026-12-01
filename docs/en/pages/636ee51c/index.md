@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # PALSAR-2 ScanSAR Level 2.2
 
+<!-- imgpipe:hero -->
+![PALSAR-2 ScanSAR Level 2.2 sample image](/img/datasets/636ee51c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/ALOS/PALSAR-2/Level2_2/ScanSAR); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: PALSAR-2 ScanSAR Level 2.2
 
 ## What this dataset is
@@ -34,7 +40,7 @@ before selecting polarization bands (e.g.,
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 4 August 2014 to 16 October 2026; resolution: 25 m.
-- Time range: 2014-08-04 至 2026-10-16
+- Time range: 2014-08-04 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -72,11 +78,11 @@ var dataset = ee.ImageCollection('JAXA/ALOS/PALSAR-2/Level2_2/ScanSAR');
 
 - License: proprietary
 - Keywords: alos2, eroc, jaxa, palsar2, radar, sar, satellite-imagery
-- 数据引用：The data used for this paper have been provided by Earth Observation
+- Citation: The data used for this paper have been provided by Earth Observation
 Research Center (EORC) of Japan Aerospace Exploration Agency (JAXA).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GPM: Global Precipitation Measurement (GPM) Release 06 [deprecated]
 
+<!-- imgpipe:hero -->
+![GPM: Global Precipitation Measurement (GPM) Release 06 [deprecated] sample image](/img/datasets/427935f4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GPM_L3/IMERG_V06); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GPM: Global Precipitation Measurement (GPM) Release 06 [deprecated]
 
 ## What this dataset is
@@ -43,7 +49,7 @@ This collection contains data from:
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2024; resolution: 11,132 m.
-- Time range: 2000-06-01 至 2024-06-02
+- Time range: 2000-06-01 to 2024-06-02
 
 ## Resolution and specifications
 
@@ -91,15 +97,15 @@ var dataset = ee.ImageCollection('NASA/GPM_L3/IMERG_V06');
 
 - License: proprietary
 - Keywords: climate, geophysical, gpm, half-hourly, imerg, jaxa, nasa, precipitation, weather
-- 数据引用：Huffman, G.J., E.F. Stocker, D.T. Bolvin, E.J. Nelkin, Jackson Tan (2019),
+- Citation: Huffman, G.J., E.F. Stocker, D.T. Bolvin, E.J. Nelkin, Jackson Tan (2019),
 GPM IMERG Final Precipitation L3 Half Hourly 0.1 degree x 0.1 degree V06,
 Greenbelt, MD, Goddard Earth Sciences Data and Information Services Center
 (GES DISC), Accessed: [Data Access Date],
 [doi:10.5067/GPM/IMERG/3B-HH/06](https://doi.org/10.5067/GPM/IMERG/3B-HH/06)
 
-- DOI：10.5067/GPM/IMERG/3B-HH-L/06
+- DOI: 10.5067/GPM/IMERG/3B-HH-L/06
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

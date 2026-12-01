@@ -13,6 +13,12 @@ tags:
 
 # 爱沙尼亚单色正射影像
 
+<!-- imgpipe:hero -->
+![爱沙尼亚单色正射影像 示例图](/img/datasets/baca66e9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Estonia/Maamet/orthos/mono），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Estonia mono orthophotos
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NLDAS-2: North American Land Data Assimilation System Forcing Fields
 
+<!-- imgpipe:hero -->
+![NLDAS-2: North American Land Data Assimilation System Forcing Fields sample image](/img/datasets/4a88073a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/NLDAS/FORA0125_H002); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NLDAS-2: North American Land Data Assimilation System Forcing Fields
 
 ## What this dataset is
@@ -30,7 +36,7 @@ with support from NOAA''s Climate Prediction Program for the Americas
 ## Coverage and time range
 
 - Coverage: Coverage: North America; time span: 1979 to 2026; resolution: 13,915 m.
-- Time range: 1979-01-01 至 2026-10-30
+- Time range: 1979-01-01 to 2026-10-30
 
 ## Resolution and specifications
 
@@ -77,7 +83,7 @@ var dataset = ee.ImageCollection('NASA/NLDAS/FORA0125_H002');
 
 - License: proprietary
 - Keywords: climate, evaporation, forcing, geophysical, hourly, humidity, ldas, nasa, nldas, precipitation, pressure, radiation, soil, temperature, water-vapor, weather-and-climate, wind
-- 数据引用：The data set source should be properly cited when the data are
+- Citation: The data set source should be properly cited when the data are
 used. A formal reference of the form: \\<authors\\>, 2012, last updated
 2013: \\<dataset name\\>. NASA/GSFC, Greenbelt, MD, USA, NASA Goddard
 Earth Sciences Data and Information Services Center (GES DISC).
@@ -85,7 +91,7 @@ Accessed \\<enter user data access date\\> at \\<DOI\\> is suggested following
 Parsons et al. (2010), [doi:10.1029/2010EO340001](https://doi.org/10.1029/2010EO340001).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

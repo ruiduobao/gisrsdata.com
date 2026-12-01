@@ -19,6 +19,12 @@ tags:
 
 # HYCOM：混合坐标海洋模型，海水温度与盐度（已弃用）
 
+<!-- imgpipe:hero -->
+![HYCOM：混合坐标海洋模型，海水温度与盐度（已弃用） 示例图](/img/datasets/0e7e9bc9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（HYCOM/GLBu0_08/sea_temp_salinity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：HYCOM: Hybrid Coordinate Ocean Model, Water Temperature and Salinity [deprecated]
 
 ## 这是什么数据

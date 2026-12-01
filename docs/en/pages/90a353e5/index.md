@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD14A1.006: Terra Thermal Anomalies & Fire Daily Global 1km [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD14A1.006: Terra Thermal Anomalies & Fire Daily Global 1km [deprecated] sample image](/img/datasets/90a353e5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MOD14A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD14A1.006: Terra Thermal Anomalies & Fire Daily Global 1km [deprecated]
 
 ## What this dataset is
@@ -24,7 +30,7 @@ frequency of the fires  or their relative strength.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2023; resolution: 1 km.
-- Time range: 2000-02-24 至 2023-02-17
+- Time range: 2000-02-24 to 2023-02-17
 
 ## Resolution and specifications
 
@@ -63,12 +69,12 @@ var dataset = ee.ImageCollection('MODIS/006/MOD14A1');
 
 - License: proprietary
 - Keywords: daily, fire, global, mod14a1, modis, nasa, terra, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD14A1.006
+- DOI: 10.5067/MODIS/MOD14A1.006
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

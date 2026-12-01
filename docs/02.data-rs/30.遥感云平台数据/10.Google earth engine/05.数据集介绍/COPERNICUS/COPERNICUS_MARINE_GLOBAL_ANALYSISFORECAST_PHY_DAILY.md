@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼海洋物理二维逐日平均场
 
+<!-- imgpipe:hero -->
+![哥白尼海洋物理二维逐日平均场 示例图](/img/datasets/208ecbda.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_PHY_DAILY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Ocean Physics Analysis and Forecast Daily
 
 ## 这是什么数据

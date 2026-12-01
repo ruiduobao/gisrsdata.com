@@ -16,6 +16,12 @@ tags:
 
 # 加拿大年度作物种植清单（AAFC）
 
+<!-- imgpipe:hero -->
+![加拿大年度作物种植清单（AAFC） 示例图](/img/datasets/ad6873e3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AAFC/ACI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Canada AAFC Annual Crop Inventory
 
 ## 这是什么数据

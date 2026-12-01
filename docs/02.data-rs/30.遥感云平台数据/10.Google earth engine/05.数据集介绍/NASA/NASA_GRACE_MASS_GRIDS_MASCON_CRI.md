@@ -20,6 +20,12 @@ tags:
 
 # GRACE 月度质量格网 - 全球 Mascon（CRI 滤波）[已弃用]
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网 - 全球 Mascon（CRI 滤波）[已弃用] 示例图](/img/datasets/920d14b8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS/MASCON_CRI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids - Global Mascon (CRI Filtered) [deprecated]
 
 ## 这是什么数据

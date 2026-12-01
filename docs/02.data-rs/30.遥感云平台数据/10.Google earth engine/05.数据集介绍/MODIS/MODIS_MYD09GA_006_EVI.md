@@ -20,6 +20,12 @@ tags:
 
 # MODIS Aqua 每日 EVI
 
+<!-- imgpipe:hero -->
+![MODIS Aqua 每日 EVI 示例图](/img/datasets/afb6035c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD09GA_006_EVI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Aqua Daily EVI
 
 ## 这是什么数据

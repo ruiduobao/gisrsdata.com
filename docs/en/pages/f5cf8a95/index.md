@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Aboveground and Belowground Biomass Carbon Density Maps
 
+<!-- imgpipe:hero -->
+![Global Aboveground and Belowground Biomass Carbon Density Maps sample image](/img/datasets/f5cf8a95.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/ORNL/biomass_carbon_density/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Aboveground and Belowground Biomass Carbon Density Maps
 
 ## What this dataset is
@@ -32,7 +38,7 @@ and NASA/ORNL [(Spawn et al. 2020)](https://www.nature.com/articles/s41597-020-0
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2010; resolution: 300 m.
-- Time range: 2010-01-01 至 2010-12-31
+- Time range: 2010-01-01 to 2010-12-31
 
 ## Resolution and specifications
 
@@ -68,13 +74,13 @@ var dataset = ee.ImageCollection('NASA/ORNL/biomass_carbon_density/v1');
 
 - License: proprietary
 - Keywords: aboveground, belowground, biomass, carbon, density, forest, forest-biomass, nasa, ornl, vegetation
-- 数据引用：Spawn, S.A., Sullivan, C.C., Lark, T.J. et al. Harmonized global maps of above and
+- Citation: Spawn, S.A., Sullivan, C.C., Lark, T.J. et al. Harmonized global maps of above and
 belowground biomass carbon density in the year 2010. Sci Data 7, 112 (2020).
 [doi:10.1038/s41597-020-0444-4](https://doi.org/10.1038/s41597-020-0444-4)
 
-- DOI：10.3334/ORNLDAAC/1763
+- DOI: 10.3334/ORNLDAAC/1763
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

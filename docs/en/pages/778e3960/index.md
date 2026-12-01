@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Landsat 8 Level 2 Surface Reflectance and Surface Temperature
 
+<!-- imgpipe:hero -->
+![Landsat 8 Level 2 Surface Reflectance and Surface Temperature sample image](/img/datasets/778e3960.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LC08/C02/T1_L2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 8 Level 2, Collection 2, Tier 1
 
 ## What this dataset is
@@ -33,27 +39,56 @@ Limitations noted by the data provider:
 - Spatial resolution: 30 m (one pixel is about the size of a basketball court)
 - Data type: ImageCollection, accessed through Google Earth Engine
 
-| Band | Description | Resolution (m) | Wavelength |
-| --- | --- | --- | --- |
-| SR_B1 | Band 1 (ultra blue, coastal aerosol) surface reflectance | 30 | 0.435-0.451 &mu;m |
-| SR_B2 | Band 2 (blue) surface reflectance | 30 | 0.452-0.512 &mu;m |
-| SR_B3 | Band 3 (green) surface reflectance | 30 | 0.533-0.590 &mu;m |
-| SR_B4 | Band 4 (red) surface reflectance | 30 | 0.636-0.673 &mu;m |
-| SR_B5 | Band 5 (near infrared) surface reflectance | 30 | 0.851-0.879 &mu;m |
-| SR_B6 | Band 6 (shortwave infrared 1) surface reflectance | 30 | 1.566-1.651 &mu;m |
-| SR_B7 | Band 7 (shortwave infrared 2) surface reflectance | 30 | 2.107-2.294 &mu;m |
-| SR_QA_AEROSOL | Aerosol attributes | 30 |  |
-| ST_B10 | Band 10 surface temperature. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 | 10.60-11.19 &mu;m |
-| ST_ATRAN | Atmospheric Transmittance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_CDIST | Pixel distance to cloud. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_DRAD | Downwelled Radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_EMIS | Emissivity of Band 10 estimated from ASTER GED. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_EMSD | Emissivity standard deviation. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_QA | Uncertainty of the Surface Temperature band. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_TRAD | Thermal band converted to radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| ST_URAD | Upwelled Radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  |
-| QA_PIXEL | Pixel quality attributes generated from the CFMASK algorithm | 30 |  |
-| QA_RADSAT | Radiometric saturation QA | 30 |  |
+| Band | Description | Resolution (m) | Wavelength | Scale | Offset | Units |
+| --- | --- | --- | --- | --- | --- | --- |
+| SR_B1 | Band 1 (ultra blue, coastal aerosol) surface reflectance | 30 | 0.435-0.451 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B2 | Band 2 (blue) surface reflectance | 30 | 0.452-0.512 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B3 | Band 3 (green) surface reflectance | 30 | 0.533-0.590 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B4 | Band 4 (red) surface reflectance | 30 | 0.636-0.673 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B5 | Band 5 (near infrared) surface reflectance | 30 | 0.851-0.879 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B6 | Band 6 (shortwave infrared 1) surface reflectance | 30 | 1.566-1.651 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_B7 | Band 7 (shortwave infrared 2) surface reflectance | 30 | 2.107-2.294 &mu;m | 0.0000275 | -0.2 | dimensionless |
+| SR_QA_AEROSOL | Aerosol attributes | 30 |  | — | — | — |
+| ST_B10 | Band 10 surface temperature. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 | 10.60-11.19 &mu;m | 0.00341802 | 149.0 | K |
+| ST_ATRAN | Atmospheric Transmittance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.0001 | — | — |
+| ST_CDIST | Pixel distance to cloud. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.01 | — | km |
+| ST_DRAD | Downwelled Radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| ST_EMIS | Emissivity of Band 10 estimated from ASTER GED. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.0001 | — | — |
+| ST_EMSD | Emissivity standard deviation. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.0001 | — | — |
+| ST_QA | Uncertainty of the Surface Temperature band. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.01 | — | K |
+| ST_TRAD | Thermal band converted to radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| ST_URAD | Upwelled Radiance. If `PROCESSING_LEVEL` is `L2SR`, this band is fully masked out | 30 |  | 0.001 | — | W/(m²·sr·µm) |
+| QA_PIXEL | Pixel quality attributes generated from the CFMASK algorithm | 30 |  | — | — | — |
+| QA_RADSAT | Radiometric saturation QA | 30 |  | — | — | — |
+
+## Value scaling (convert first, then compute indices)
+
+The band table stores raw DN values. Never compute indices from raw DN — convert each band first with its own scale and offset: true value = DN × scale + offset.
+
+- **Surface reflectance (SR_B1–SR_B7)**: reflectance = DN × 0.0000275 − 0.2, dimensionless. Example: red band (SR_B4) DN 10000 → 0.075, near-infrared (SR_B5) DN 20000 → 0.35, NDVI = (0.35 − 0.075) / (0.35 + 0.075) ≈ 0.6471. Computing NDVI from raw DN gives 0.3333, which is wrong.
+- **Surface temperature (ST_B10 only)**: temperature (K) = DN × 0.00341802 + 149.0. This formula applies to ST_B10 only — never apply it to the other ST auxiliary bands (each has its own scale, see the band table) or to QA bands.
+- **QA and flag bands**: QA_PIXEL, QA_RADSAT and SR_QA_AEROSOL have no scale or offset; they are bitmasks/flags to be read bit by bit, not scaled.
+- **Mask and NoData**: masked pixels are NoData and take no part in computations; keep the original mask when scaling. Assets with `PROCESSING_LEVEL` `L2SR` contain surface reflectance only and no surface temperature — all ST bands are fully masked out, so do not use ST_B10 for them.
+
+Minimal copyable example (Earth Engine JavaScript: load → convert → NDVI):
+
+```js
+var img = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
+  .filterBounds(ee.Geometry.Point([116.4, 39.9]))
+  .filterDate('2024-06-01', '2024-09-01')
+  .sort('CLOUD_COVER')
+  .first();
+
+// Scale only the SR reflectance bands; QA bands are not scaled, masks are kept
+var sr = img.select('SR_B.').multiply(0.0000275).add(-0.2);
+var ndvi = sr.normalizedDifference(['SR_B5', 'SR_B4']).rename('NDVI');
+// Red DN 10000 → 0.075, NIR DN 20000 → 0.35, NDVI ≈ 0.6471
+
+// Convert ST_B10 separately when surface temperature is needed (unit: K);
+// this band is fully masked out in L2SR assets
+var lstK = img.select('ST_B10').multiply(0.00341802).add(149.0);
+print('NDVI', ndvi);
+```
 
 ## What you can use it for
 

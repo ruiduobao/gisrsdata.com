@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD17A2HGF.061: Terra Gross Primary Productivity 8-Day Global 500m
 
+<!-- imgpipe:hero -->
+![MOD17A2HGF.061: Terra Gross Primary Productivity 8-Day Global 500m sample image](/img/datasets/bff99888.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD17A2HGF); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD17A2HGF.061: Terra Gross Primary Productivity 8-Day Global 500m
 
 ## What this dataset is
@@ -18,7 +24,7 @@ water cycle processes, and biogeochemistry of vegetation.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2021 to 2025; resolution: 500 m.
-- Time range: 2021-01-01 至 2025-12-27
+- Time range: 2021-01-01 to 2025-12-27
 
 ## Resolution and specifications
 
@@ -56,12 +62,12 @@ var dataset = ee.ImageCollection('MODIS/061/MOD17A2HGF');
 
 - License: proprietary
 - Keywords: 8-day, global, gpp, modis, nasa, photosynthesis, plant-productivity, productivity, psn, terra, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD17A2HGF.061
+- DOI: 10.5067/MODIS/MOD17A2HGF.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

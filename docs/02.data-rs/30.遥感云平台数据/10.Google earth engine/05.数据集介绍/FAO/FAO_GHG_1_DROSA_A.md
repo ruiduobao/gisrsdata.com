@@ -19,6 +19,12 @@ tags:
 
 # 联合国粮农组织排干有机土面积（年度）1.0
 
+<!-- imgpipe:hero -->
+![联合国粮农组织排干有机土面积（年度）1.0 示例图](/img/datasets/2e5790b1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GHG/1/DROSA_A），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：UN FAO Drained Organic Soils Area (Annual) 1.0
 
 ## 这是什么数据

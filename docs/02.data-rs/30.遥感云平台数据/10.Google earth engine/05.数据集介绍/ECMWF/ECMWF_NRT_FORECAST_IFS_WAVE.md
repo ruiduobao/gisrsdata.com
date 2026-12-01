@@ -16,6 +16,12 @@ tags:
 
 # ECMWF 近实时 IFS 海浪预报
 
+<!-- imgpipe:hero -->
+![ECMWF 近实时 IFS 海浪预报 示例图](/img/datasets/2f7bc360.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/NRT_FORECAST/IFS/WAVE），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ECMWF Near-Realtime IFS Wave Forecasts
 
 ## 这是什么数据

@@ -17,6 +17,12 @@ tags:
 
 # CSIRO 全球生物多样性指标
 
+<!-- imgpipe:hero -->
+![CSIRO 全球生物多样性指标 示例图](/img/datasets/5e19a751.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSIRO/BHI/v4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CSIRO Global Biodiversity Indicators
 
 ## 这是什么数据

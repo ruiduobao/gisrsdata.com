@@ -21,6 +21,12 @@ tags:
 
 # MERRA-2 M2T1NXAER：气溶胶诊断 V5.12.4
 
+<!-- imgpipe:hero -->
+![MERRA-2 M2T1NXAER：气溶胶诊断 V5.12.4 示例图](/img/datasets/2c0f8a49.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GSFC/MERRA/aer/2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MERRA-2 M2T1NXAER: Aerosol Diagnostics V5.12.4
 
 ## 这是什么数据

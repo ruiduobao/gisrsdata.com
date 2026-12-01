@@ -20,6 +20,12 @@ tags:
 
 # LANDFIRE ESP 夏威夷（环境场地潜力）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE ESP 夏威夷（环境场地潜力）v1.2.0 示例图](/img/datasets/7bb2ed52.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Vegetation/ESP/v1_2_0/HI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE ESP HI (Environmental Site Potential) v1.2.0
 
 ## 这是什么数据

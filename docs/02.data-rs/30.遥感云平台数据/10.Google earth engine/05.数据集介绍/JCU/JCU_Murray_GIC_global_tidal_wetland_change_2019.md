@@ -21,6 +21,12 @@ tags:
 
 # Murray 全球潮汐湿地变化 v1.0（1999–2019）
 
+<!-- imgpipe:hero -->
+![Murray 全球潮汐湿地变化 v1.0（1999–2019） 示例图](/img/datasets/8dfd16a2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JCU/Murray/GIC/global_tidal_wetland_change/2019），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Murray Global Tidal Wetland Change v1.0 (1999-2019)
 
 ## 这是什么数据

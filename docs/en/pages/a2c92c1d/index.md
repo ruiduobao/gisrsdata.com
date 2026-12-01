@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # DMSP OLS: Global Radiance-Calibrated Nighttime Lights Version 4, Defense Meteorological Program Operational Linescan System
 
+<!-- imgpipe:hero -->
+![DMSP OLS: Global Radiance-Calibrated Nighttime Lights Version 4, Defense Meteorological Program Operational Linescan System sample image](/img/datasets/a2c92c1d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/DMSP-OLS/CALIBRATED_LIGHTS_V4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: DMSP OLS: Global Radiance-Calibrated Nighttime Lights Version 4, Defense Meteorological Program Operational Linescan System
 
 ## What this dataset is
@@ -34,7 +40,7 @@ DMSP data collected by US Air Force Weather Agency.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1996 to 2011; resolution: 927.67 m.
-- Time range: 1996-03-16 至 2011-07-31
+- Time range: 1996-03-16 to 2011-07-31
 
 ## Resolution and specifications
 
@@ -68,7 +74,7 @@ var dataset = ee.ImageCollection('NOAA/DMSP-OLS/CALIBRATED_LIGHTS_V4');
 
 - License: proprietary
 - Keywords: calibrated, dmsp, eog, imagery, lights, nighttime, ols, population, radiance, visible, yearly
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

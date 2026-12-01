@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GFS: Global Forecast System 384-Hour Predicted Atmosphere Data
 
+<!-- imgpipe:hero -->
+![GFS: Global Forecast System 384-Hour Predicted Atmosphere Data sample image](/img/datasets/c5693455.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/GFS0P25); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GFS: Global Forecast System 384-Hour Predicted Atmosphere Data
 
 ## What this dataset is
@@ -42,7 +48,7 @@ descriptions.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2015 to 2026; resolution: 27,830 m.
-- Time range: 2015-07-01 至 2026-11-02
+- Time range: 2015-07-01 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -96,10 +102,10 @@ var dataset = ee.ImageCollection('NOAA/GFS0P25');
 
 - License: proprietary
 - Keywords: climate, cloud, emc, flux, forecast, geophysical, gfs, humidity, ncep, noaa, precipitation, radiation, temperature, vapor, weather, weather-and-climate, wind
-- 数据引用：Alpert, J., 2006 Sub-Grid Scale Mountain Blocking at NCEP, 20th Conf.
+- Citation: Alpert, J., 2006 Sub-Grid Scale Mountain Blocking at NCEP, 20th Conf.
 WAF/16 Conf. NWP P2.4.
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

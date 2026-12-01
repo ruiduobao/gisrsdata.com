@@ -19,6 +19,12 @@ tags:
 
 # PERSIANN-CDR：利用人工神经网络从遥感信息估算降水——气候数据记录
 
+<!-- imgpipe:hero -->
+![PERSIANN-CDR：利用人工神经网络从遥感信息估算降水——气候数据记录 示例图](/img/datasets/5f880006.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/PERSIANN-CDR），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PERSIANN-CDR: Precipitation Estimation From Remotely Sensed Information Using Artificial Neural Networks-Climate Data Record
 
 ## 这是什么数据

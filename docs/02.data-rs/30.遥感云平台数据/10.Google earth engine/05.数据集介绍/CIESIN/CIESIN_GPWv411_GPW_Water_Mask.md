@@ -16,6 +16,12 @@ tags:
 
 # 全球网格人口 GPWv4.11：水体掩膜
 
+<!-- imgpipe:hero -->
+![全球网格人口 GPWv4.11：水体掩膜 示例图](/img/datasets/d70c6d97.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CIESIN/GPWv411/GPW_Water_Mask），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPWv411: Water Mask (Gridded Population of the World Version 4.11)
 
 ## 这是什么数据

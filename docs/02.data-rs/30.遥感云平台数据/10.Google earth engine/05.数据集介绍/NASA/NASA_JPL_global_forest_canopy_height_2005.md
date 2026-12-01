@@ -18,6 +18,12 @@ tags:
 
 # 全球森林冠层高度，2005
 
+<!-- imgpipe:hero -->
+![全球森林冠层高度，2005 示例图](/img/datasets/eb004afb.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/JPL/global_forest_canopy_height_2005），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Forest Canopy Height, 2005
 
 ## 这是什么数据

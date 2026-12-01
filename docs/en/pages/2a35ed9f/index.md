@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 7 Collection 2 Tier 2 TOA Reflectance
 
+<!-- imgpipe:hero -->
+![USGS Landsat 7 Collection 2 Tier 2 TOA Reflectance sample image](/img/datasets/2a35ed9f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LE07/C02/T2_TOA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 7 Collection 2 Tier 2 TOA Reflectance
 
 ## What this dataset is
@@ -21,7 +27,7 @@ Note that [Landsat 7's orbit has been drifting to an earlier acquisition time si
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2003 to 2024; resolution: 15-60 m (multispectral 30 m).
-- Time range: 2003-12-01 至 2024-01-19
+- Time range: 2003-12-01 to 2024-01-19
 
 ## Resolution and specifications
 
@@ -67,7 +73,7 @@ var dataset = ee.ImageCollection('LANDSAT/LE07/C02/T2_TOA');
 
 - License: PDDL-1.0
 - Keywords: c2, global, landsat, satellite-imagery, toa, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

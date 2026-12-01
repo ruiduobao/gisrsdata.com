@@ -23,6 +23,12 @@ tags:
 
 # FireCCI51：MODIS Fire_cci 过火面积像元产品（5.1 版）
 
+<!-- imgpipe:hero -->
+![FireCCI51：MODIS Fire_cci 过火面积像元产品（5.1 版） 示例图](/img/datasets/2a6e2416.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/CCI/FireCCI/5_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FireCCI51: MODIS Fire_cci Burned Area Pixel Product, Version 5.1
 
 ## 这是什么数据

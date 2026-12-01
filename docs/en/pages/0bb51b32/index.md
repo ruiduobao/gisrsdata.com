@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Dynamic Surface Water Extent from Harmonized Landsat Sentinel-2 (DSWx-HLS) V1
 
+<!-- imgpipe:hero -->
+![Dynamic Surface Water Extent from Harmonized Landsat Sentinel-2 (DSWx-HLS) V1 sample image](/img/datasets/0bb51b32.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OPERA/DSWX/L3_V1/HLS); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Dynamic Surface Water Extent from Harmonized Landsat Sentinel-2 (DSWx-HLS) V1
 
 ## What this dataset is
@@ -21,7 +27,7 @@ MultiSpectral Instrument (MSI) aboard the Sentinel-2A/B/C satellite.
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2023 to present; resolution: 30 m.
-- Time range: 2023-04-04 至 2026-10-27
+- Time range: 2023-04-04 to 2026-10-27
 
 ## Resolution and specifications
 
@@ -65,13 +71,13 @@ var dataset = ee.ImageCollection('OPERA/DSWX/L3_V1/HLS');
 
 - License: proprietary
 - Keywords: geophysical, landsat-derived, nasa, opera, sentinel2-derived, surface, surface-ground-water, water
-- 数据引用：OPERA . 2023. OPERA Dynamic Surface Water Extent from Harmonized Landsat
+- Citation: OPERA . 2023. OPERA Dynamic Surface Water Extent from Harmonized Landsat
 Sentinel-2 (Version 1). Ver. 1.0. PO.DAAC, CA, USA. Dataset accessed
 [YYYY-MM-DD] at https://doi.org/10.5067/OPDSW-PL3V1
 
-- DOI：10.5067/OPDSW-PL3V1
+- DOI: 10.5067/OPDSW-PL3V1
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

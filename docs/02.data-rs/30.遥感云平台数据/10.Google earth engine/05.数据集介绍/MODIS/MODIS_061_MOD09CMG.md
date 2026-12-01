@@ -16,6 +16,12 @@ tags:
 
 # MOD09CMG.061 Terra 地表反射率日 L3 全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MOD09CMG.061 Terra 地表反射率日 L3 全球 0.05 度 CMG 示例图](/img/datasets/b9507337.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD09CMG），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09CMG.061 Terra Surface Reflectance Daily L3 Global 0.05 Deg CMG
 
 ## 这是什么数据

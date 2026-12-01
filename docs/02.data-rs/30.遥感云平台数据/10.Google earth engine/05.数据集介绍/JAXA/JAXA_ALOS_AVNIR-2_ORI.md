@@ -18,6 +18,12 @@ tags:
 
 # ALOS AVNIR-2 正射影像（ORI）
 
+<!-- imgpipe:hero -->
+![ALOS AVNIR-2 正射影像（ORI） 示例图](/img/datasets/d4abf354.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/AVNIR-2/ORI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ALOS/AVNIR-2 ORI
 
 ## 这是什么数据

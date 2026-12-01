@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD16A2GF.061: Terra Net Evapotranspiration Gap-Filled 8-Day Global 500m
 
+<!-- imgpipe:hero -->
+![MOD16A2GF.061: Terra Net Evapotranspiration Gap-Filled 8-Day Global 500m sample image](/img/datasets/8ff1337c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD16A2GF); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD16A2GF.061: Terra Net Evapotranspiration Gap-Filled 8-Day Global 500m
 
 ## What this dataset is
@@ -26,7 +32,7 @@ within the composite period. The last acquisition period of each year is a
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2025; resolution: 500 m.
-- Time range: 2000-01-01 至 2025-12-27
+- Time range: 2000-01-01 to 2025-12-27
 
 ## Resolution and specifications
 
@@ -66,13 +72,13 @@ var dataset = ee.ImageCollection('MODIS/061/MOD16A2GF');
 
 - License: proprietary
 - Keywords: 8-day, evapotranspiration, global, modis, nasa, water-vapor
-- 数据引用：Please visit
+- Citation: Please visit
 [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD16A2GF.061
+- DOI: 10.5067/MODIS/MOD16A2GF.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -16,6 +16,12 @@ tags:
 
 # EMIT L2A 估计地表反射率与不确定性及掩膜 60 米
 
+<!-- imgpipe:hero -->
+![EMIT L2A 估计地表反射率与不确定性及掩膜 60 米 示例图](/img/datasets/5a4a4893.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/EMIT/L2A/RFL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EMIT L2A Estimated Surface Reflectance and Uncertainty and Masks 60 m
 
 ## 这是什么数据

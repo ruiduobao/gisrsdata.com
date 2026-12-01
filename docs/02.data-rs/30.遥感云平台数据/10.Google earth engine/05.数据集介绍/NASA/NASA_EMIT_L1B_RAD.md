@@ -16,6 +16,12 @@ tags:
 
 # EMIT L1B 传感器定标辐射与地理定位数据 60 米
 
+<!-- imgpipe:hero -->
+![EMIT L1B 传感器定标辐射与地理定位数据 60 米 示例图](/img/datasets/6e1a956a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/EMIT/L1B/RAD），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EMIT L1B At-Sensor Calibrated Radiance and Geolocation Data 60 m
 
 ## 这是什么数据

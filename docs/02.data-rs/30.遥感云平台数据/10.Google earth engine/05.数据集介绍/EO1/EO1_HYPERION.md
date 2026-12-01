@@ -16,6 +16,12 @@ tags:
 
 # EO-1 Hyperion 高光谱成像仪
 
+<!-- imgpipe:hero -->
+![EO-1 Hyperion 高光谱成像仪 示例图](/img/datasets/9f815cd7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EO1/HYPERION），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EO-1 Hyperion Hyperspectral Imager
 
 ## 这是什么数据

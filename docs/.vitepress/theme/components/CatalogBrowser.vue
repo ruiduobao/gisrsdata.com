@@ -2,7 +2,7 @@
 // 数据目录浏览器（发现层， 重构规格 §11）：纯客户端筛选 catalog.json。
 // 数据由 pipeline/extract_catalog.py 从数据集页结构化字段生成，
 // 每完成一批双语改写重跑一次即自动补齐中文标题/简介。
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { withBase } from 'vitepress'
 
 const props = defineProps<{ lang: 'zh' | 'en' }>()
@@ -12,12 +12,12 @@ interface Entry {
   id: string; url: string; en_url: string
   title_zh: string; title_en: string
   cat: string; tags: string[]
-  res_m: number | null; res_bucket: string
+  res_m: number | null; res_bucket: string; res_detail: string; res_bands: number[]; dtype: string
   region: string; region_label: string
   coverage: string; time: string
   provider: string; platform: string
   ee_id: string; intro_zh: string; intro_en: string
-  type: string; batch: string
+  type: string; batch: string; img: string
 }
 interface Cat { id: string; zh: string; en: string }
 
@@ -43,16 +43,30 @@ const L = en ? {
   hasEn: '有英文版', clear: '清除筛选'
 }
 
-const RES_ORDER = ['10 米及以内', '10–30 米', '30–100 米', '100 米–1 公里', '1 公里以上', '矢量/表格或未注明']
+const RES_ORDER = ['10 米及以内', '10–30 米', '30–100 米', '100 米–1 公里', '1 公里以上', '矢量/表格', '未注明']
 const RES_EN: Record<string, string> = {
   '10 米及以内': '≤ 10 m', '10–30 米': '10–30 m', '30–100 米': '30–100 m',
-  '100 米–1 公里': '100 m – 1 km', '1 公里以上': '> 1 km', '矢量/表格或未注明': 'Vector / table / n/a'
+  '100 米–1 公里': '100 m – 1 km', '1 公里以上': '> 1 km', '矢量/表格': 'Vector / table', '未注明': 'Not specified'
 }
 const SCENES: Record<string, string[]> = {
   landchange: ['landcover'], city: ['urban', 'population'], water: ['water'],
   disaster: ['hazards'], vegetation: ['vegetation'], nightlights: ['nightlights'],
   climate: ['climate'], dem: ['dem'], ocean: ['ocean'], atmosphere: ['atmosphere']
 }
+
+// #39 合入适配（#33 档位拆分后 RES_ORDER 为 7 档）：按位扩展为 7 键，vector=矢量/表格、na=未注明；
+// dots 基线 6 键中前 5 键位序不变，旧链接 res=na 在拆分后对应「未注明」。
+const RES_KEYS = ['le10m', '10-30m', '30-100m', '100m-1km', 'gt1km', 'vector', 'na']
+const REGION_KEYS = { global: '全球', china: '中国', other: '其他' }
+const SOURCE_KEYS = ['gee', 'mpc', 'other']
+const PARAMS = ['q', 'cat', 'scene', 'res', 'region', 'source']
+const CATALOG_LIMIT = 250
+const localePath = withBase(en ? '/catalog/' : '/en/catalog/')
+const localeHref = ref(localePath)
+let active = false
+let typing: ReturnType<typeof setTimeout> | undefined
+let localeObserver: MutationObserver | undefined
+let nav: Element | null = null
 
 const entries = ref<Entry[]>([])
 const cats = ref<Cat[]>([])
@@ -65,6 +79,7 @@ const source = ref('')
 const shown = ref(60)
 
 onMounted(async () => {
+  active = true
   try {
     const r = await fetch(withBase('/catalog.json'))
     if (!r.ok) throw new Error(String(r.status))
@@ -75,17 +90,97 @@ onMounted(async () => {
     state.value = 'error'
     return
   }
-  const params = new URLSearchParams(window.location.search)
-  if (params.get('q')) q.value = params.get('q')!
-  const scene = params.get('scene')
-  const catParam = params.get('cat')
-  const initial = catParam ? catParam.split(',') : (scene ? (SCENES[scene] || []) : [])
-  initial.forEach(c => selCats.value.add(c))
-  if (params.get('res')) res.value = params.get('res')!
-  if (params.get('region')) region.value = params.get('region')!
+  if (!active) return
+  readURL()
   state.value = 'ready'
+  window.addEventListener('popstate', readURL)
+  // VitePress locale links normally preserve the hash but discard the query.
+  // Scope synchronization to the two translation menus and the counterpart catalog.
+  nav = document.querySelector('.VPNav')
+  if (nav) {
+    localeObserver = new MutationObserver(syncLocaleLinks)
+    localeObserver.observe(nav, { childList: true, subtree: true, attributes: true, attributeFilter: ['href'] })
+  }
+  syncLocaleLinks()
+})
+onBeforeUnmount(() => {
+  active = false
+  clearTimeout(typing)
+  window.removeEventListener('popstate', readURL)
+  localeObserver?.disconnect()
 })
 
+function stopTyping() { clearTimeout(typing); typing = undefined }
+function readURL() {
+  stopTyping()
+  const params = new URLSearchParams(window.location.search)
+  q.value = (params.get('q') || '').slice(0, CATALOG_LIMIT)
+  const scene = params.get('scene') || ''
+  const sceneCats = Object.hasOwn(SCENES, scene) ? SCENES[scene] : []
+  // An explicit cat, even empty, takes precedence over a homepage scene.
+  const possible = new Set(cats.value.map(c => c.id))
+  const selected = params.has('cat') ? (params.get('cat') || '').split(',') : sceneCats
+  selCats.value = new Set(selected.filter(c => possible.has(c)))
+  const rawRes = params.get('res') || ''
+  const index = RES_KEYS.indexOf(rawRes)
+  res.value = index >= 0 ? RES_ORDER[index] : RES_ORDER.includes(rawRes) ? rawRes : ''
+  const rawRegion = params.get('region') || ''
+  region.value = Object.hasOwn(REGION_KEYS, rawRegion) ? REGION_KEYS[rawRegion as keyof typeof REGION_KEYS]
+    : Object.values(REGION_KEYS).includes(rawRegion) ? rawRegion : ''
+  const rawSource = params.get('source') || ''
+  source.value = SOURCE_KEYS.includes(rawSource) ? rawSource : ''
+  shown.value = 60
+  syncLocaleLinks()
+}
+
+function queryFor(url: URL) {
+  const query = q.value.trim()
+  PARAMS.forEach(key => url.searchParams.delete(key))
+  if (query) url.searchParams.set('q', query)
+  if (selCats.value.size) url.searchParams.set('cat', [...selCats.value].sort().join(','))
+  const idx = RES_ORDER.indexOf(res.value)
+  if (idx >= 0) url.searchParams.set('res', RES_KEYS[idx])
+  const key = Object.keys(REGION_KEYS).find(k => REGION_KEYS[k as keyof typeof REGION_KEYS] === region.value)
+  if (key) url.searchParams.set('region', key)
+  if (source.value) url.searchParams.set('source', source.value)
+}
+
+function syncLocaleLinks() {
+  if (!active) return
+  const counterpart = new URL(localePath, location.origin)
+  const current = new URL(location.href)
+  counterpart.search = current.search
+  queryFor(counterpart)
+  const suffix = counterpart.search + current.hash
+  localeHref.value = counterpart.pathname + suffix
+  const menus = nav?.querySelectorAll<HTMLAnchorElement>('.VPNavBarTranslations a, .VPNavScreenTranslations a')
+  const canonical = (path: string) => path.replace(/index\.html$/, '').replace(/\/$/, '')
+  menus?.forEach(anchor => {
+    const link = new URL(anchor.href)
+    if (link.origin !== counterpart.origin || canonical(link.pathname) !== canonical(counterpart.pathname)) return
+    if (link.search + link.hash !== suffix) anchor.setAttribute('href', link.pathname + suffix)
+  })
+}
+
+function writeURL(replace = false) {
+  const url = new URL(window.location.href)
+  queryFor(url)
+  const next = url.pathname + url.search + url.hash
+  if (next !== location.pathname + location.search + location.hash) {
+    if (replace) history.replaceState(history.state, '', next)
+    else history.pushState({}, '', next)
+  }
+  shown.value = 60
+  syncLocaleLinks()
+}
+
+function updateQuery(event: Event) {
+  q.value = (event.target as HTMLInputElement).value
+  writeURL(typing !== undefined)
+  stopTyping()
+  typing = setTimeout(stopTyping, 600)
+}
+function filterChange() { stopTyping(); writeURL() }
 const catName = (c: Cat) => (en ? c.en : c.zh)
 const catById = computed(() => Object.fromEntries(cats.value.map(c => [c.id, c])))
 const catCounts = computed(() => {
@@ -100,6 +195,14 @@ const titleOf = (e: Entry) => (en ? (e.title_en || e.title_zh) : (e.title_zh || 
 const introOf = (e: Entry) => (en ? (e.intro_en || e.intro_zh) : (e.intro_zh || e.intro_en))
 const linkOf = (e: Entry) => (en && e.batch ? e.en_url : e.url)
 const sourceOf = (e: Entry) => e.platform === 'Google Earth Engine' ? 'gee' : e.platform === 'Microsoft Planetary Computer' ? 'mpc' : 'other'
+// 卡片图：数据集官方示例图（自托管）优先，无图时用同类目代表图兜底，保证卡片 100% 有图
+const imgOf = (e: Entry) => withBase(e.img || `/img/datasets-cat/${e.cat}.jpg`)
+function onImgErr(ev: Event, e: Entry) {
+  const el = ev.target as HTMLImageElement
+  const fb = withBase(`/img/datasets-cat/${e.cat}.jpg`)
+  if (!el.src.endsWith(fb)) el.src = fb
+  else el.style.display = 'none'
+}
 
 const filtered = computed(() => {
   const terms = q.value.toLowerCase().split(/\s+/).filter(Boolean)
@@ -132,11 +235,11 @@ const visible = computed(() => filtered.value.slice(0, shown.value))
 function toggleCat(id: string) {
   selCats.value.has(id) ? selCats.value.delete(id) : selCats.value.add(id)
   selCats.value = new Set(selCats.value)
-  shown.value = 60
+  filterChange()
 }
 function clearAll() {
   q.value = ''; selCats.value = new Set(); res.value = ''; region.value = ''; source.value = ''
-  shown.value = 60
+  filterChange()
 }
 </script>
 
@@ -145,22 +248,23 @@ function clearAll() {
     <div v-if="state === 'loading'" class="c-status">{{ L.loading }}</div>
     <div v-else-if="state === 'error'" class="c-status">{{ L.loadFail }}</div>
     <template v-else>
-      <input class="c-search" type="search" v-model="q" :placeholder="L.searchPh" @input="shown = 60" />
+      <input class="c-search" type="search" :value="q" :maxlength="CATALOG_LIMIT" :aria-label="L.searchPh" :placeholder="L.searchPh" @input="updateQuery" />
+      <a class="c-clear" :href="localeHref">{{ en ? '简体中文 · 保留筛选' : 'English · Keep filters' }}</a>
       <div class="c-cats">
         <button v-for="c in cats" :key="c.id" class="c-chip"
-          :class="{ on: selCats.has(c.id) }" @click="toggleCat(c.id)">
+          :class="{ on: selCats.has(c.id) }" :aria-pressed="selCats.has(c.id)" @click="toggleCat(c.id)">
           {{ catName(c) }} <span class="c-n">{{ catCounts[c.id] || 0 }}</span>
         </button>
       </div>
       <div class="c-filters">
         <label>{{ L.res }}
-          <select v-model="res" @change="shown = 60">
+          <select v-model="res" @change="filterChange">
             <option value="">{{ L.anyRes }}</option>
             <option v-for="r in resOptions" :key="r" :value="r">{{ resLabel(r) }}</option>
           </select>
         </label>
         <label>{{ L.region }}
-          <select v-model="region" @change="shown = 60">
+          <select v-model="region" @change="filterChange">
             <option value="">{{ L.anyRegion }}</option>
             <option value="全球">{{ L.global }}</option>
             <option value="中国">{{ L.china }}</option>
@@ -168,19 +272,20 @@ function clearAll() {
           </select>
         </label>
         <label>{{ L.source }}
-          <select v-model="source" @change="shown = 60">
+          <select v-model="source" @change="filterChange">
             <option value="">{{ L.anySource }}</option>
             <option value="gee">{{ L.gee }}</option>
             <option value="mpc">{{ L.mpc }}</option>
             <option value="other">{{ L.otherSrc }}</option>
           </select>
         </label>
-        <span class="c-count">{{ L.found(filtered.length) }}</span>
+        <span class="c-count" role="status">{{ L.found(filtered.length) }}</span>
         <button class="c-clear" @click="clearAll">{{ L.clear }}</button>
       </div>
       <div v-if="!filtered.length" class="c-status">{{ L.none }}</div>
       <div class="c-grid">
         <a v-for="e in visible" :key="e.id" class="c-card" :href="linkOf(e)">
+          <img class="c-img" :src="imgOf(e)" :alt="titleOf(e)" loading="lazy" @error="onImgErr($event, e)" />
           <div class="c-card-top">
             <span class="c-tag">{{ catById[e.cat] ? catName(catById[e.cat]) : e.cat }}</span>
             <span v-if="en ? e.batch : e.batch" class="c-en">{{ en ? 'EN' : L.hasEn }}</span>
@@ -188,6 +293,7 @@ function clearAll() {
           <div class="c-title">{{ titleOf(e) }}</div>
           <div class="c-meta">
             <span>{{ resLabel(e.res_bucket) }}</span>
+            <span v-if="e.res_bands && e.res_bands.length > 1 && e.res_detail"> · {{ en ? e.res_detail.replace('米', 'm') + ' (multi-band)' : e.res_detail + '（多波段）' }}</span>
             <span v-if="e.time"> · {{ e.time }}</span>
             <span v-if="regionLabelOf(e)"> · {{ regionLabelOf(e) }}</span>
           </div>
@@ -232,6 +338,10 @@ function clearAll() {
   transition: border-color .15s;
 }
 .c-card:hover { border-color: var(--vp-c-brand-1); }
+.c-img {
+  width: calc(100% + 32px); height: 140px; object-fit: cover; display: block;
+  margin: -14px -16px 10px; border-radius: 12px 12px 0 0; background: var(--vp-c-bg-mute);
+}
 .c-card-top { display: flex; justify-content: space-between; margin-bottom: 6px; }
 .c-tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--vp-c-brand-soft); color: var(--vp-c-brand-1); }
 .c-en { font-size: 12px; color: var(--vp-c-text-3); }

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Cloud Score+ S2_HARMONIZED V1
 
+<!-- imgpipe:hero -->
+![Cloud Score+ S2_HARMONIZED V1 sample image](/img/datasets/4a61128e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Cloud Score+ S2_HARMONIZED V1
 
 ## What this dataset is
@@ -48,7 +54,7 @@ approach, see
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2015-06-27 至 2026-11-02
+- Time range: 2015-06-27 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -82,7 +88,7 @@ var dataset = ee.ImageCollection('GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED');
 
 - License: CC-BY-4.0
 - Keywords: cloud, google, satellite-imagery, sentinel2-derived
-- 数据引用：Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023)
+- Citation: Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023)
 Comprehensive Quality Assessment of Optical Satellite Imagery Using Weakly
 Supervised Video Learning. In Proceedings of the IEEE/CVF Conference on
 Computer Vision and Pattern Recognition (pp. 2125-2135).
@@ -90,7 +96,7 @@ Computer Vision and Pattern Recognition (pp. 2125-2135).
 [PDF](https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/html/Pasquarella_Comprehensive_Quality_Assessment_of_Optical_Satellite_Imagery_Using_Weakly_Supervised_CVPRW_2023_paper.html)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

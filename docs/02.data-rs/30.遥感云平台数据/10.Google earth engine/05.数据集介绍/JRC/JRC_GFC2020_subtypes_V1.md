@@ -17,6 +17,12 @@ tags:
 
 # 欧盟 JRC 2020 年全球森林类型图 V1
 
+<!-- imgpipe:hero -->
+![欧盟 JRC 2020 年全球森林类型图 V1 示例图](/img/datasets/3fb6432f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GFC2020_subtypes/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EC JRC global map of forest types 2020, V1
 
 ## 这是什么数据

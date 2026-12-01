@@ -21,6 +21,12 @@ tags:
 
 # 美国岩性分类
 
+<!-- imgpipe:hero -->
+![美国岩性分类 示例图](/img/datasets/4b51cf7e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/US/lithology），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：US Lithology
 
 ## 这是什么数据

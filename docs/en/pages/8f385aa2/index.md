@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SPEIbase Global Drought Index Database, Version 2.8 [deprecated]
 
+<!-- imgpipe:hero -->
+![SPEIbase Global Drought Index Database, Version 2.8 [deprecated] sample image](/img/datasets/8f385aa2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CSIC/SPEI/2_8); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SPEIbase: Standardised Precipitation-Evapotranspiration Index database, Version 2.8 [deprecated]
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The SPEIbase is based on the [FAO-56 Penman-Monteith estimation](https://www.fao
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1901-01-01 至 2021-01-01
+- Time range: 1901-01-01 to 2021-01-01
 - Cadence: Monthly
 
 ## Resolution and specifications
@@ -100,14 +106,14 @@ var dataset = ee.ImageCollection('CSIC/SPEI/2_8');
 
 - License: CC-BY-4.0
 - Keywords: climate, climate-change, drought, evapotranspiration, global, monthly, palmer, precipitation, temperature, water-vapor
-- 数据引用：Product: Beguería, Santiago; Vicente Serrano, Sergio M.;
+- Citation: Product: Beguería, Santiago; Vicente Serrano, Sergio M.;
 Reig-Gracia, Fergus; Latorre Garcés, Borja; 2023;
 SPEIbase v.2.8 [Dataset]; DIGITAL.CSIC; Version 2.8.
 [doi:10.20350/digitalCSIC/15121](https://doi.org/10.20350/digitalCSIC/15121)
 
-- DOI：10.20350/digitalCSIC/15121
+- DOI: 10.20350/digitalCSIC/15121
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenLandMap Potential Distribution of Biomes
 
+<!-- imgpipe:hero -->
+![OpenLandMap Potential Distribution of Biomes sample image](/img/datasets/edd16381.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OpenLandMap/PNV/PNV_BIOME-TYPE_BIOME00K_C/v01); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenLandMap Potential Distribution of Biomes
 
 ## What this dataset is
@@ -30,7 +36,7 @@ or if you have a question please use the following channels:
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2001 to 2002 (prediction reference period); resolution: 1,000 m.
-- Time range: 2001-01-01 至 2002-01-01
+- Time range: 2001-01-01 to 2002-01-01
 
 ## Resolution and specifications
 
@@ -65,12 +71,12 @@ var dataset = ee.Image('OpenLandMap/PNV/PNV_BIOME-TYPE_BIOME00K_C/v01');
 
 - License: CC-BY-SA-4.0
 - Keywords: biome, ecosystems, envirometrix, opengeohub, openlandmap, potential
-- 数据引用：Hengl T, Walsh MG, Sanderman J, Wheeler I, Harrison SP, Prentice IC. (2018) Global Mapping of Potential Natural Vegetation: An Assessment of Machine Learning Algorithms for Estimating Land Potential. PeerJ Preprints.
+- Citation: Hengl T, Walsh MG, Sanderman J, Wheeler I, Harrison SP, Prentice IC. (2018) Global Mapping of Potential Natural Vegetation: An Assessment of Machine Learning Algorithms for Estimating Land Potential. PeerJ Preprints.
 [10.7287/peerj.preprints.26811v1](https://doi.org/10.7910/DVN/QQHCIK)
 
-- DOI：10.7910/DVN/QQHCIK
+- DOI: 10.7910/DVN/QQHCIK
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

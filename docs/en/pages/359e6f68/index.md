@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEDI L2B Raster Canopy Cover Vertical Profile Metrics (Version 2)
 
+<!-- imgpipe:hero -->
+![GEDI L2B Raster Canopy Cover Vertical Profile Metrics (Version 2) sample image](/img/datasets/359e6f68.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GEDI02_B_002_MONTHLY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEDI L2B Raster Canopy Cover Vertical Profile Metrics (Version 2)
 
 ## What this dataset is
@@ -53,7 +59,7 @@ L4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)
 ## Coverage and time range
 
 - Coverage: Coverage: 51.6° N to 51.6° S globally; time span: 2019 to 2025; resolution: 25 m.
-- Time range: 2019-03-25 至 2025-07-01
+- Time range: 2019-03-25 to 2025-07-01
 
 ## Resolution and specifications
 
@@ -165,7 +171,7 @@ var dataset = ee.ImageCollection('LARSE/GEDI/GEDI02_B_002_MONTHLY');
 
 - License: proprietary
 - Keywords: elevation, forest-biomass, gedi, larse, nasa, tree-cover, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

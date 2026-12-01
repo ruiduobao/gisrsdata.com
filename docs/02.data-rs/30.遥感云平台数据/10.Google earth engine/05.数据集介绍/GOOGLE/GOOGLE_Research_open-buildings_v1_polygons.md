@@ -18,6 +18,12 @@ tags:
 
 # 开放建筑物 V1 多边形（已弃用）
 
+<!-- imgpipe:hero -->
+![开放建筑物 V1 多边形（已弃用） 示例图](/img/datasets/a6665342.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/Research/open-buildings/v1/polygons），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Open Buildings V1 Polygons [deprecated]
 
 ## 这是什么数据

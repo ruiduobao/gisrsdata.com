@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD15A2H.006: Terra Leaf Area Index/FPAR 8-Day Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD15A2H.006: Terra Leaf Area Index/FPAR 8-Day Global 500m [deprecated] sample image](/img/datasets/94591ad1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MOD15A2H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD15A2H.006: Terra Leaf Area Index/FPAR 8-Day Global 500m [deprecated]
 
 ## What this dataset is
@@ -17,7 +23,7 @@ available from all the acquisitions of the Terra sensor from within the 8-day pe
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2023; resolution: 500 m.
-- Time range: 2000-02-18 至 2023-02-10
+- Time range: 2000-02-18 to 2023-02-10
 
 ## Resolution and specifications
 
@@ -58,12 +64,12 @@ var dataset = ee.ImageCollection('MODIS/006/MOD15A2H');
 
 - License: proprietary
 - Keywords: 8-day, fpar, global, lai, mod15a2h, modis, nasa, terra, usgs, vegetation-indices
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD15A2H.006
+- DOI: 10.5067/MODIS/MOD15A2H.006
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -22,6 +22,12 @@ tags:
 
 # MYD13A2.061 Aqua 植被指数 16 天全球 1 公里
 
+<!-- imgpipe:hero -->
+![MYD13A2.061 Aqua 植被指数 16 天全球 1 公里 示例图](/img/datasets/5603ecf7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD13A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD13A2.061 Aqua Vegetation Indices 16-Day Global 1km
 
 ## 这是什么数据

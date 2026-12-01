@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil USDA 质地类别
 
+<!-- imgpipe:hero -->
+![iSDAsoil USDA 质地类别 示例图](/img/datasets/662f5c13.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/texture_class），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil USDA Texture Class
 
 ## 这是什么数据

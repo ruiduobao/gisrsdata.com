@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRACE Monthly Mass Grids Version 03 - Global Mascon (CRI Filtered) [deprecated]
 
+<!-- imgpipe:hero -->
+![GRACE Monthly Mass Grids Version 03 - Global Mascon (CRI Filtered) [deprecated] sample image](/img/datasets/08fb92a4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GRACE/MASS_GRIDS_V03/MASCON_CRI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRACE Monthly Mass Grids Version 03 - Global Mascon (CRI Filtered) [deprecated]
 
 ## What this dataset is
@@ -48,7 +54,7 @@ please see [Wiese et al., 2016](https://doi.org/10.1002/2016WR019344).
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2024; resolution: 55,660 m.
-- Time range: 2002-03-31 至 2024-03-31
+- Time range: 2002-03-31 to 2024-03-31
 
 ## Resolution and specifications
 
@@ -82,12 +88,12 @@ var dataset = ee.ImageCollection('NASA/GRACE/MASS_GRIDS_V03/MASCON_CRI');
 
 - License: proprietary
 - Keywords: grace, gravity, jpl, mascon, mass, nasa, surface-ground-water, tellus, water
-- 数据引用：D.N. Wiese. 2015. GRACE monthly global water mass grids NETCDF
+- Citation: D.N. Wiese. 2015. GRACE monthly global water mass grids NETCDF
 RELEASE 6.1. Ver. 3.0. PO.DAAC, CA, USA.. Dataset accessed [YYYY-MM-DD] at
 [https://doi.org/10.5067/TEMSC-3JC63](https://doi.org/10.5067/TEMSC-3JC63).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

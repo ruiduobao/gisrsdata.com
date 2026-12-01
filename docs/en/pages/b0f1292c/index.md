@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VIIRS Stray Light Corrected Nighttime Day/Night Band Composites Version 1
 
+<!-- imgpipe:hero -->
+![VIIRS Stray Light Corrected Nighttime Day/Night Band Composites Version 1 sample image](/img/datasets/b0f1292c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VIIRS Stray Light Corrected Nighttime Day/Night Band Composites Version 1
 
 ## What this dataset is
@@ -40,7 +46,7 @@ impacted by cloud cover.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2014 to present (monthly); resolution: 463.83 m.
-- Time range: 2014-01-01 至 2026-09-01
+- Time range: 2014-01-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -74,7 +80,7 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG');
 
 - License: proprietary
 - Keywords: dnb, eog, lights, monthly, nighttime, noaa, population, stray-light, viirs, visible
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # WAPOR Dekadal Transpiration 2.0
 
+<!-- imgpipe:hero -->
+![WAPOR Dekadal Transpiration 2.0 sample image](/img/datasets/906a102a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FAO/WAPOR/2/L1_T_D); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: WAPOR Dekadal Transpiration 2.0
 
 ## What this dataset is
@@ -16,7 +22,7 @@ the average daily actual transpiration for that specific dekad.
 ## Coverage and time range
 
 - Coverage: WaPOR project coverage area
-- Time range: 2009-01-01 至 2023-03-01
+- Time range: 2009-01-01 to 2023-03-01
 
 ## Resolution and specifications
 
@@ -49,11 +55,11 @@ var dataset = ee.ImageCollection('FAO/WAPOR/2/L1_T_D');
 
 - License: proprietary
 - Keywords: agriculture, fao, wapor, water, water-vapor
-- 数据引用：FAO 2018. WaPOR Database Methodology: Level 1. Remote Sensing for Water
+- Citation: FAO 2018. WaPOR Database Methodology: Level 1. Remote Sensing for Water
 Productivity Technical Report: Methodology Series. Rome, FAO. 72 pages.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

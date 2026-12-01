@@ -23,6 +23,12 @@ tags:
 
 # GOES-16 MCMIPC 系列 ABI 二级云与水分影像 CONUS
 
+<!-- imgpipe:hero -->
+![GOES-16 MCMIPC 系列 ABI 二级云与水分影像 CONUS 示例图](/img/datasets/22add1bd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GOES/16/MCMIPC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GOES-16 MCMIPC Series ABI Level 2 Cloud and Moisture Imagery CONUS
 
 ## 这是什么数据

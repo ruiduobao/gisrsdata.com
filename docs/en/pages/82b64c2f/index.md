@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CHIRPS Precipitation Pentad: Climate Hazards Center InfraRed Precipitation With Station Data (Version 2.0 Final)
 
+<!-- imgpipe:hero -->
+![CHIRPS Precipitation Pentad: Climate Hazards Center InfraRed Precipitation With Station Data (Version 2.0 Final) sample image](/img/datasets/82b64c2f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (UCSB-CHG/CHIRPS/PENTAD); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CHIRPS Precipitation Pentad: Climate Hazards Center InfraRed Precipitation With Station Data (Version 2.0 Final)
 
 ## What this dataset is
@@ -18,7 +24,7 @@ drought monitoring.
 ## Coverage and time range
 
 - Coverage: Spatial: quasi-global (60°N to 60°S); temporal: 1981 to present (pentad); resolution: 5,566 m (0.05 degree).
-- Time range: 1981-01-01 至 2026-09-26
+- Time range: 1981-01-01 to 2026-09-26
 
 ## Resolution and specifications
 
@@ -51,7 +57,7 @@ var dataset = ee.ImageCollection('UCSB-CHG/CHIRPS/PENTAD');
 
 - License: proprietary
 - Keywords: chg, climate, geophysical, precipitation, ucsb, weather
-- 数据引用：Funk, Chris, Pete Peterson, Martin Landsfeld, Diego Pedreros, James
+- Citation: Funk, Chris, Pete Peterson, Martin Landsfeld, Diego Pedreros, James
 Verdin, Shraddhanand Shukla, Gregory Husak, James Rowland, Laura Harrison,
 Andrew Hoell & Joel Michaelsen. "The climate hazards infrared precipitation
 with stations-a new environmental record for monitoring extremes".
@@ -59,7 +65,7 @@ Scientific Data 2, 150066. [doi:10.1038/sdata.2015.66](https://doi.org/10.1038/s
 2015.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

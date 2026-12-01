@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网臭氧总柱 V04（临时）
 
+<!-- imgpipe:hero -->
+![TEMPO 格网臭氧总柱 V04（临时） 示例图](/img/datasets/3f6433d2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/O3_L3_V4_QA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded ozone total column V04 (PROVISIONAL)
 
 ## 这是什么数据

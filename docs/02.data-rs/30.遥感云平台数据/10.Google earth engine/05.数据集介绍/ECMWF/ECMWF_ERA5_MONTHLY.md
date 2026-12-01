@@ -23,6 +23,12 @@ tags:
 
 # ERA5 月聚合数据 — ECMWF 气候再分析
 
+<!-- imgpipe:hero -->
+![ERA5 月聚合数据 — ECMWF 气候再分析 示例图](/img/datasets/87085b9b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/ERA5/MONTHLY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ERA5 Monthly Aggregates - Latest Climate Reanalysis Produced by ECMWF / Copernicus Climate Change Service
 
 ## 这是什么数据

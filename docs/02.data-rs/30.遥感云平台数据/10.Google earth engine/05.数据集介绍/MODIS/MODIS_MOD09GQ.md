@@ -19,6 +19,12 @@ tags:
 
 # MOD09GQ.005 Terra 地表反射率日 L2G 全球 250 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MOD09GQ.005 Terra 地表反射率日 L2G 全球 250 米 [已弃用] 示例图](/img/datasets/34ab71f7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD09GQ），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09GQ.005 Terra Surface Reflectance Daily L2G Global 250m [deprecated]
 
 ## 这是什么数据

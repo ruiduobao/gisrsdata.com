@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRACE Monthly Mass Grids Release 6.3 Version 4 - Global Mascons
 
+<!-- imgpipe:hero -->
+![GRACE Monthly Mass Grids Release 6.3 Version 4 - Global Mascons sample image](/img/datasets/180b7c10.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GRACE/MASS_GRIDS_V04/MASCON); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRACE Monthly Mass Grids Release 6.3 Version 4 - Global Mascons
 
 ## What this dataset is
@@ -43,7 +49,7 @@ RL06.1Mv03](https://doi.org/10.5067/TEMSC-3MJ63).
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2024; resolution: 55,660 m.
-- Time range: 2002-03-31 至 2024-09-30
+- Time range: 2002-03-31 to 2024-09-30
 
 ## Resolution and specifications
 
@@ -77,14 +83,14 @@ var dataset = ee.ImageCollection('NASA/GRACE/MASS_GRIDS_V04/MASCON');
 
 - License: proprietary
 - Keywords: grace, gravity, jpl, mascon, mass, nasa, surface-ground-water, tellus, water
-- 数据引用：D. N. Wiese, D.-N. Yuan, C. Boening, F. W. Landerer, M. M. Watkins. 2023.
+- Citation: D. N. Wiese, D.-N. Yuan, C. Boening, F. W. Landerer, M. M. Watkins. 2023.
 JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water
 Height JPL RL06.3Mv04. Ver. RL06.3Mv04. PO.DAAC, CA, USA. Dataset accessed
 [YYYY-MM-DD] at
 [https://doi.org/10.5067/TEMSC-3MJ634](https://doi.org/10.5067/TEMSC-3MJ634).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

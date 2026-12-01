@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Allen Coral Atlas Reef Habitat v1.0 [deprecated]
 
+<!-- imgpipe:hero -->
+![Allen Coral Atlas Reef Habitat v1.0 [deprecated] sample image](/img/datasets/9999a17e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ACA/reef_habitat/v1_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Allen Coral Atlas (ACA) - Geomorphic Zonation and Benthic Habitat - v1.0 [deprecated]
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Scientific background publications: Lyons et al. (2020), [doi:10.1002/rse2.157](
 ## Coverage and time range
 
 - Coverage: The world's shallow coral reefs
-- Time range: 2018-01-01 至 2021-01-01
+- Time range: 2018-01-01 to 2021-01-01
 
 ## Resolution and specifications
 
@@ -53,11 +59,11 @@ var dataset = ee.Image('ACA/reef_habitat/v1_0');
 
 - License: CC-BY-4.0
 - Keywords: coral, ocean, oceans, planet-derived, reef, seagrass, sentinel2-derived
-- 数据引用：Allen Coral Atlas (2020). Imagery, maps and monitoring of the world's tropical coral reefs. Zenodo. [doi:10.5281/zenodo.3833242](https://doi.org/10.5281/zenodo.3833242)
+- Citation: Allen Coral Atlas (2020). Imagery, maps and monitoring of the world's tropical coral reefs. Zenodo. [doi:10.5281/zenodo.3833242](https://doi.org/10.5281/zenodo.3833242)
 
-- DOI：10.5281/zenodo.3833242
+- DOI: 10.5281/zenodo.3833242
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

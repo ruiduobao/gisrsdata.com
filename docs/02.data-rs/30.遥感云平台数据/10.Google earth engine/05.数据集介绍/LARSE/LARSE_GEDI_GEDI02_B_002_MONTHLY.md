@@ -18,6 +18,12 @@ tags:
 
 # GEDI L2B 栅格冠层覆盖垂直剖面指标（版本 2）
 
+<!-- imgpipe:hero -->
+![GEDI L2B 栅格冠层覆盖垂直剖面指标（版本 2） 示例图](/img/datasets/359e6f68.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI02_B_002_MONTHLY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L2B Raster Canopy Cover Vertical Profile Metrics (Version 2)
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Map of Oil Palm Plantations 2019 [deprecated]
 
+<!-- imgpipe:hero -->
+![Global Map of Oil Palm Plantations 2019 [deprecated] sample image](/img/datasets/1dc500dd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (BIOPAMA/GlobalOilPalm/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Map of Oil Palm Plantations [deprecated]
 
 ## What this dataset is
@@ -16,7 +22,7 @@ The classified images are the output of a convolutional neural network applied t
 ## Coverage and time range
 
 - Coverage: Global oil-palm growing areas
-- Time range: 2019-01-01 至 2019-12-31
+- Time range: 2019-01-01 to 2019-12-31
 
 ## Resolution and specifications
 
@@ -48,12 +54,12 @@ var dataset = ee.ImageCollection('BIOPAMA/GlobalOilPalm/v1');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, biodiversity, biopama, conservation, crop, global, landuse, palm, plantation
-- 数据引用：Adrià, D., Serge, W., Erik, M., David, G., Stephen, P., & Zoltan, S. (2021). High resolution global industrial and smallholder oil palm map for 2019 (Version v1) [Data set]. Zenodo.
+- Citation: Adrià, D., Serge, W., Erik, M., David, G., Stephen, P., & Zoltan, S. (2021). High resolution global industrial and smallholder oil palm map for 2019 (Version v1) [Data set]. Zenodo.
 [doi:10.5281/zenodo.4473715](https://doi.org/10.5281/zenodo.4473715)
 
-- DOI：10.5281/zenodo.4473715
+- DOI: 10.5281/zenodo.4473715
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

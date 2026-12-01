@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # European Primary Forest Dataset - Points
 
+<!-- imgpipe:hero -->
+![European Primary Forest Dataset - Points sample image](/img/datasets/95de453f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (HU_BERLIN/EPFD/V2/points); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: European Primary Forest Dataset - Points
 
 ## What this dataset is
@@ -25,7 +31,7 @@ approximate center of a primary forest.
 ## Coverage and time range
 
 - Coverage: Europe (33 countries)
-- Time range: 2000-01-01 至 2019-12-31
+- Time range: 2000-01-01 to 2019-12-31
 
 ## Resolution and specifications
 
@@ -85,7 +91,7 @@ var dataset = ee.FeatureCollection('HU_BERLIN/EPFD/V2/points');
 
 - License: CC-BY-4.0
 - Keywords: europe, forest, forest-biomass, table
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

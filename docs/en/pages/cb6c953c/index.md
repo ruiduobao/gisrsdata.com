@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEOS-CF Ana htf v2: Goddard Earth Observing System Composition Forecast
 
+<!-- imgpipe:hero -->
+![GEOS-CF Ana htf v2: Goddard Earth Observing System Composition Forecast sample image](/img/datasets/cb6c953c.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GEOS-CF/v2/ana/htf); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEOS-CF Ana htf v2: Goddard Earth Observing System Composition Forecast
 
 ## What this dataset is
@@ -51,7 +57,7 @@ between the systems.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2025 to 2026; resolution: 27,750 m.
-- Time range: 2025-08-04 至 2026-11-01
+- Time range: 2025-08-04 to 2026-11-01
 
 ## Resolution and specifications
 
@@ -91,7 +97,7 @@ var dataset = ee.ImageCollection('NASA/GEOS-CF/v2/ana/htf');
 
 - License: proprietary
 - Keywords: atmosphere, composition, forecast, geos, geos-cf, gmao, nasa
-- 数据引用：Keller, C. A., Knowland, K. E., Duncan, B. N., Liu, J., Anderson, D. C.,
+- Citation: Keller, C. A., Knowland, K. E., Duncan, B. N., Liu, J., Anderson, D. C.,
 Das, S., ... & Pawson, S. (2021). Description of the NASA GEOS composition
 forecast modeling system GEOS-CF v1.0. Journal of Advances in Modeling
 Earth Systems, 13(4), e2020MS002413.
@@ -106,9 +112,9 @@ Earth Systems, 14, e2021MS002852.
 Note: these citations refer to the original GEOS-CF (v1) system; citations describing 
 the new (v2) system will be added following publication.
 
-- DOI：10.1029/2020MS002413
+- DOI: 10.1029/2020MS002413
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

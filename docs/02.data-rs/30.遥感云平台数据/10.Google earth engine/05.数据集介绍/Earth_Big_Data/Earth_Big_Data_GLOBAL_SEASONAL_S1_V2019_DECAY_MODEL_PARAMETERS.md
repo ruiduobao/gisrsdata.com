@@ -20,6 +20,12 @@ tags:
 
 # 全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：衰减模型参数
 
+<!-- imgpipe:hero -->
+![全球季节性 Sentinel-1 干涉相干性与后向散射 V2019：衰减模型参数 示例图](/img/datasets/40f99a0e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Earth_Big_Data/GLOBAL_SEASONAL_S1/V2019/DECAY_MODEL_PARAMETERS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Seasonal Sentinel-1 Interferometric Coherence and Backscatter V2019 Decay Model Parameters
 
 ## 这是什么数据

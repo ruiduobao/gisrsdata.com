@@ -17,6 +17,12 @@ tags:
 
 # 巴西 SPOT 全色锐化伪自然色影像（2007–2009）
 
+<!-- imgpipe:hero -->
+![巴西 SPOT 全色锐化伪自然色影像（2007–2009） 示例图](/img/datasets/592f745a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/PMS_NC/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SPOT Pansharpened Pseudo Natural Color Imagery 5-10m, Brazil
 
 ## 这是什么数据

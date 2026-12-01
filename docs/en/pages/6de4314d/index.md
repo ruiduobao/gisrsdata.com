@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SLGA: Soil and Landscape Grid of Australia (Soil Attributes)
 
+<!-- imgpipe:hero -->
+![SLGA: Soil and Landscape Grid of Australia (Soil Attributes) sample image](/img/datasets/6de4314d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CSIRO/SLGA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SLGA: Soil and Landscape Grid of Australia (Soil Attributes)
 
 ## What this dataset is
@@ -18,7 +24,7 @@ This collection has 12 images. Ten of them contain data for GSM primary soil att
 ## Coverage and time range
 
 - Coverage: Australia
-- Time range: 1950-01-01 至 2013-12-31
+- Time range: 1950-01-01 to 2013-12-31
 
 ## Resolution and specifications
 
@@ -145,15 +151,15 @@ var dataset = ee.ImageCollection('CSIRO/SLGA');
 
 - License: CC-BY-4.0
 - Keywords: australia, csiro, digital-soil-mapping, globalsoilmap, slga, soil, soil-depth, tern
-- 数据引用：Viscarra Rossel, Raphael; Chen, Charlie; Grundy, Mike; Searle, Ross;
+- Citation: Viscarra Rossel, Raphael; Chen, Charlie; Grundy, Mike; Searle, Ross;
 Clifford, David; Odgers, Nathan; Holmes, Karen; Griffin, Ted; Liddicoat,
 Craig; Kidd, Darren (2014): Soil and Landscape Grid National Soil Attribute
 Maps - SOIL ATTRIBUTE Release 1. v2. CSIRO. Data Collection
 [doi:10.1071/SR14366](https://doi.org/10.1071/SR14366).
 
-- DOI：10.4225/08/546ED604ADD8A
+- DOI: 10.4225/08/546ED604ADD8A
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

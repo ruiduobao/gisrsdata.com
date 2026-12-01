@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # EMIT L1B At-Sensor Calibrated Radiance and Geolocation Data 60 m
 
+<!-- imgpipe:hero -->
+![EMIT L1B At-Sensor Calibrated Radiance and Geolocation Data 60 m sample image](/img/datasets/6e1a956a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/EMIT/L1B/RAD); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: EMIT L1B At-Sensor Calibrated Radiance and Geolocation Data 60 m
 
 ## What this dataset is
@@ -33,7 +39,7 @@ format.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2022 to 2026; resolution: 60 m.
-- Time range: 2022-08-09 至 2026-08-31
+- Time range: 2022-08-09 to 2026-08-31
 
 ## Resolution and specifications
 
@@ -145,14 +151,14 @@ var dataset = ee.ImageCollection('NASA/EMIT/L1B/RAD');
 
 - License: proprietary
 - Keywords: daily, emit, nasa, radiance, satellite-imagery
-- 数据引用：Green, R. (2022). EMIT L1B At-Sensor Calibrated Radiance and Geolocation
+- Citation: Green, R. (2022). EMIT L1B At-Sensor Calibrated Radiance and Geolocation
 Data 60 m V001 dataset. NASA EOSDIS Land Processes Distributed Active
 Archive Center. Accessed 2024-05-20 from
 [https://doi.org/10.5067/EMIT/EMITL1BRAD.001](https://doi.org/10.5067/EMIT/EMITL1BRAD.001)
 
-- DOI：10.5067/EMIT/EMITL1BRAD.001
+- DOI: 10.5067/EMIT/EMITL1BRAD.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

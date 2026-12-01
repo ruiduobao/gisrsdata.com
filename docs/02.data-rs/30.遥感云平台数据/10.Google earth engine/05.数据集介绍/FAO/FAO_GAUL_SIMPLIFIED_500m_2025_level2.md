@@ -19,6 +19,12 @@ tags:
 
 # FAO GAUL 500 米简化版：全球行政区划图层 2025，二级行政区划
 
+<!-- imgpipe:hero -->
+![FAO GAUL 500 米简化版：全球行政区划图层 2025，二级行政区划 示例图](/img/datasets/313e2d03.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GAUL_SIMPLIFIED_500m/2025/level2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FAO GAUL 500m Simplified: Global Administrative Unit Layers 2025, Second-Level Administrative Units
 
 ## 这是什么数据

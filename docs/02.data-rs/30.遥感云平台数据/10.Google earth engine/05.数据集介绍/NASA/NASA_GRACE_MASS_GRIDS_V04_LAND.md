@@ -22,6 +22,12 @@ tags:
 
 # GRACE 月度质量格网版本 06 第 04 版 - 陆地
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网版本 06 第 04 版 - 陆地 示例图](/img/datasets/d281cddf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS_V04/LAND），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids Release 06 Version 04 - Land
 
 ## 这是什么数据

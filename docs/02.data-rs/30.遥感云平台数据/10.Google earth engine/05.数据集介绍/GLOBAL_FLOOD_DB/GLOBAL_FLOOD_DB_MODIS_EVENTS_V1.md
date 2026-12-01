@@ -21,6 +21,12 @@ tags:
 
 # 全球洪水数据库 v1（2000–2018）
 
+<!-- imgpipe:hero -->
+![全球洪水数据库 v1（2000–2018） 示例图](/img/datasets/e042bdf5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GLOBAL_FLOOD_DB/MODIS_EVENTS/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Flood Database v1 (2000-2018)
 
 ## 这是什么数据

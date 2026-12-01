@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GLIMS 2016: Global Land Ice Measurements From Space [deprecated]
 
+<!-- imgpipe:hero -->
+![GLIMS 2016: Global Land Ice Measurements From Space [deprecated] sample image](/img/datasets/113b624f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GLIMS/2016); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GLIMS 2016: Global Land Ice Measurements From Space [deprecated]
 
 ## What this dataset is
@@ -32,7 +38,7 @@ June 15, 2016, providing over 307,000 rows.
 ## Coverage and time range
 
 - Coverage: Global glacierized regions
-- Time range: 1870-01-01 至 2011-11-09
+- Time range: 1870-01-01 to 2011-11-09
 
 ## Resolution and specifications
 
@@ -90,9 +96,9 @@ var dataset = ee.FeatureCollection('GLIMS/2016');
 
 - License: proprietary
 - Keywords: cryosphere, glacier, glims, ice, landcover, nasa, nsidc, snow, table
-- DOI：10.7265/N5V98602
+- DOI: 10.7265/N5V98602
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -18,6 +18,12 @@ tags:
 
 # OpenET eeMETRIC 逐月蒸散发 v2.0（1985–1999）
 
+<!-- imgpipe:hero -->
+![OpenET eeMETRIC 逐月蒸散发 v2.0（1985–1999） 示例图](/img/datasets/ea4df271.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（projects/openet/assets/eemetric/conus/gridmet/monthly/v2_0_pre2000），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenET eeMETRIC Monthly Evapotranspiration v2.0 (1985-1999)
 
 ## 这是什么数据

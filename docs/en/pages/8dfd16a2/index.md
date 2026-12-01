@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Murray Global Tidal Wetland Change v1.0 (1999-2019)
 
+<!-- imgpipe:hero -->
+![Murray Global Tidal Wetland Change v1.0 (1999-2019) sample image](/img/datasets/8dfd16a2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JCU/Murray/GIC/global_tidal_wetland_change/2019); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Murray Global Tidal Wetland Change v1.0 (1999-2019)
 
 ## What this dataset is
@@ -36,7 +42,7 @@ for global maps of the distribution of tidal flat ecosystems.
 ## Coverage and time range
 
 - Coverage: Coverage: global coasts; time span: 1999 to 2019; resolution: 30 m.
-- Time range: 1999-01-01 至 2019-12-31
+- Time range: 1999-01-01 to 2019-12-31
 
 ## Resolution and specifications
 
@@ -76,15 +82,15 @@ var dataset = ee.Image('JCU/Murray/GIC/global_tidal_wetland_change/2019');
 
 - License: CC-BY-4.0
 - Keywords: coastal, ecosystem, intertidal, landsat-derived, mangrove, murray, saltmarsh, surface-ground-water, tidal-flat, tidal-marsh
-- 数据引用：Murray, N.J., Worthington, T.A., Bunting, P., Duce, S., Hagger, V.,
+- Citation: Murray, N.J., Worthington, T.A., Bunting, P., Duce, S., Hagger, V.,
 Lovelock, C.E., Lucas, R., Saunders, M.I., Sheaves, M., Spalding, M.,
 Waltham, N.J., Lyons, M.B., 2022. High-resolution mapping of losses and
 gains of Earth's tidal wetlands. *Science*.
 [doi:10.1126/science.abm9583](https://doi.org/10.1126/science.abm9583)
 
-- DOI：10.1126/science.abm9583
+- DOI: 10.1126/science.abm9583
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

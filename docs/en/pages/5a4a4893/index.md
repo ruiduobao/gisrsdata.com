@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # EMIT L2A Estimated Surface Reflectance and Uncertainty and Masks 60 m
 
+<!-- imgpipe:hero -->
+![EMIT L2A Estimated Surface Reflectance and Uncertainty and Masks 60 m sample image](/img/datasets/5a4a4893.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/EMIT/L2A/RFL); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: EMIT L2A Estimated Surface Reflectance and Uncertainty and Masks 60 m
 
 ## What this dataset is
@@ -33,7 +39,7 @@ illumination angles on a pixel-by-pixel basis.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2022 to 2026; resolution: 60 m.
-- Time range: 2022-08-09 至 2026-08-31
+- Time range: 2022-08-09 to 2026-08-31
 
 ## Resolution and specifications
 
@@ -145,14 +151,14 @@ var dataset = ee.ImageCollection('NASA/EMIT/L2A/RFL');
 
 - License: proprietary
 - Keywords: daily, emit, nasa, reflectance, satellite-imagery
-- 数据引用：Green, R. (2022). EMIT L2A Estimated Surface Reflectance and Uncertainty and
+- Citation: Green, R. (2022). EMIT L2A Estimated Surface Reflectance and Uncertainty and
 Masks 60 m V001 [Data set]. NASA EOSDIS Land Processes Distributed Active
 Archive Center. Accessed 2024-06-14 from
 [https://doi.org/10.5067/EMIT/EMITL2ARFL.001](https://doi.org/10.5067/EMIT/EMITL2ARFL.001)
 
-- DOI：10.5067/EMIT/EMITL2ARFL.001
+- DOI: 10.5067/EMIT/EMITL2ARFL.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

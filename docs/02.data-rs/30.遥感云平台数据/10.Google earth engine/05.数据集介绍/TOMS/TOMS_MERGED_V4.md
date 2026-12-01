@@ -22,6 +22,12 @@ tags:
 
 # TOMS 与 OMI 合并臭氧数据 v4
 
+<!-- imgpipe:hero -->
+![TOMS 与 OMI 合并臭氧数据 v4 示例图](/img/datasets/c64a1cd2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TOMS/MERGED_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TOMS and OMI Merged Ozone Data v4
 
 ## 这是什么数据

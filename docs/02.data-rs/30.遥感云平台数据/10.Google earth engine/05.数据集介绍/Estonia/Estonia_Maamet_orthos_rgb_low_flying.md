@@ -15,6 +15,12 @@ tags:
 
 # 爱沙尼亚 RGB 低空正射影像
 
+<!-- imgpipe:hero -->
+![爱沙尼亚 RGB 低空正射影像 示例图](/img/datasets/e528fe2f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Estonia/Maamet/orthos/rgb_low_flying），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Estonia RGB low flying orthophotos
 
 ## 这是什么数据

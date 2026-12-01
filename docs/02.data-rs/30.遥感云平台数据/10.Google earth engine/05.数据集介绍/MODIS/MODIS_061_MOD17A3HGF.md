@@ -22,6 +22,12 @@ tags:
 
 # MOD17A3HGF.061 Terra 净初级生产填补年度全球 500 米
 
+<!-- imgpipe:hero -->
+![MOD17A3HGF.061 Terra 净初级生产填补年度全球 500 米 示例图](/img/datasets/912eee37.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD17A3HGF），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD17A3HGF.061: Terra Net Primary Production Gap-Filled Yearly Global 500m
 
 ## 这是什么数据

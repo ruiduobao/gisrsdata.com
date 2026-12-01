@@ -23,6 +23,12 @@ tags:
 
 # 再处理 GLDAS-2.0：全球陆地数据同化系统
 
+<!-- imgpipe:hero -->
+![再处理 GLDAS-2.0：全球陆地数据同化系统 示例图](/img/datasets/e83800ec.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GLDAS/V20/NOAH/G025/T3H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Reprocessed GLDAS-2.0: Global Land Data Assimilation System
 
 ## 这是什么数据

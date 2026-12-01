@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 容重（<2 毫米组分）
 
+<!-- imgpipe:hero -->
+![iSDAsoil 容重（<2 毫米组分） 示例图](/img/datasets/9e6d23d2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/bulk_density），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Bulk Density, <2mm Fraction
 
 ## 这是什么数据

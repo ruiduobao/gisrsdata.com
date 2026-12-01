@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # LANDFIRE VDep (Vegetation Departure) v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE VDep (Vegetation Departure) v1.4.0 sample image](/img/datasets/626007d9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDFIRE/Fire/VDep/v1_4_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: LANDFIRE VDep (Vegetation Departure) v1.4.0
 
 ## What this dataset is
@@ -64,7 +70,7 @@ The LANDIFRE Fire datasets include:
 ## Coverage and time range
 
 - Coverage: Coverage: contiguous US (CONUS); time: 2014; resolution: 30 m.
-- Time range: 2014-09-01 至 2014-09-01
+- Time range: 2014-09-01 to 2014-09-01
 
 ## Resolution and specifications
 
@@ -97,7 +103,7 @@ var dataset = ee.ImageCollection('LANDFIRE/Fire/VDep/v1_4_0');
 
 - License: proprietary
 - Keywords: doi, fire, landfire, nature-conservancy, usda, usgs, vegetation, wildfire
-- 数据引用：The suggested way to cite LANDFIRE products is specific to each product,
+- Citation: The suggested way to cite LANDFIRE products is specific to each product,
 so the model for citation is provided, with an example for a particular product.
 Producer. Year released. Product xxxxx:
 
@@ -117,7 +123,7 @@ Additional guidance on citation of LANDFIRE products can be found
 [here](https://landfire.gov/data/citation)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

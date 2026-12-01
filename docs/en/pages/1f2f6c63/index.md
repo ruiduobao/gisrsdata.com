@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SPOT Multispectral Pseudo Natural Color Imagery, Brazil
 
+<!-- imgpipe:hero -->
+![SPOT Multispectral Pseudo Natural Color Imagery, Brazil sample image](/img/datasets/1f2f6c63.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/MS_NC/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SPOT Multispectral Pseudo Natural Color Imagery 10-20m, Brazil
 
 ## What this dataset is
@@ -16,7 +22,7 @@ Google added a cloud mask band: polygons around clouds, wisps and shadows were m
 ## Coverage and time range
 
 - Coverage: Brazil
-- Time range: 2007-01-01 至 2009-11-26
+- Time range: 2007-01-01 to 2009-11-26
 
 ## Resolution and specifications
 
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/MS_NC/V1');
 
 - License: proprietary
 - Keywords: brazil, forest-code, google, rgb, satellite-imagery, spot
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

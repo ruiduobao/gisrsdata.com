@@ -23,6 +23,12 @@ tags:
 
 # MOD08_M3.061 Terra 大气月产品全球 1 度 CMG
 
+<!-- imgpipe:hero -->
+![MOD08_M3.061 Terra 大气月产品全球 1 度 CMG 示例图](/img/datasets/492818e5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD08_M3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD08_M3.061 Terra Atmosphere Monthly Global Product
 
 ## 这是什么数据

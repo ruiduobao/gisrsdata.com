@@ -22,6 +22,12 @@ tags:
 
 # MOD13Q1.006 Terra 植被指数 16 天全球 250 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MOD13Q1.006 Terra 植被指数 16 天全球 250 米（已弃用） 示例图](/img/datasets/7d865478.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD13Q1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD13Q1.006 Terra Vegetation Indices 16-Day Global 250m [deprecated]
 
 ## 这是什么数据

@@ -23,6 +23,12 @@ tags:
 
 # USGS Landsat 8 Collection 2 Tier 1 与实时数据原始景
 
+<!-- imgpipe:hero -->
+![USGS Landsat 8 Collection 2 Tier 1 与实时数据原始景 示例图](/img/datasets/46395cc0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/LC08/C02/T1_RT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：USGS Landsat 8 Collection 2 Tier 1 and Real-Time data Raw Scenes
 
 ## 这是什么数据

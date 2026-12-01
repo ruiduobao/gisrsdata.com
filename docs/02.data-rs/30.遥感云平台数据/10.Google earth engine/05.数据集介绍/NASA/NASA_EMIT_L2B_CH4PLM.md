@@ -16,6 +16,12 @@ tags:
 
 # 地球表面矿物尘源调查-甲烷羽流复合体
 
+<!-- imgpipe:hero -->
+![地球表面矿物尘源调查-甲烷羽流复合体 示例图](/img/datasets/bf7e283f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/EMIT/L2B/CH4PLM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Earth Surface Mineral Dust Source Investigation- Methane Plume Complexes
 
 ## 这是什么数据

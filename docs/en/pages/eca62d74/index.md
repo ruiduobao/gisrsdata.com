@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 8 Level 2, Collection 2, Tier 2
 
+<!-- imgpipe:hero -->
+![USGS Landsat 8 Level 2, Collection 2, Tier 2 sample image](/img/datasets/eca62d74.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LC08/C02/T2_L2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 8 Level 2, Collection 2, Tier 2
 
 ## What this dataset is
@@ -72,7 +78,7 @@ Data provider notes:
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2013 to present; resolution: 30 m.
-- Time range: 2013-03-18 至 2026-10-26
+- Time range: 2013-03-18 to 2026-10-26
 
 ## Resolution and specifications
 
@@ -123,7 +129,7 @@ var dataset = ee.ImageCollection('LANDSAT/LC08/C02/T2_L2');
 
 - License: proprietary
 - Keywords: cfmask, cloud, fmask, global, l8sr, landsat, lasrc, lc08, lst, reflectance, satellite-imagery, sr, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

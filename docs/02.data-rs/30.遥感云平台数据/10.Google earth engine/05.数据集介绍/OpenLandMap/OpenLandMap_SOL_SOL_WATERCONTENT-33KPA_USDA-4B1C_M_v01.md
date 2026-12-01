@@ -16,6 +16,12 @@ tags:
 
 # OpenLandMap 33kPa 土壤含水量（田间持水量）
 
+<!-- imgpipe:hero -->
+![OpenLandMap 33kPa 土壤含水量（田间持水量） 示例图](/img/datasets/cf9a4017.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_WATERCONTENT-33KPA_USDA-4B1C_M/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Soil Water Content at 33kPa (Field Capacity)
 
 ## 这是什么数据

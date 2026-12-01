@@ -23,6 +23,12 @@ tags:
 
 # CFSR：气候预报系统再分析（协调版）
 
+<!-- imgpipe:hero -->
+![CFSR：气候预报系统再分析（协调版） 示例图](/img/datasets/a2388741.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CFSR_HARMONIZED），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CFSR: Climate Forecast System Reanalysis Harmonized
 
 ## 这是什么数据

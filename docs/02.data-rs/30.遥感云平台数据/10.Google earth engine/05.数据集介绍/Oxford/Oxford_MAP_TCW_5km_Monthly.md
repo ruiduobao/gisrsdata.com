@@ -17,6 +17,12 @@ tags:
 
 # 牛津 MAP TCW：疟疾地图项目间隙填充缨帽湿度 [已弃用]
 
+<!-- imgpipe:hero -->
+![牛津 MAP TCW：疟疾地图项目间隙填充缨帽湿度 [已弃用] 示例图](/img/datasets/cac49666.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/TCW_5km_Monthly），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Oxford MAP TCW: Malaria Atlas Project Gap-Filled Tasseled Cap Wetness [deprecated]
 
 ## 这是什么数据

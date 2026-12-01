@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRIDMET DROUGHT: CONUS Drought Indices
 
+<!-- imgpipe:hero -->
+![GRIDMET DROUGHT: CONUS Drought Indices sample image](/img/datasets/f6533466.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GRIDMET/DROUGHT); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRIDMET DROUGHT: CONUS Drought Indices
 
 ## What this dataset is
@@ -73,7 +79,7 @@ status='permanent'.
 ## Coverage and time range
 
 - Coverage: CONUS (contiguous United States)
-- Time range: 1980-01-05 至 2026-10-22
+- Time range: 1980-01-05 to 2026-10-22
 
 ## Resolution and specifications
 
@@ -131,13 +137,13 @@ var dataset = ee.ImageCollection('GRIDMET/DROUGHT');
 
 - License: proprietary
 - Keywords: climate, climatic-water-balance, conus, crop, drought, eddi, evapotranspiration, geophysical, gridmet, merced, metdata, palmer, pdsi, precipitation, spei, spi, surface-ground-water, water-vapor
-- 数据引用：Abatzoglou J. T., Development of gridded surface meteorological data for
+- Citation: Abatzoglou J. T., Development of gridded surface meteorological data for
 ecological applications and modelling, International Journal of
 Climatology. (2012)
 [doi:10.1002/joc.3413](https://doi.org/10.1002/joc.3413)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

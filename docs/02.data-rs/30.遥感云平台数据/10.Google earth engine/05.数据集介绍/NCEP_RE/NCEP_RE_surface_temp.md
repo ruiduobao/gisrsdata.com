@@ -19,6 +19,12 @@ tags:
 
 # NCEP/NCAR 再分析数据：地表温度 [已弃用]
 
+<!-- imgpipe:hero -->
+![NCEP/NCAR 再分析数据：地表温度 [已弃用] 示例图](/img/datasets/9635d04b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NCEP_RE/surface_temp），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NCEP/NCAR Reanalysis Data, Surface Temperature [deprecated]
 
 ## 这是什么数据

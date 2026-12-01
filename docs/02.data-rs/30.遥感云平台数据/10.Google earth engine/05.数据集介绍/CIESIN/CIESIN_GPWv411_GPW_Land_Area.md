@@ -15,6 +15,12 @@ tags:
 
 # 全球网格人口 GPWv4.11：陆地面积
 
+<!-- imgpipe:hero -->
+![全球网格人口 GPWv4.11：陆地面积 示例图](/img/datasets/2bf0e5fc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CIESIN/GPWv411/GPW_Land_Area），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPWv411: Land Area (Gridded Population of the World Version 4.11)
 
 ## 这是什么数据

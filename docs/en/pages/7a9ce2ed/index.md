@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MCD12Q2.006 Land Cover Dynamics Yearly Global 500m
 
+<!-- imgpipe:hero -->
+![MCD12Q2.006 Land Cover Dynamics Yearly Global 500m sample image](/img/datasets/7a9ce2ed.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MCD12Q2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MCD12Q2.006 Land Cover Dynamics Yearly Global 500m
 
 ## What this dataset is
@@ -33,7 +39,7 @@ the year directly preceding or following the product year.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2001 to 2025; resolution: 500 m.
-- Time range: 2001-01-01 至 2025-01-01
+- Time range: 2001-01-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -90,12 +96,12 @@ var dataset = ee.ImageCollection('MODIS/061/MCD12Q2');
 
 - License: proprietary
 - Keywords: evi, global, landuse-landcover, modis, onset-greenness, phenology, usgs, yearly
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MCD12Q2.061
+- DOI: 10.5067/MODIS/MCD12Q2.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

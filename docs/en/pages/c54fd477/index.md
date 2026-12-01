@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Open Buildings Temporal V1
 
+<!-- imgpipe:hero -->
+![Open Buildings Temporal V1 sample image](/img/datasets/c54fd477.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/Research/open-buildings-temporal/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Open Buildings Temporal V1
 
 ## What this dataset is
@@ -41,7 +47,7 @@ using a single frame of 4 m resolution imagery.</small>
 ## Coverage and time range
 
 - Coverage: Africa, South Asia, South-East Asia, Latin America and the Caribbean
-- Time range: 2016-06-30 至 2023-06-30
+- Time range: 2016-06-30 to 2023-06-30
 
 ## Resolution and specifications
 
@@ -76,13 +82,13 @@ var dataset = ee.ImageCollection('GOOGLE/Research/open-buildings-temporal/v1');
 
 - License: CC-BY-4.0
 - Keywords: africa, annual, asia, building-height, built-up, height, high-resolution, open-buildings, population, south-asia, southeast-asia
-- 数据引用：Wojciech Sirko, Emmanuel Asiedu Brempong, Juliana T. C. Marcos, Abigail
+- Citation: Wojciech Sirko, Emmanuel Asiedu Brempong, Juliana T. C. Marcos, Abigail
 Annkah, Abel Korme, Mohammed Alewi Hassen, Krishna Sapkota, Tomer Shekel,
 Abdoulaye Diack, Sella Nevo, Jason Hickey, John Quinn. [High-Resolution
 Building and Road Detection from Sentinel-2](https://arxiv.org/abs/2310.11622), 2023.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

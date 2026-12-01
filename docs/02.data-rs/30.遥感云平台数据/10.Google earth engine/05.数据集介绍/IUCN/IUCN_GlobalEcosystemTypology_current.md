@@ -15,6 +15,12 @@ tags:
 
 # IUCN 全球生态系统类型学三级 v1.0
 
+<!-- imgpipe:hero -->
+![IUCN 全球生态系统类型学三级 v1.0 示例图](/img/datasets/fa6b2b5d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IUCN/GlobalEcosystemTypology/current），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：IUCN Global Ecosystem Typology Level 3: 1.0
 
 ## 这是什么数据

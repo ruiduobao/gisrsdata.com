@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Friction Surface 2015 [deprecated]
 
+<!-- imgpipe:hero -->
+![Global Friction Surface 2015 [deprecated] sample image](/img/datasets/b510ae4f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Oxford/MAP/friction_surface_2015_v1_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Friction Surface 2015 [deprecated]
 
 ## What this dataset is
@@ -41,7 +47,7 @@ in the referenced paper.
 ## Coverage and time range
 
 - Coverage: Spatial: global land (85°N to 60°S); temporal: 2015; resolution: 927.67 m.
-- Time range: 2015-01-01 至 2016-01-01
+- Time range: 2015-01-01 to 2016-01-01
 
 ## Resolution and specifications
 
@@ -73,7 +79,7 @@ var dataset = ee.Image('Oxford/MAP/friction_surface_2015_v1_0');
 
 - License: CC-BY-4.0
 - Keywords: accessibility, friction, jrc, map, oxford, population, twente
-- 数据引用：D.J. Weiss, A. Nelson, H.S. Gibson, W. Temperley, S. Peedell, A.
+- Citation: D.J. Weiss, A. Nelson, H.S. Gibson, W. Temperley, S. Peedell, A.
 Lieber, M. Hancher, E. Poyart, S. Belchior, N. Fullman, B. Mappin,
 U. Dalrymple, J. Rozier, T.C.D. Lucas, R.E. Howes, L.S. Tusting,
 S.Y. Kang, E. Cameron, D. Bisanzio, K.E. Battle, S. Bhatt, and
@@ -82,7 +88,7 @@ in accessibility in 2015. Nature (2018).
 [doi:10.1038/nature25181](https://doi.org/10.1038/nature25181)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

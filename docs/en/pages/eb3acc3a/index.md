@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Australian 5 m DEM (from LiDAR)
 
+<!-- imgpipe:hero -->
+![Australian 5 m DEM (from LiDAR) sample image](/img/datasets/eb3acc3a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AU/GA/AUSTRALIA_5M_DEM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Australian 5M DEM
 
 ## What this dataset is
@@ -16,7 +22,7 @@ The product is a long-term collaboration between Geoscience Australia, the Coope
 ## Coverage and time range
 
 - Coverage: Australia (populated coastal zone, Murray–Darling Basin floodplains, major and minor population centres)
-- Time range: 2015-12-01 至 2015-12-01
+- Time range: 2015-12-01 to 2015-12-01
 
 ## Resolution and specifications
 
@@ -49,12 +55,12 @@ var dataset = ee.ImageCollection('AU/GA/AUSTRALIA_5M_DEM');
 
 - License: CC-BY-4.0
 - Keywords: australia, dem, elevation, elevation-topography, ga, geophysical, geoscience-australia, lidar
-- 数据引用：Geoscience Australia, 2015. Digital Elevation Model (DEM) of Australia
+- Citation: Geoscience Australia, 2015. Digital Elevation Model (DEM) of Australia
 derived from LiDAR 5 Metre Grid. Geoscience Australia, Canberra.
 
-- DOI：10.4225/25/5652419862E23
+- DOI: 10.4225/25/5652419862E23
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

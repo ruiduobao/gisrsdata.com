@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TEMPO gridded ozone total column V03 (PROVISIONAL) [deprecated]
 
+<!-- imgpipe:hero -->
+![TEMPO gridded ozone total column V03 (PROVISIONAL) [deprecated] sample image](/img/datasets/611f8aee.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/TEMPO/O3_L3_QA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TEMPO gridded ozone total column V03 (PROVISIONAL) [deprecated]
 
 ## What this dataset is
@@ -33,7 +39,7 @@ screened for common retrieval anomalies and extreme geometries.
 ## Coverage and time range
 
 - Coverage: Coverage: North America; time span: 2023 to 2025; resolution: 2,226 m.
-- Time range: 2023-08-02 至 2025-09-16
+- Time range: 2023-08-02 to 2025-09-16
 
 ## Resolution and specifications
 
@@ -84,13 +90,13 @@ var dataset = ee.ImageCollection('NASA/TEMPO/O3_L3_QA');
 
 - License: proprietary
 - Keywords: air-quality, nasa, ozone, pollution, satellite-imagery, tempo, tropomi
-- 数据引用：NASA/LARC/SD/ASDC.(2024). TEMPO gridded ozone total column V03 (PROVISIONAL)
+- Citation: NASA/LARC/SD/ASDC.(2024). TEMPO gridded ozone total column V03 (PROVISIONAL)
 [Data set]. NASA Langley Atmospheric Science Data Center DAAC.
 Retrieved from [10.5067/IS-40e/TEMPO/O3TOT_L3.003](https://doi.org/10.5067/IS-40e/TEMPO/O3TOT_L3.003)
 
-- DOI：10.5067/IS-40e/TEMPO/O3TOT_L3.003
+- DOI: 10.5067/IS-40e/TEMPO/O3TOT_L3.003
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

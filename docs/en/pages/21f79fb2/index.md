@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Latvia RGB orthophotos
 
+<!-- imgpipe:hero -->
+![Latvia RGB orthophotos sample image](/img/datasets/21f79fb2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Latvia/Maamet/orthos/rgb); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Latvia RGB orthophotos
 
 ## What this dataset is
@@ -24,7 +30,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Coverage: all of Latvia; time span: 2007 to 2018; resolution: 0.2 m.
-- Time range: 2007-01-01 至 2018-01-01
+- Time range: 2007-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -59,9 +65,9 @@ var dataset = ee.ImageCollection('Latvia/Maamet/orthos/rgb');
 
 - License: CC-BY-4.0
 - Keywords: latvia, orthophotos, rgb
-- 数据引用：Latvijas Geospatial Information Agency
+- Citation: Latvijas Geospatial Information Agency
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Canada AAFC Annual Crop Inventory
 
+<!-- imgpipe:hero -->
+![Canada AAFC Annual Crop Inventory sample image](/img/datasets/ad6873e3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AAFC/ACI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Canada AAFC Annual Crop Inventory
 
 ## What this dataset is
@@ -16,7 +22,7 @@ The 2009 and 2010 editions focused on the Prairie Provinces, applying a decision
 ## Coverage and time range
 
 - Coverage: Canada (Prairie Provinces in 2009–2010, later extended to other provinces)
-- Time range: 2009-01-01 至 2025-01-01
+- Time range: 2009-01-01 to 2025-01-01
 - Cadence: Annual
 
 ## Resolution and specifications
@@ -50,9 +56,9 @@ var dataset = ee.ImageCollection('AAFC/ACI');
 
 - License: OGL-Canada-2.0
 - Keywords: aafc, agriculture, canada, crop, landcover
-- 数据引用：Agriculture and Agri-Food Canada Annual Crop Inventory. {YEAR}
+- Citation: Agriculture and Agri-Food Canada Annual Crop Inventory. {YEAR}
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

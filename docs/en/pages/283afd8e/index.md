@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD09A1.005 Surface Reflectance 8-Day Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD09A1.005 Surface Reflectance 8-Day Global 500m [deprecated] sample image](/img/datasets/283afd8e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MOD09A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD09A1.005 Surface Reflectance 8-Day Global 500m [deprecated]
 
 ## What this dataset is
@@ -30,7 +36,7 @@ Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2017; resolution: 500 m.
-- Time range: 2000-02-18 至 2017-03-22
+- Time range: 2000-02-18 to 2017-03-22
 
 ## Resolution and specifications
 
@@ -75,7 +81,7 @@ var dataset = ee.ImageCollection('MODIS/MOD09A1');
 
 - License: proprietary
 - Keywords: 8-day, global, mod09a1, modis, satellite-imagery, surface-reflectance, terra
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

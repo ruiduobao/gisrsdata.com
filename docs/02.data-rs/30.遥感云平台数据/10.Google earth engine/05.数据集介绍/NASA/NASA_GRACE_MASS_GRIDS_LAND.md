@@ -22,6 +22,12 @@ tags:
 
 # GRACE 月度质量格网 - 陆地 [已弃用]
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网 - 陆地 [已弃用] 示例图](/img/datasets/89809ce5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS/LAND），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids - Land [deprecated]
 
 ## 这是什么数据

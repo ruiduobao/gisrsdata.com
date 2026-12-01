@@ -21,6 +21,12 @@ tags:
 
 # 全球 SRTM 连续热量-日照负荷指数（CHILI）
 
+<!-- imgpipe:hero -->
+![全球 SRTM 连续热量-日照负荷指数（CHILI） 示例图](/img/datasets/d904a592.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/SRTM_CHILI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global SRTM CHILI (Continuous Heat-Insolation Load Index)
 
 ## 这是什么数据

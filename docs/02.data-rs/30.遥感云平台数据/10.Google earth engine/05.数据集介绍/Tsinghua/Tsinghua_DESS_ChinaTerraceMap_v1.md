@@ -19,6 +19,12 @@ tags:
 
 # DESS 中国梯田图 v1
 
+<!-- imgpipe:hero -->
+![DESS 中国梯田图 v1 示例图](/img/datasets/3c0d1c61.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Tsinghua/DESS/ChinaTerraceMap/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：DESS China Terrace Map v1
 
 ## 这是什么数据

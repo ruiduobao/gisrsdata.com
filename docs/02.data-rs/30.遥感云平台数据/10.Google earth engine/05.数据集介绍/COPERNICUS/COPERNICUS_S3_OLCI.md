@@ -19,6 +19,12 @@ tags:
 
 # 哨兵-3 OLCI 全分辨率辐亮度
 
+<!-- imgpipe:hero -->
+![哨兵-3 OLCI 全分辨率辐亮度 示例图](/img/datasets/e7ebe842.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S3/OLCI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-3 OLCI EFR: Ocean and Land Color Instrument Earth Observation Full Resolution
 
 ## 这是什么数据

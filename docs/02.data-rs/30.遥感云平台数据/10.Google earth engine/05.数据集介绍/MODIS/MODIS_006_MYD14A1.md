@@ -19,6 +19,12 @@ tags:
 
 # MYD14A1.006 Aqua 热异常与火日产品全球 1 公里（已弃用）
 
+<!-- imgpipe:hero -->
+![MYD14A1.006 Aqua 热异常与火日产品全球 1 公里（已弃用） 示例图](/img/datasets/488b79dc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MYD14A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD14A1.006: Aqua Thermal Anomalies & Fire Daily Global 1km [deprecated]
 
 ## 这是什么数据

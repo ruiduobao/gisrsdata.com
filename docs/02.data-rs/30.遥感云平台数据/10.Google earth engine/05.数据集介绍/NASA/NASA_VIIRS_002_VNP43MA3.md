@@ -19,6 +19,12 @@ tags:
 
 # VNP43MA3：BRDF/反照率逐日三级全球 1 千米 SIN 格网
 
+<!-- imgpipe:hero -->
+![VNP43MA3：BRDF/反照率逐日三级全球 1 千米 SIN 格网 示例图](/img/datasets/86f9040c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP43MA3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP43MA3: BRDF/Albedo Daily L3 Global 1km SIN Grid
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Breathing Earth System Simulator (BESS) Radiation v1
 
+<!-- imgpipe:hero -->
+![Breathing Earth System Simulator (BESS) Radiation v1 sample image](/img/datasets/39b2b51f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (SNU/ESL/BESS/Rad/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Breathing Earth System Simulator (BESS) Radiation v1
 
 ## What this dataset is
@@ -27,7 +33,7 @@ Publications:
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2001 to 2021 (daily); resolution: 5,500 m.
-- Time range: 2001-01-01 至 2021-12-31
+- Time range: 2001-01-01 to 2021-12-31
 
 ## Resolution and specifications
 
@@ -62,7 +68,7 @@ var dataset = ee.ImageCollection('SNU/ESL/BESS/Rad/v1');
 
 - License: CC-BY-4.0
 - Keywords: climate, evapotranspiration, gpp, modis-derived, par, radiation, shortwave, weather-and-climate
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

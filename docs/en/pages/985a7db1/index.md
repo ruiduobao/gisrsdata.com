@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP22Q2: Land Surface Phenology Yearly L3 Global 500m SIN Grid [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP22Q2: Land Surface Phenology Yearly L3 Global 500m SIN Grid [deprecated] sample image](/img/datasets/985a7db1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP22Q2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP22Q2: Land Surface Phenology Yearly L3 Global 500m SIN Grid [deprecated]
 
 ## What this dataset is
@@ -34,7 +40,7 @@ product.
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2013 to 2022 (yearly); resolution: 500 m.
-- Time range: 2013-01-01 至 2022-01-01
+- Time range: 2013-01-01 to 2022-01-01
 
 ## Resolution and specifications
 
@@ -108,12 +114,12 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP22Q2');
 
 - License: proprietary
 - Keywords: land, nasa, ndvi, noaa, npp, onset-greenness, phenology, surface, vegetation, vegetation-indices, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP22Q2.001
+- DOI: 10.5067/VIIRS/VNP22Q2.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TerraClimate:  Monthly Climate and Climatic Water Balance for Global Terrestrial Surfaces, University of Idaho
 
+<!-- imgpipe:hero -->
+![TerraClimate:  Monthly Climate and Climatic Water Balance for Global Terrestrial Surfaces, University of Idaho sample image](/img/datasets/a996bfa2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IDAHO_EPSCOR/TERRACLIMATE); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TerraClimate:  Monthly Climate and Climatic Water Balance for Global Terrestrial Surfaces, University of Idaho
 
 ## What this dataset is
@@ -57,7 +63,7 @@ Data Limitations:
 ## Coverage and time range
 
 - Coverage: Global terrestrial surfaces
-- Time range: 1958-01-01 至 2024-12-01
+- Time range: 1958-01-01 to 2024-12-01
 
 ## Resolution and specifications
 
@@ -103,13 +109,13 @@ var dataset = ee.ImageCollection('IDAHO_EPSCOR/TERRACLIMATE');
 
 - License: CC0-1.0
 - Keywords: climate, drought, evapotranspiration, geophysical, global, merced, monthly, palmer, pdsi, precipitation, runoff, temperature, vapor, water-vapor, weather-and-climate, wind
-- 数据引用：Abatzoglou, J.T., S.Z. Dobrowski, S.A. Parks, K.C. Hegewisch, 2018,
+- Citation: Abatzoglou, J.T., S.Z. Dobrowski, S.A. Parks, K.C. Hegewisch, 2018,
 Terraclimate, a high-resolution global dataset of monthly climate and
 climatic water balance from 1958-2015, Scientific Data 5:170191,
 [doi:10.1038/sdata.2017.191](https://doi.org/10.1038/sdata.2017.191)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

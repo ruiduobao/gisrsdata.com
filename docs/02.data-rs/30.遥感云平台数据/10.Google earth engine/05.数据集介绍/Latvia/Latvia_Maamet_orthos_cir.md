@@ -14,6 +14,12 @@ tags:
 
 # 拉脱维亚彩红外（CIR）正射影像
 
+<!-- imgpipe:hero -->
+![拉脱维亚彩红外（CIR）正射影像 示例图](/img/datasets/7a7e34c9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Latvia/Maamet/orthos/cir），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Latvia Color InfraRed (CIR) orthophotos
 
 ## 这是什么数据

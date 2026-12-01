@@ -23,6 +23,12 @@ tags:
 
 # MYD17A2H.061：Aqua 总初级生产力 8 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MYD17A2H.061：Aqua 总初级生产力 8 天全球 500 米 示例图](/img/datasets/21c4abb2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD17A2H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD17A2H.061: Aqua Gross Primary Productivity 8-Day Global 500m
 
 ## 这是什么数据

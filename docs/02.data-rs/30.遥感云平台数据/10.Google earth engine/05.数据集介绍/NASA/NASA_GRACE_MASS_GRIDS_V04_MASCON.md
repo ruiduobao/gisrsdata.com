@@ -20,6 +20,12 @@ tags:
 
 # GRACE 月度质量格网版本 6.3 第 4 版 - 全球 Mascons
 
+<!-- imgpipe:hero -->
+![GRACE 月度质量格网版本 6.3 第 4 版 - 全球 Mascons 示例图](/img/datasets/180b7c10.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GRACE/MASS_GRIDS_V04/MASCON），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GRACE Monthly Mass Grids Release 6.3 Version 4 - Global Mascons
 
 ## 这是什么数据

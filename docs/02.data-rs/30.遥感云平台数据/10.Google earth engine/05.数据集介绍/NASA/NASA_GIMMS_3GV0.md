@@ -18,6 +18,12 @@ tags:
 
 # GIMMS 源自 AVHRR 传感器的 NDVI（第三代）
 
+<!-- imgpipe:hero -->
+![GIMMS 源自 AVHRR 传感器的 NDVI（第三代） 示例图](/img/datasets/07e994dd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GIMMS/3GV0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GIMMS NDVI From AVHRR Sensors (3rd Generation)
 
 ## 这是什么数据

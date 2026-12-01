@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global population surfaces 1975-2030 (P2023A)
 
+<!-- imgpipe:hero -->
+![GHSL: Global population surfaces 1975-2030 (P2023A) sample image](/img/datasets/cf948667.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_POP); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global population surfaces 1975-2030 (P2023A)
 
 ## What this dataset is
@@ -29,7 +35,7 @@ Regional and Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 1975 to 2030 (5-year intervals; 2025/2030 are projections); resolution: 100 m.
-- Time range: 1975-01-01 至 2030-12-31
+- Time range: 1975-01-01 to 2030-12-31
 
 ## Resolution and specifications
 
@@ -62,9 +68,9 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_POP');
 
 - License: proprietary
 - Keywords: ciesin-derived, ghsl, jrc, population, sdg
-- DOI：10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE
+- DOI: 10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

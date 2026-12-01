@@ -13,6 +13,12 @@ tags:
 
 # 全球海表盐度与海表密度近实时逐日分析
 
+<!-- imgpipe:hero -->
+![全球海表盐度与海表密度近实时逐日分析 示例图](/img/datasets/f9c69da9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Near Real Time
 
 ## 这是什么数据

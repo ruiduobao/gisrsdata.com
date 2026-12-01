@@ -20,6 +20,12 @@ tags:
 
 # 哨兵-1 SAR GRD：C 波段地距探测（对数尺度）
 
+<!-- imgpipe:hero -->
+![哨兵-1 SAR GRD：C 波段地距探测（对数尺度） 示例图](/img/datasets/5986ee6b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S1_GRD），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-1 SAR GRD: C-band Synthetic Aperture Radar Ground Range Detected, log scaling
 
 ## 这是什么数据

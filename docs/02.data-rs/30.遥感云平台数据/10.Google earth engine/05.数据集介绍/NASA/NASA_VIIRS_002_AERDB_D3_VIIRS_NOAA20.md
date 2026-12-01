@@ -18,6 +18,12 @@ tags:
 
 # AERDB_D3_VIIRS_NOAA20.002：VIIRS/NOAA-20 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网
 
+<!-- imgpipe:hero -->
+![AERDB_D3_VIIRS_NOAA20.002：VIIRS/NOAA-20 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网 示例图](/img/datasets/fa53b9c1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
 ## 这是什么数据

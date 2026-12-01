@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR) [deprecated]
 
+<!-- imgpipe:hero -->
+![Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR) [deprecated] sample image](/img/datasets/62853b7b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S2_SR); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR) [deprecated]
 
 ## What this dataset is
@@ -26,7 +32,7 @@ For more details on Sentinel-2 radiometric resolution, [see this page](https://s
 ## Coverage and time range
 
 - Coverage: Global land and coastal areas
-- Time range: 2017-03-28 至 2026-11-03
+- Time range: 2017-03-28 to 2026-11-03
 
 ## Resolution and specifications
 
@@ -83,7 +89,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S2_SR');
 
 - License: proprietary
 - Keywords: copernicus, esa, eu, msi, reflectance, satellite-imagery, sentinel, sr
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -14,6 +14,12 @@ tags:
 
 # MCD18C2.061 光合有效辐射日 3 小时（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD18C2.061 光合有效辐射日 3 小时（已弃用） 示例图](/img/datasets/8fba3263.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD18C2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD18C2.061 Photosynthetically Active Radiation Daily 3-Hour [deprecated]
 
 ## 这是什么数据

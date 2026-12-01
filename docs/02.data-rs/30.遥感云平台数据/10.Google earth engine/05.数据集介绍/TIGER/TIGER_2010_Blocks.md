@@ -19,6 +19,12 @@ tags:
 
 # TIGER：美国人口普查街区
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查街区 示例图](/img/datasets/86b83027.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2010/Blocks），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census Blocks
 
 ## 这是什么数据

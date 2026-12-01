@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR: Ocean Heat Fluxes, Version 2
 
+<!-- imgpipe:hero -->
+![NOAA CDR: Ocean Heat Fluxes, Version 2 sample image](/img/datasets/ab47b752.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/HEAT_FLUXES/V2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR: Ocean Heat Fluxes, Version 2
 
 ## What this dataset is
@@ -20,7 +26,7 @@ emulator of the TOGA-COARE Bulk Air-Sea Flux Algorithm.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1988 to 2021; resolution: 27,830 m.
-- Time range: 1988-01-01 至 2021-08-31
+- Time range: 1988-01-01 to 2021-08-31
 
 ## Resolution and specifications
 
@@ -55,14 +61,14 @@ var dataset = ee.ImageCollection('NOAA/CDR/HEAT_FLUXES/V2');
 
 - License: proprietary
 - Keywords: atmospheric, cdr, flux, heat, hourly, noaa, oceans, osb
-- 数据引用：Clayson, Carol Anne, Brown, Jeremiah, and NOAA CDR Program (2016). NOAA
+- Citation: Clayson, Carol Anne, Brown, Jeremiah, and NOAA CDR Program (2016). NOAA
 Climate Data Record Ocean Surface Bundle (OSB) Climate Data Record (CDR) of
 Ocean Heat Fluxes, Version 2. [indicate subset used]. NOAA National Climatic
 Data Center. [doi:10.7289/V59K4885](https://doi.org/10.7289/V59K4885).
 
-- DOI：10.7289/V59K4885
+- DOI: 10.7289/V59K4885
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

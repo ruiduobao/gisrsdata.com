@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Dynamic World V1
 
+<!-- imgpipe:hero -->
+![Dynamic World V1 sample image](/img/datasets/a78539ca.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/DYNAMICWORLD/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Dynamic World V1
 
 ## What this dataset is
@@ -49,7 +55,7 @@ estimated "probability" of the top-1 prediction.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2015-06-27 至 2026-11-02
+- Time range: 2015-06-27 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -91,13 +97,13 @@ var dataset = ee.ImageCollection('GOOGLE/DYNAMICWORLD/V1');
 
 - License: CC-BY-4.0
 - Keywords: global, google, landcover, landuse, landuse-landcover, nrt, sentinel2-derived
-- 数据引用：Brown, C.F., Brumby, S.P., Guzder-Williams, B. et al. Dynamic World, Near
+- Citation: Brown, C.F., Brumby, S.P., Guzder-Williams, B. et al. Dynamic World, Near
 real-time global 10 m land use land cover mapping. Sci Data 9, 251 (2022).
 [doi:10.1038/s41597-022-01307-4](https://doi.org/10.1038/s41597-022-01307-4)
 
-- DOI：10.1038/s41597-022-01307-4
+- DOI: 10.1038/s41597-022-01307-4
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

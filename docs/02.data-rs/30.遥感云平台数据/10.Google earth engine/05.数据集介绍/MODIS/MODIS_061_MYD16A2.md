@@ -17,6 +17,12 @@ tags:
 
 # MYD16A2.061：Aqua 净蒸散 8 天 L4 全球 500 米 SIN 格网 V061
 
+<!-- imgpipe:hero -->
+![MYD16A2.061：Aqua 净蒸散 8 天 L4 全球 500 米 SIN 格网 V061 示例图](/img/datasets/ddb320e1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD16A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD16A2.061: Aqua Net Evapotranspiration 8-Day L4 Global 500m SIN Grid V061
 
 ## 这是什么数据

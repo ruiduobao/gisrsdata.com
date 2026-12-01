@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # USGS Landsat 9 Collection 2 Tier 1 TOA Reflectance
 
+<!-- imgpipe:hero -->
+![USGS Landsat 9 Collection 2 Tier 1 TOA Reflectance sample image](/img/datasets/1f26c0ae.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/LC09/C02/T1_TOA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: USGS Landsat 9 Collection 2 Tier 1 TOA Reflectance
 
 ## What this dataset is
@@ -39,7 +45,7 @@ delay from Real-Time to Tier 1 or Tier 2 is between 14 and 26 days.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2021 to present; resolution: 15-100 m (multispectral 30 m).
-- Time range: 2021-10-31 至 2026-11-02
+- Time range: 2021-10-31 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -87,7 +93,7 @@ var dataset = ee.ImageCollection('LANDSAT/LC09/C02/T1_TOA');
 
 - License: PDDL-1.0
 - Keywords: c2, global, landsat, satellite-imagery, toa, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

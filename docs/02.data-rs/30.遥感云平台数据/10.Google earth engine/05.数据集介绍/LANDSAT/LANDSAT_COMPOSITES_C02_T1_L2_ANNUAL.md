@@ -16,6 +16,12 @@ tags:
 
 # Landsat Collection 2 Tier 1 二级 年度合成
 
+<!-- imgpipe:hero -->
+![Landsat Collection 2 Tier 1 二级 年度合成 示例图](/img/datasets/ed17e820.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/COMPOSITES/C02/T1_L2_ANNUAL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Collection 2 Tier 1 Level 2 Annual Composite
 
 ## 这是什么数据

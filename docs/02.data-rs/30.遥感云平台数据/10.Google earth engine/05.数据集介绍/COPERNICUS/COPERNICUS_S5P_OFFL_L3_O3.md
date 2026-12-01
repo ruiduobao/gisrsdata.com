@@ -22,6 +22,12 @@ tags:
 
 # 哨兵-5P 离线臭氧（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 离线臭氧（L3） 示例图](/img/datasets/5956539a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/OFFL/L3_O3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P OFFL O3: Offline Ozone
 
 ## 这是什么数据

@@ -16,6 +16,12 @@ tags:
 
 # HLSS30：HLS Sentinel-2 地表反射率全球 30 米
 
+<!-- imgpipe:hero -->
+![HLSS30：HLS Sentinel-2 地表反射率全球 30 米 示例图](/img/datasets/5c17c33d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/HLS/HLSS30/v002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：HLSS30: HLS Sentinel-2 Multi-spectral Instrument Surface Reflectance Daily Global 30m
 
 ## 这是什么数据

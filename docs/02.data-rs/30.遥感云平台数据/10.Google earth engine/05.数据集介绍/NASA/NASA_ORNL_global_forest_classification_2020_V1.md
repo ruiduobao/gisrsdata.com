@@ -21,6 +21,12 @@ tags:
 
 # 全球 2020 森林分类（IPCC 地上生物量一级估计）V1
 
+<!-- imgpipe:hero -->
+![全球 2020 森林分类（IPCC 地上生物量一级估计）V1 示例图](/img/datasets/750f4ec5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ORNL/global_forest_classification_2020/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global 2020 Forest Classification for IPCC Aboveground Biomass Tier 1 Estimates, V1
 
 ## 这是什么数据

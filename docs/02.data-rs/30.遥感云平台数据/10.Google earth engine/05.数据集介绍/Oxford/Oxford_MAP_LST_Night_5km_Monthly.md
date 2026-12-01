@@ -16,6 +16,12 @@ tags:
 
 # 牛津 MAP LST：疟疾地图项目间隙填充夜间地表温度 [已弃用]
 
+<!-- imgpipe:hero -->
+![牛津 MAP LST：疟疾地图项目间隙填充夜间地表温度 [已弃用] 示例图](/img/datasets/4b12bcbe.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/LST_Night_5km_Monthly），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Oxford MAP LST: Malaria Atlas Project Gap-Filled Nighttime Land Surface Temperature [deprecated]
 
 ## 这是什么数据

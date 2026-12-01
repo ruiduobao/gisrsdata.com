@@ -20,6 +20,12 @@ tags:
 
 # MCD43A1.005 BRDF-反照率模型参数 16 天 L3 全球 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MCD43A1.005 BRDF-反照率模型参数 16 天 L3 全球 500 米 [已弃用] 示例图](/img/datasets/93efe7d4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MCD43A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43A1.005 BRDF-Albedo Model Parameters 16-Day L3 Global 500m [deprecated]
 
 ## 这是什么数据

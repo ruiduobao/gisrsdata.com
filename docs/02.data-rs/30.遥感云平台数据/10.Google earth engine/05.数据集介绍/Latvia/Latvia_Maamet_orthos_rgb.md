@@ -14,6 +14,12 @@ tags:
 
 # 拉脱维亚 RGB 正射影像
 
+<!-- imgpipe:hero -->
+![拉脱维亚 RGB 正射影像 示例图](/img/datasets/21f79fb2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Latvia/Maamet/orthos/rgb），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Latvia RGB orthophotos
 
 ## 这是什么数据

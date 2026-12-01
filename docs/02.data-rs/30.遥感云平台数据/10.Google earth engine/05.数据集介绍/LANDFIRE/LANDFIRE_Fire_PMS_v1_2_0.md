@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE PMS（混合严重度火百分比）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE PMS（混合严重度火百分比）v1.2.0 示例图](/img/datasets/d008693d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/PMS/v1_2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE PMS (Percent of Mixed-severity Fire) v1.2.0
 
 ## 这是什么数据

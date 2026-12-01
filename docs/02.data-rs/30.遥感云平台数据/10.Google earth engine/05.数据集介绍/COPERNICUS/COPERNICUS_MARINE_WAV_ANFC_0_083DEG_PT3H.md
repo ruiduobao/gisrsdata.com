@@ -15,6 +15,12 @@ tags:
 
 # 全球海洋波浪分析与预报（每 3 小时）
 
+<!-- imgpipe:hero -->
+![全球海洋波浪分析与预报（每 3 小时） 示例图](/img/datasets/55cf916d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/WAV/ANFC_0_083DEG_PT3H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Ocean Waves Analysis and Forecast 
 
 ## 这是什么数据

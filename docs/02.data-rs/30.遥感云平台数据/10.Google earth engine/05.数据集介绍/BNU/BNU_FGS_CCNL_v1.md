@@ -21,6 +21,12 @@ tags:
 
 # 全球一致校正夜间灯光 CCNL（1992–2013）
 
+<!-- imgpipe:hero -->
+![全球一致校正夜间灯光 CCNL（1992–2013） 示例图](/img/datasets/c2c834f0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（BNU/FGS/CCNL/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CCNL: Consistent and Corrected Nighttime Light Dataset from DMSP-OLS (1992-2013) v1
 
 ## 这是什么数据

@@ -18,6 +18,12 @@ tags:
 
 # 哨兵-2 MSI 一级 C 大气顶反射率（已弃用）
 
+<!-- imgpipe:hero -->
+![哨兵-2 MSI 一级 C 大气顶反射率（已弃用） 示例图](/img/datasets/2f09b47d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-2 MSI: MultiSpectral Instrument, Level-1C (TOA) [deprecated]
 
 ## 这是什么数据

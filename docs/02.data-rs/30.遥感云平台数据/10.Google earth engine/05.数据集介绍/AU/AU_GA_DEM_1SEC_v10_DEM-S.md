@@ -20,6 +20,12 @@ tags:
 
 # 澳大利亚平滑高程模型 DEM-S
 
+<!-- imgpipe:hero -->
+![澳大利亚平滑高程模型 DEM-S 示例图](/img/datasets/ada188d3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AU/GA/DEM_1SEC/v10/DEM-S），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：DEM-S: Australian Smoothed Digital Elevation Model
 
 ## 这是什么数据

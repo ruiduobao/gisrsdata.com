@@ -19,6 +19,12 @@ tags:
 
 # 澳大利亚土壤与景观格网（土壤属性）
 
+<!-- imgpipe:hero -->
+![澳大利亚土壤与景观格网（土壤属性） 示例图](/img/datasets/6de4314d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSIRO/SLGA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SLGA: Soil and Landscape Grid of Australia (Soil Attributes)
 
 ## 这是什么数据

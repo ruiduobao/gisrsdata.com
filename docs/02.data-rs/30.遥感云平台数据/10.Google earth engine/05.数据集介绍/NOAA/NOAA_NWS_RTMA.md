@@ -23,6 +23,12 @@ tags:
 
 # RTMA：实时中尺度分析
 
+<!-- imgpipe:hero -->
+![RTMA：实时中尺度分析 示例图](/img/datasets/d0d6c80e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/NWS/RTMA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：RTMA: Real-Time Mesoscale Analysis
 
 ## 这是什么数据

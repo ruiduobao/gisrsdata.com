@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GCOM-C/SGLI L3 Sea Surface Temperature (V3)
 
+<!-- imgpipe:hero -->
+![GCOM-C/SGLI L3 Sea Surface Temperature (V3) sample image](/img/datasets/ad2f1301.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/GCOM-C/L3/OCEAN/SST/V3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GCOM-C/SGLI L3 Sea Surface Temperature (V3)
 
 ## What this dataset is
@@ -29,7 +35,7 @@ and a multi-angle observation function.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: from 22 January 2018, ongoing; resolution: about 4,638 m.
-- Time range: 2018-01-22 至 2026-10-14
+- Time range: 2018-01-22 to 2026-10-14
 
 ## Resolution and specifications
 
@@ -63,11 +69,11 @@ var dataset = ee.ImageCollection('JAXA/GCOM-C/L3/OCEAN/SST/V3');
 
 - License: proprietary
 - Keywords: climate, g-portal, gcom, gcom-c, jaxa, oceans, sea-surface-temperature, sst
-- 数据引用：Kurihara, Y. (Jun. 2020). GCOM-C/SGLI Sea Surface Temperature (SST) ATBD (Version 2).
+- Citation: Kurihara, Y. (Jun. 2020). GCOM-C/SGLI Sea Surface Temperature (SST) ATBD (Version 2).
 Retrieved from [https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver2/V2ATBD_O1AB_SST_Kurihara_r1.pdf](https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver2/V2ATBD_O1AB_SST_Kurihara_r1.pdf)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

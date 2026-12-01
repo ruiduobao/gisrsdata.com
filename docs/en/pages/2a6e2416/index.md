@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FireCCI51: MODIS Fire_cci Burned Area Pixel Product, Version 5.1
 
+<!-- imgpipe:hero -->
+![FireCCI51: MODIS Fire_cci Burned Area Pixel Product, Version 5.1 sample image](/img/datasets/2a6e2416.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/CCI/FireCCI/5_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FireCCI51: MODIS Fire_cci Burned Area Pixel Product, Version 5.1
 
 ## What this dataset is
@@ -37,7 +43,7 @@ Programme, and it is also part of the Copernicus Climate Change Service (C3S).
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2001-01-01 至 2020-12-01
+- Time range: 2001-01-01 to 2020-12-01
 - Cadence: Monthly
 
 ## Resolution and specifications
@@ -74,15 +80,15 @@ var dataset = ee.ImageCollection('ESA/CCI/FireCCI/5_1');
 
 - License: proprietary
 - Keywords: burn, c3s, cci, climate-change, copernicus, esa, fire, firecci, firecci51, fragmentation, gcos, geophysical, global, human-modification, landcover, landscape-gradient, modis, monthly, stressors
-- 数据引用：Product: Chuvieco, E.; Pettinari, M.L.; Lizundia-Loiola, J.; Storm, T.;
+- Citation: Product: Chuvieco, E.; Pettinari, M.L.; Lizundia-Loiola, J.; Storm, T.;
 Padilla Parellada, M. (2018): ESA Fire Climate Change Initiative
 (Fire_cci): MODIS Fire_cci Burned Area Pixel product, version 5.1. Centre for
 Environmental Data Analysis, 01 November 2018.
 [https://doi.org/10.5285/58f00d8814064b79a0c49662ad3af537](https://doi.org/10.5285/58f00d8814064b79a0c49662ad3af537).
 
-- DOI：10.5285/58f00d8814064b79a0c49662ad3af537
+- DOI: 10.5285/58f00d8814064b79a0c49662ad3af537
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

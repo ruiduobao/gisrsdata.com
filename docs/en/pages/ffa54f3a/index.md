@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Finland NRG NLS Orthophotos 50 cm by Mavi
 
+<!-- imgpipe:hero -->
+![Finland NRG NLS Orthophotos 50 cm by Mavi sample image](/img/datasets/ffa54f3a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Finland/MAVI/VV/50cm); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Finland NRG NLS orthophotos 50 cm by Mavi
 
 ## What this dataset is
@@ -26,7 +32,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Finland, nationwide
-- Time range: 2015-01-01 至 2018-01-01
+- Time range: 2015-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -61,9 +67,9 @@ var dataset = ee.ImageCollection('Finland/MAVI/VV/50cm');
 
 - License: CC-BY-4.0
 - Keywords: falsecolor, finland, mavi, nrg, orthophotos
-- 数据引用：The National Land Survey of Finland
+- Citation: The National Land Survey of Finland
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

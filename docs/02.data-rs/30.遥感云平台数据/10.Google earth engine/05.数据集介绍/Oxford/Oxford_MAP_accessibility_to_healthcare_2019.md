@@ -17,6 +17,12 @@ tags:
 
 # 到医疗设施的可达性 2019 [已弃用]
 
+<!-- imgpipe:hero -->
+![到医疗设施的可达性 2019 [已弃用] 示例图](/img/datasets/5a6f325a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/accessibility_to_healthcare_2019），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Accessibility to Healthcare 2019 [deprecated]
 
 ## 这是什么数据

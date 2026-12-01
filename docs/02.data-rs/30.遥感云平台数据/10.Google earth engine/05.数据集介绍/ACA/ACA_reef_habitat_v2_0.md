@@ -17,6 +17,12 @@ tags:
 
 # 全球珊瑚礁生境图（Allen Coral Atlas，v2.0）
 
+<!-- imgpipe:hero -->
+![全球珊瑚礁生境图（Allen Coral Atlas，v2.0） 示例图](/img/datasets/8d9d570d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ACA/reef_habitat/v2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Allen Coral Atlas (ACA) - Geomorphic Zonation and Benthic Habitat - v2.0
 
 ## 这是什么数据

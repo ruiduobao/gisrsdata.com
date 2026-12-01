@@ -21,6 +21,12 @@ tags:
 
 # MOD10A1.005 Terra 雪盖日产品全球 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MOD10A1.005 Terra 雪盖日产品全球 500 米 [已弃用] 示例图](/img/datasets/fd40c603.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD10A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD10A1.005 Terra Snow Cover Daily Global 500m [deprecated]
 
 ## 这是什么数据

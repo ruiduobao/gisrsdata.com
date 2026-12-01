@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # SPL4SMGP.007 SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture [deprecated]
 
+<!-- imgpipe:hero -->
+![SPL4SMGP.007 SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture [deprecated] sample image](/img/datasets/d36e17a5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/SMAP/SPL4SMGP/007); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: SPL4SMGP.007 SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture [deprecated]
 
 ## What this dataset is
@@ -44,7 +50,7 @@ tutorials to learn how to use SMAP data in Earth Engine.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2015 to 2025; resolution: 11,000 m.
-- Time range: 2015-03-31 至 2025-06-27
+- Time range: 2015-03-31 to 2025-06-27
 
 ## Resolution and specifications
 
@@ -122,7 +128,7 @@ var dataset = ee.ImageCollection('NASA/SMAP/SPL4SMGP/007');
 
 - License: proprietary
 - Keywords: drought, nasa, smap, soil, soil-moisture, surface, weather
-- 数据引用：**Reichle, R.H., G. De Lannoy, R.D. Koster, W.T. Crow, J.S. Kimball,
+- Citation: **Reichle, R.H., G. De Lannoy, R.D. Koster, W.T. Crow, J.S. Kimball,
 Q. Liu, and M. Bechtold. 2022.**
 SMAP L4 Global 3-hourly 9 km EASE-Grid Surface and Root Zone Soil
 Moisture Analysis Update, Version 7. [Indicate subset used]. Boulder,
@@ -147,7 +153,7 @@ Archive Center.
 [doi:10.5067/EVKPQZ4AFC4D](https://doi.org/10.5067/EVKPQZ4AFC4D)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

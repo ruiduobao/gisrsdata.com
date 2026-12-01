@@ -19,6 +19,12 @@ tags:
 
 # 全球红树林分布 v1（2000 年）
 
+<!-- imgpipe:hero -->
+![全球红树林分布 v1（2000 年） 示例图](/img/datasets/2f0c27e8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/MANGROVE_FORESTS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Mangrove Forests Distribution, v1 (2000)
 
 ## 这是什么数据

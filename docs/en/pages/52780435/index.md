@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ETOPO1: Global 1 Arc-Minute Elevation
 
+<!-- imgpipe:hero -->
+![ETOPO1: Global 1 Arc-Minute Elevation sample image](/img/datasets/52780435.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/NGDC/ETOPO1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ETOPO1: Global 1 Arc-Minute Elevation
 
 ## What this dataset is
@@ -17,7 +23,7 @@ two elevation bands: ice_surface and bedrock.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: single epoch, 2008; resolution: 1,855 m (1 arc-minute).
-- Time range: 2008-08-01 至 2008-08-01
+- Time range: 2008-08-01 to 2008-08-01
 
 ## Resolution and specifications
 
@@ -51,13 +57,13 @@ var dataset = ee.Image('NOAA/NGDC/ETOPO1');
 
 - License: proprietary
 - Keywords: bedrock, dem, elevation, elevation-topography, geophysical, ice, noaa, topography
-- 数据引用：Amante, C. and B. W. Eakins, ETOPO1 1 Arc-Minute Global Relief
+- Citation: Amante, C. and B. W. Eakins, ETOPO1 1 Arc-Minute Global Relief
 Model: Procedures, Data Sources and Analysis. NOAA Technical Memorandum
 NESDIS NGDC-24, 19 pp, March 2009.
 
-- DOI：10.7289/V5C8276M
+- DOI: 10.7289/V5C8276M
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

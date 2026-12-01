@@ -19,6 +19,12 @@ tags:
 
 # 排干有机土排放（年度）1.0
 
+<!-- imgpipe:hero -->
+![排干有机土排放（年度）1.0 示例图](/img/datasets/664c80e9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GHG/1/DROSE_A），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Drained Organic Soils Emissions (Annual) 1.0
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # DEM-H: Australian Hydrologically Enforced DEM
 
+<!-- imgpipe:hero -->
+![DEM-H: Australian Hydrologically Enforced DEM sample image](/img/datasets/583e2ba3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (AU/GA/DEM_1SEC/v10/DEM-H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: DEM-H: Australian SRTM Hydrologically Enforced Digital Elevation Model
 
 ## What this dataset is
@@ -16,7 +22,7 @@ DEM-H was derived from the 1-second smoothed DEM (DEM-S) by enforcing hydrologic
 ## Coverage and time range
 
 - Coverage: Australia
-- Time range: 2010-02-01 至 2010-02-01
+- Time range: 2010-02-01 to 2010-02-01
 
 ## Resolution and specifications
 
@@ -49,11 +55,11 @@ var dataset = ee.Image('AU/GA/DEM_1SEC/v10/DEM-H');
 
 - License: CC-BY-4.0
 - Keywords: australia, dem, elevation, elevation-topography, ga, geophysical, geoscience-australia, smoothed, srtm
-- 数据引用：Geoscience Australia, 2015. Digital Elevation Model (DEM) of Australia
+- Citation: Geoscience Australia, 2015. Digital Elevation Model (DEM) of Australia
 derived from LiDAR 5 Metre Grid. Geoscience Australia, Canberra.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

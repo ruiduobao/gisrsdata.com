@@ -23,6 +23,12 @@ tags:
 
 # ASTER L1T 辐射亮度影像
 
+<!-- imgpipe:hero -->
+![ASTER L1T 辐射亮度影像 示例图](/img/datasets/b48e6fb4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ASTER/AST_L1T_003），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ASTER L1T Radiance
 
 ## 这是什么数据

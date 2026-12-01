@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-5P NRTI L3 Ozone (O3)
 
+<!-- imgpipe:hero -->
+![Sentinel-5P NRTI L3 Ozone (O3) sample image](/img/datasets/8433d874.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S5P/NRTI/L3_O3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-5P NRTI O3: Near Real-Time Ozone
 
 ## What this dataset is
@@ -22,7 +28,7 @@ Sentinel-5 Precursor is a satellite launched on 13 October 2017 by the European 
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2018-07-10 至 2026-11-02
+- Time range: 2018-07-10 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -63,7 +69,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S5P/NRTI/L3_O3');
 
 - License: proprietary
 - Keywords: air-quality, atmosphere, copernicus, esa, eu, o3, ozone, pollution, s5p, sentinel, tropomi
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

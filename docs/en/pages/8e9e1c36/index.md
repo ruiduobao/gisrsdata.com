@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA NHC HURDAT2 Atlantic Hurricane Catalog
 
+<!-- imgpipe:hero -->
+![NOAA NHC HURDAT2 Atlantic Hurricane Catalog sample image](/img/datasets/8e9e1c36.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/NHC/HURDAT2/atlantic); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA NHC HURDAT2 Atlantic Hurricane Catalog
 
 ## What this dataset is
@@ -16,7 +22,7 @@ Atlantic basin 1851-2018.
 ## Coverage and time range
 
 - Coverage: Spatial: Atlantic basin; temporal: 1851 to 2018; type: vector/table.
-- Time range: 1851-06-25 至 2018-11-04
+- Time range: 1851-06-25 to 2018-11-04
 
 ## Resolution and specifications
 
@@ -70,7 +76,7 @@ var dataset = ee.FeatureCollection('NOAA/NHC/HURDAT2/atlantic');
 
 - License: proprietary
 - Keywords: hurricane, nhc, noaa, table, weather, weather-and-climate
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

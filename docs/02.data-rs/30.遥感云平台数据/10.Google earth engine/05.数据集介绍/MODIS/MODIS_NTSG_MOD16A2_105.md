@@ -17,6 +17,12 @@ tags:
 
 # MOD16A2：MODIS 全球陆地蒸散 8 天全球 1 公里
 
+<!-- imgpipe:hero -->
+![MOD16A2：MODIS 全球陆地蒸散 8 天全球 1 公里 示例图](/img/datasets/ad457568.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/NTSG/MOD16A2/105），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD16A2: MODIS Global Terrestrial Evapotranspiration 8-Day Global 1km
 
 ## 这是什么数据

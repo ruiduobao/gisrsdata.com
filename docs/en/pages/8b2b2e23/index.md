@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-5P NRTI L3 Nitrogen Dioxide (NO2)
 
+<!-- imgpipe:hero -->
+![Sentinel-5P NRTI L3 Nitrogen Dioxide (NO2) sample image](/img/datasets/8b2b2e23.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S5P/NRTI/L3_NO2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-5P NRTI NO2: Near Real-Time Nitrogen Dioxide
 
 ## What this dataset is
@@ -22,7 +28,7 @@ The original Sentinel-5P Level 2 (L2) data is binned by time, not by latitude/lo
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2018-07-10 至 2026-11-03
+- Time range: 2018-07-10 to 2026-11-03
 
 ## Resolution and specifications
 
@@ -66,7 +72,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S5P/NRTI/L3_NO2');
 
 - License: proprietary
 - Keywords: air-quality, atmosphere, copernicus, esa, eu, knmi, nitrogen-dioxide, no2, pollution, s5p, sentinel, tropomi
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

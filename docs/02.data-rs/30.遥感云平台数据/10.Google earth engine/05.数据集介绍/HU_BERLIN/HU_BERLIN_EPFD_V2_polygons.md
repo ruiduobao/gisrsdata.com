@@ -15,6 +15,12 @@ tags:
 
 # 欧洲原始森林数据集——多边形
 
+<!-- imgpipe:hero -->
+![欧洲原始森林数据集——多边形 示例图](/img/datasets/66501b6e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（HU_BERLIN/EPFD/V2/polygons），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：European Primary Forest Dataset - Polygons
 
 ## 这是什么数据

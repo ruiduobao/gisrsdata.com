@@ -19,6 +19,12 @@ tags:
 
 # MOD44W.006 Terra 陆地水体掩膜（源自 MODIS 与 SRTM）年度全球 250 米
 
+<!-- imgpipe:hero -->
+![MOD44W.006 Terra 陆地水体掩膜（源自 MODIS 与 SRTM）年度全球 250 米 示例图](/img/datasets/872cd0aa.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD44W），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD44W.006 Terra Land Water Mask Derived From MODIS and SRTM Yearly Global 250m
 
 ## 这是什么数据

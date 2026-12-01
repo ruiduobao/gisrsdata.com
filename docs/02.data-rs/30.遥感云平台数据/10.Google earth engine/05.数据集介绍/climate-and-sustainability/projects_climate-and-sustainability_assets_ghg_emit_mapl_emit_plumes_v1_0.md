@@ -1,5 +1,5 @@
 ---
-title: "MAPL-EMIT: Modeled Methane Plumes"
+title: "MAPL-EMIT：模拟甲烷羽流"
 date: 2026-11-03 12:00:00
 permalink: /pages/d9121f09/
 categories:
@@ -13,64 +13,84 @@ tags:
   - "methane"
 ---
 
-# MAPL-EMIT: Modeled Methane Plumes
+# MAPL-EMIT：模拟甲烷羽流
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![MAPL-EMIT：模拟甲烷羽流 示例图](/img/datasets/d9121f09.jpg)
 
-The Methane Analysis and Plume Localization with EMIT (MAPL-EMIT) dataset provides high-resolution (60m) methane (CH₄) plume complex maps and plume source locations derived from radiance data captured by the Earth Surface Mineral Dust Source Investigation (EMIT) instrument.
+*示例图来源：Google Earth Engine 官方数据目录（projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-Methane point-source emissions are a major driver of near-term climate forcing. Traditional space-based identification methods often rely on manual analyst review or matched-filter techniques that can miss smaller emissions and are laborious to characterize and delineate. MAPL-EMIT addresses this using a deep learning vision transformer framework that simultaneously analyzes the full radiance spectrum and the spatial context of neighboring pixels. Validated on millions of synthetic plumes and real-world benchmarks, the model provides automated plume detection across full-granule radiances, estimating per-plume spatial extents, column integrated enhancements (ppm-m increase over background) and source locations.
+英文原名：MAPL-EMIT: Modeled Methane Plumes
 
-This dataset provides model-predicted outputs for methane plume complexes. For each identified plume, the dataset provides the corresponding methane enhancements, an instance mask delineating the plume's shape, and the most likely source location. You can also explore and visualize the plumes interactively through the [MAPL-EMIT EE App](https://nature-trace.projects.earthengine.app/view/mapl-emit). If you are interested in granule level enhancements and plume probabilities, please see
-[MAPL-EMIT Enhancements](https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_enhancements_v1_0)
+## 这是什么数据
 
-Each plume has a 'confidence' property containing one of the following confidence scores:
+甲烷分析与羽流定位 EMIT（MAPL-EMIT）数据集提供高分辨率（60 米）甲烷（CH₄）羽流复合图与羽流源位置，源自地球表面矿物尘埃源调查（EMIT）仪器捕获的辐射数据。
 
-* **High confidence:** Plumes detected three or more times across different EMIT observations over time. Human review of a random subset of these plumes yielded a false positive rate of ~3-5%. This low error rate is comparable to existing human-annotated datasets, making high-confidence plumes suitable for direct downstream use.
-* **Medium confidence:** Plumes without a temporal match across multiple EMIT observations. Human review indicates a false positive rate of ~50-55% for this category. Due to the high likelihood of false positives, users should exercise caution and apply secondary filtering before downstream analysis. Recommended filtering strategies include matching plumes with known infrastructure, analyzing spectral signatures, applying d_norm or d_cor spectral scores, and cross-referencing with local wind direction.
+甲烷点源排放是近期气候强迫的主要驱动。传统的星基识别方法往往依赖人工分析员审查或可能遗漏较小排放、且刻画与勾绘费力的匹配滤波技术。MAPL-EMIT 使用深度学习视觉变换器框架解决此问题，同时分析完整的辐射光谱与邻近像元的空间上下文。在数百万合成羽流与真实世界基准上验证，该模型在全景辐射上提供自动羽流检测，估计每个羽流的空间范围、柱积分增强（超过背景的 ppm-m 增加）与源位置。
 
-**Example Uses:**
+此数据集提供甲烷羽流复合体的模型预测产出。对每个识别的羽流，数据集提供相应的甲烷增强、勾绘羽流形状的实例掩膜与最可能的源位置。你也可以通过 [MAPL-EMIT EE 应用](https://nature-trace.projects.earthengine.app/view/mapl-emit) 交互探索与可视化羽流。若你对景级增强与羽流概率感兴趣，请见 [MAPL-EMIT 增强](https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_enhancements_v1_0)
 
-* **Automated Plume Delineation & Source Localization:** Identifying the spatial footprint of methane plumes and attributing them to specific infrastructure features (e.g., wells, landfills, compressor stations), even amid overlapping plumes.
-* **Global Methane Tracking:** Scanning the complete EMIT data catalog to automatically construct a comprehensive database of global methane point sources.
-* **Impact Quantification:** Combining instance masks and enhancement values to estimate leak severity from previously undetected or uncaptured sources.
+每个羽流有一个 'confidence' 属性，包含以下置信度得分之一：
 
-**Limitations:**
+* **高置信度：** 在不同时间的不同 EMIT 观测中检测到三次或以上的羽流。对这些羽流的随机子集的人工审查得出约 3–5% 的假阳性率。此低错误率与现有人标注数据集相当，使高置信度羽流适合直接下游使用。* **中等置信度：** 在多次 EMIT 观测中没有时间匹配的羽流。人工审查表明此类别的假阳性率约 50–55%。由于假阳性的可能性高，用户在下游分析前应谨慎并应用二次过滤。推荐的过滤策略包括将羽流与已知基础设施匹配、分析光谱特征、应用 d_norm 或 d_cor 光谱得分，以及与当地风向交叉参考。
 
-* **False Positives:** Automated detection inherently carries a risk of false positives. When utilizing medium-confidence plumes, it is critical to treat detections as candidates and filter them against known locations of physical infrastructure, employ temporal aggregations to confirm persistent sources, or other verification methods.
-* **False Negatives:** The model may miss some plumes, particularly those with low enhancements or small spatial extents. Approximately 16% of expert-annotated NASA EMIT L2B plumes are missed by the model.
-* **Enhancement vs. emission rate:** Reported pixel values represent atmospheric column enhancements (ppm-m), not emission rates (kg/hr). Estimating emission flux requires using methods like IME along with external wind fields and introduces additional uncertainty.
-* **Instrument coverage:** Data coverage is constrained by EMIT's orbital sampling and field-of-view; observations are only available for locations and times when the instrument collected measurements from the International Space Station.
-* **Environmental Factors:** Model performance degrades in scenarios with heavy cloud cover, shadows, or low-albedo (dark) surfaces, which reduce the quality of the hyperspectral radiance signal.
+**示例用途：**
 
-## 基本信息
+* **自动羽流勾绘与源定位：** 识别甲烷羽流的空间足迹并将其归因于具体基础设施特征（如油井、垃圾填埋场、压缩机站），即使在羽流重叠时。* **全球甲烷追踪：** 扫描完整的 EMIT 数据目录，自动构建全球甲烷点源的综合数据库。* **影响量化：** 结合实例掩膜与增强值，估计先前未检测或未捕获来源的泄漏严重程度。
 
-- 数据集编号（Earth Engine ID）：`projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Google Research、Google Earth Engine
+**局限：**
+
+* **假阳性：** 自动检测固有地带有假阳性风险。使用中等置信度羽流时，必须将检测视为候选，并对照物理基础设施的已知位置过滤、使用时间聚合确认持续来源，或用其他核查方法。* **假阴性：** 模型可能遗漏一些羽流，特别是增强低或空间范围小的羽流。专家标注的 NASA EMIT L2B 羽流中约 16% 被模型遗漏。* **增强与排放率：** 报告的像元值表示大气柱增强（ppm-m），不是排放率（kg/hr）。估算排放通量需要使用 IME 等方法与外部风场，并引入额外不确定性。* **仪器覆盖：** 数据覆盖受 EMIT 的轨道采样与视场约束；观测仅在仪器从国际空间站收集测量的地点与时间可用。* **环境因素：** 模型性能在厚云覆盖、阴影或低反照率（暗）表面等场景下降，这些会降低高光谱辐射信号的质量。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：EMIT 覆盖区；时间：2022 年至 2026 年；分辨率：60 米。
 - 时间范围：2022-08-10 至 2026-06-09
-- 空间分辨率：60 米
-- 许可：CC-BY-4.0
-- 关键词：atmosphere, emit, ghg, methane
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 60 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| methane_enhancement | Methane enhancement | 60 |  |
-| plume_probability | Plume probability | 60 |  |
-| origin_probability | Origin probability | 60 |  |
+| methane_enhancement | 甲烷增强 | 60 |  |
+| plume_probability | 羽流概率 | 60 |  |
+| origin_probability | 源概率 | 60 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做甲烷羽流检测与通量反演。
+- 开发羽流识别算法与交叉验证。
+- 分析羽流形态与扩散。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0`
+- 提供方：Google Research、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0
+
+## 许可与引用
+
+- 许可：CC-BY-4.0
+- 关键词：atmosphere, emit, ghg, methane
 - 数据引用：Batchu, V. V., Conserva, M., Wilson, A., Michalak, A. M., Gulshan, V., Brodrick, P. G., Thorpe, A. K., & Arsdale, C. V. (2026). Global monitoring of methane point sources using deep learning on hyperspectral radiance measurements from EMIT. arXiv preprint arXiv:2604.10094.
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [MAPL-EMIT: Modeled Methane Enhancement and Plume Probability](/pages/f2e17038/)
+- [AERDB_D3_VIIRS_NOAA20.002：VIIRS/NOAA-20 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网](/pages/fa53b9c1/)
+- [AERDB_D3_VIIRS_SNPP.002：VIIRS/SNPP 深蓝气溶胶光学厚度逐日三级全球 1.0 度格网](/pages/64c851e2/)
+- [ERA5 逐小时数据 — ECMWF 气候再分析](/pages/2de85afd/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

@@ -18,6 +18,12 @@ tags:
 
 # FAO GAUL 500 米简化版：全球行政区划图层 2015，国家边界
 
+<!-- imgpipe:hero -->
+![FAO GAUL 500 米简化版：全球行政区划图层 2015，国家边界 示例图](/img/datasets/6acf3380.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/GAUL_SIMPLIFIED_500m/2015/level0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FAO GAUL 500m Simplified: Global Administrative Unit Layers 2015, Country Boundaries
 
 ## 这是什么数据

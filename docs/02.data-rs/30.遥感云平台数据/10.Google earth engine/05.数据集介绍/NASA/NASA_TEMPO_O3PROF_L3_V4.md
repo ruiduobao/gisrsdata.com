@@ -17,6 +17,12 @@ tags:
 
 # TEMPO 格网臭氧廓线 V04（临时）
 
+<!-- imgpipe:hero -->
+![TEMPO 格网臭氧廓线 V04（临时） 示例图](/img/datasets/6be5642d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/O3PROF_L3_V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded ozone profile V04 (PROVISIONAL)
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # NCEP/NCAR 再分析数据：海平面气压 [已弃用]
 
+<!-- imgpipe:hero -->
+![NCEP/NCAR 再分析数据：海平面气压 [已弃用] 示例图](/img/datasets/de62bd70.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NCEP_RE/sea_level_pressure），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NCEP/NCAR Reanalysis Data, Sea-Level Pressure [deprecated]
 
 ## 这是什么数据

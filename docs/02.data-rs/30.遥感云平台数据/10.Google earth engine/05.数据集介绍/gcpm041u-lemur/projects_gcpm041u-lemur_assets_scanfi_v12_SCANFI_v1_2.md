@@ -1,5 +1,5 @@
 ---
-title: "SCANFI: the Spatialized CAnadian National Forest Inventory data product1.2"
+title: "SCANFI：空间化加拿大国家森林清查数据产品 1.2"
 date: 2026-11-03 12:00:00
 permalink: /pages/03c0c2c1/
 categories:
@@ -13,93 +13,88 @@ tags:
   - "tree-cover"
 ---
 
-# SCANFI: the Spatialized CAnadian National Forest Inventory data product1.2
+# SCANFI：空间化加拿大国家森林清查数据产品 1.2
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![SCANFI：空间化加拿大国家森林清查数据产品 1.2 示例图](/img/datasets/03c0c2c1.jpg)
 
-This data publication contains a set of 30m resolution raster files representing 2020
-Canadian wall-to-wall maps of broad land cover type, forest canopy height, degree of
-crown closure and aboveground tree biomass, along with species composition of several
-major tree species. The Spatialized CAnadian National Forest Inventory data product (SCANFI)
-was developed using the newly updated National Forest Inventory photo-plot dataset, which
-consists of a regular sample grid of photo-interpreted high-resolution imagery covering all
-of Canada’s non-arctic landmass. SCANFI was produced using temporally harmonized summer and
-winter Landsat spectral imagery along with hundreds of tile-level regional models based on
-a novel k-nearest neighbours and random forest imputation method.
+*示例图来源：Google Earth Engine 官方数据目录（projects/gcpm041u-lemur/assets/scanfi_v12/SCANFI_v1_2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-A full description of all methods and validation analyses can be found in [Guindon et al. (2024)](https://doi.org/10.1139/cjfr-2023-0118).
-As the Arctic ecozones are outside NFI’s covered areas, the vegetation attributes in these
-regions were predicted using a single random forest model. The vegetation attributes in these
-arctic areas could not be rigorously validated. The "articExtrapolationArea" band identifies these zones.
+英文原名：SCANFI: the Spatialized CAnadian National Forest Inventory data product1.2
 
-Data limitations:
+## 这是什么数据
 
-1. The spectral disturbances of some areas disturbed by pests are not comprehensively represented in the
-training set, thus making it impossible to predict all defoliation cases. One such area, severely impacted by
-the recent eastern spruce budworm outbreak, is located on the North Shore of the St-Lawrence River. These
-forests are misrepresented in our training data, there is therefore an imprecision in the estimates.
+此数据出版物包含一组 30 米分辨率栅格文件，表示 2020 年加拿大全国的宽泛土地覆盖类型、森林冠层高度、树冠郁闭度与地上树木生物量图，以及几个主要树种的物种组成。空间化加拿大国家森林清查数据产品（SCANFI）使用新更新的国家森林清查照片样地数据集开发，该数据集由覆盖加拿大全部非北极陆地的照片解译高分辨率影像的规则样本格网组成。SCANFI 使用时间协调的夏季与冬季 Landsat 光谱影像以及数百个基于新颖 k 近邻与随机森林插补方法的瓦片级区域模型生产。
 
-2. Attributes of open stand classes, namely shrub, herbs, rock and bryoid, are more difficult to estimate
-through the photointerpretation of aerial images. Therefore, these estimates could be less reliable than the
-forest attribute estimates.
+所有方法与验证分析的完整说明见 [Guindon 等 (2024)](https://doi.org/10.1139/cjfr-2023-0118)。由于北极生态区在 NFI 覆盖区之外，这些区域的植被属性使用单个随机森林模型预测。这些北极区域的植被属性无法严格验证。「articExtrapolationArea」波段标识这些区域。
 
-3. As reported in the [manuscript](https://doi.org/10.1139/cjfr-2023-0118), the uncertainty of tree species cover predictions is relatively high. This
-is particularly true for less abundant tree species, such as ponderosa pine and tamarack. The tree species
-layers are therefore suitable for regional and coarser scale studies. Also, the broadleaf proportion are
-slightly underestimated in this product version.
+数据局限：
 
-4. Our validation indicates that the areas in Yukon exhibit a notably lower R2 value. Consequently, estimates
-within these regions are less dependable.
+1. 一些被病虫害扰动区域的光谱扰动在训练集中未全面表示，因此无法预测所有落叶情形。一个这样的区域受近期东部云杉芽卷叶蛾暴发严重影响，位于圣劳伦斯河北岸。这些森林在我们的训练数据中表示错误，因此估计有不精确。
 
-5. Urban areas and roads are classified as rock, according to the 2020 Agriculture and Agri-Food Canada
-land-use classification map. Even though those areas contain mostly buildings and infrastructure, they may
-also contain trees. Forested urban parks are usually classified as forested areas. Vegetation attributes are
-also predicted for forested areas in agricultural regions.
+2. 开放林分类别的属性，即灌木、草本、岩石与苔藓，较难通过航空影像的照片解译估计。因此，这些估计可能不如森林属性估计可靠。
 
-This dataset can also be downloaded from Canada's ["Open Government"](https://doi.org/10.23687/18e6a919-53fd-41ce-b4e2-44a9707c52dc) website.
+3. 如 [手稿](https://doi.org/10.1139/cjfr-2023-0118) 所报告，树种覆盖预测的不确定性相对高。对较不丰富的树种（如西黄松与落叶松）尤其如此。因此树种图层适合区域与较粗尺度研究。另外，此产品版本中阔叶比例略有低估。
 
-Contains information licensed under the
-[Open Government Licence - Canada](https://open.canada.ca/en/open-government-licence-canada)
+4. 我们的验证表明育空地区的区域表现出明显更低的 R2 值。因此，这些区域内的估计较不可靠。
 
-## 基本信息
+5. 城市区与道路按 2020 年加拿大农业与农业食品部土地利用分类图分类为岩石。尽管这些区域主要包含建筑与基础设施，它们也可能包含树木。森林化的城市公园通常分类为森林区。农业区中的森林区的植被属性也被预测。
 
-- 数据集编号（Earth Engine ID）：`projects/gcpm041u-lemur/assets/scanfi_v12/SCANFI_v1_2`
-- 数据类型：影像（Image）
-- 提供方：NRCan、Google Earth Engine
+此数据集也可从加拿大的 [「开放政府」](https://doi.org/10.23687/18e6a919-53fd-41ce-b4e2-44a9707c52dc) 网站下载。
+
+包含根据 [加拿大开放政府许可](https://open.canada.ca/en/open-government-licence-canada) 许可的信息
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：加拿大；时间：2020 年；分辨率：30 米。
 - 时间范围：2020-01-01 至 2021-01-01
-- 空间分辨率：30 米
-- 许可：OGL-Canada-2.0
-- 关键词：canada, forest, forest-biomass, tree-cover
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 30 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| biomass | Aboveground tree biomass: biomass derived from total merchantable volume estimates produced by provincial agencies | 30 |  |
-| closure | Crown closure (%): percentage of pixel covered by the tree canopy | 30 |  |
-| height | Height (meters): vegetation height | 30 |  |
-| nfiLandCover | NFI land cover class values: Land cover classes include Bryoid (1), Herbs (2), Rock (3), Shrub (4),                         Treed broadleaf (5), Treed conifer (6), Treed mixed (7) and  Water (8) | 30 |  |
-| balsamFir | Balsam fir (%): estimated as the proportion of the canopy covered by Abies balsamea | 30 |  |
-| blackSpruce | Black spruce (%): estimated as the proportion of the canopy covered by Picea mariana | 30 |  |
-| douglasFir | Douglas fir (%): estimated as the proportion of the canopy covered by Pseudotsuga menziesii | 30 |  |
-| jackPine | Jack pine (%): estimated as the proportion of the canopy covered by Pinus banksiana | 30 |  |
-| lodgepolePine | Lodgepole pine (%): estimated as the proportion of the canopy covered by Pinus contorta | 30 |  |
-| ponderosaPine | Ponderosa pine (%): estimated as the proportion of the canopy covered by Pinus ponderosa | 30 |  |
-| prcB | Broadleaf tree cover in percentage (PrcB) | 30 |  |
-| prcC | Other coniferous tree cover in percentage (PrcC) | 30 |  |
-| tamarack | Tamarack_tree (%): estimated as the proportion of the canopy covered by Larix laricina | 30 |  |
-| whiteRedPine | White and red pine (%): estimated as the proportion of the canopy covered by Pinus strobus and Pinus resinosa | 30 |  |
-| articExtrapolationArea | Flag for marking Arctic unreliable extrapolated pixels | 30 |  |
+| biomass | 地上树木生物量：由省级机构生产的总可采伐材积估计导出的生物量 | 30 |  |
+| closure | 树冠郁闭度（%）：像元被树冠覆盖的百分比 | 30 |  |
+| height | 高度（米）：植被高度 | 30 |  |
+| nfiLandCover | NFI 土地覆盖类别值：土地覆盖类别包括苔藓（1）、草本（2）、岩石（3）、灌木（4）、乔木阔叶（5）、乔木针叶（6）、乔木混交（7）与水（8) | 30 |  |
+| balsamFir | 香脂冷杉（%）：估计为树冠被 Abies balsamea 覆盖的比例 | 30 |  |
+| blackSpruce | 黑云杉（%）：估计为树冠被 Picea mariana 覆盖的比例 | 30 |  |
+| douglasFir | 花旗松（%）：估计为树冠被 Pseudotsuga menziesii 覆盖的比例 | 30 |  |
+| jackPine | 班克松（%）：估计为树冠被 Pinus banksiana 覆盖的比例 | 30 |  |
+| lodgepolePine | 扭叶松（%）：估计为树冠被 Pinus contorta 覆盖的比例 | 30 |  |
+| ponderosaPine | 西黄松（%）：估计为树冠被 Pinus ponderosa 覆盖的比例 | 30 |  |
+| prcB | 阔叶树覆盖百分比（PrcB） | 30 |  |
+| prcC | 其他针叶树覆盖百分比（PrcC） | 30 |  |
+| tamarack | 落叶松（%）：估计为树冠被 Larix laricina 覆盖的比例 | 30 |  |
+| whiteRedPine | 白松与红松（%）：估计为树冠被 Pinus strobus 与 Pinus resinosa 覆盖的比例 | 30 |  |
+| articExtrapolationArea | 标记北极不可靠外推像元的标志 | 30 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做加拿大森林属性制图。
+- 分析树种组成与生物量。
+- 为森林清查提供空间化产品。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('projects/gcpm041u-lemur/assets/scanfi_v12/SCANFI_v1_2');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/gcpm041u-lemur/assets/scanfi_v12/SCANFI_v1_2`
+- 提供方：NRCan、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_gcpm041u-lemur_assets_scanfi_v12_SCANFI_v1_2
+
+## 许可与引用
+
+- 许可：OGL-Canada-2.0
+- 关键词：canada, forest, forest-biomass, tree-cover
 - 数据引用：Guindon L., Villemaire P., Correia D.L.P., Manka F., Lacarte S., Smiley B. 2023.
 SCANFI: Spatialized CAnadian National Forest Inventory data product.
 Natural Resources Canada, Canadian Forest Service, Laurentian Forestry Centre, Quebec, Canada.
@@ -109,5 +104,14 @@ Guindon, L., Manka, F., Correia, D.L.P., Villemaire, P., Smiley, B., Bernier, P.
 A new approach for Spatializing the Canadian National Forest Inventory (SCANFI) using Landsat dense time series. Can. J. For. Res.
 [https://doi.org/10.1139/cjfr-2023-0118](https://doi.org/10.1139/cjfr-2023-0118)
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [AG100：ASTER 全球发射率数据集 100 米 V003](/pages/3510f165/)
+- [CSIRO 全球生物多样性指标](/pages/5e19a751/)
+- [ECOSTRESS 分片辅助 NDVI 与反照率 L2 全球 70 米 V002](/pages/a7bebe55/)
+- [ECOSTRESS 地表温度与发射率 L2 全球 70 米 V002](/pages/f726b0e6/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

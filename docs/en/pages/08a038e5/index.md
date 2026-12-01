@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ESA WorldCover 10m v200
 
+<!-- imgpipe:hero -->
+![ESA WorldCover 10m v200 sample image](/img/datasets/08a038e5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/WorldCover/v200); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ESA WorldCover 10m v200
 
 ## What this dataset is
@@ -22,7 +28,7 @@ See also:
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2021-01-01 至 2022-01-01
+- Time range: 2021-01-01 to 2022-01-01
 
 ## Resolution and specifications
 
@@ -57,14 +63,14 @@ var dataset = ee.ImageCollection('ESA/WorldCover/v200');
 
 - License: CC-BY-4.0
 - Keywords: esa, landcover, landuse, landuse-landcover, sentinel1-derived, sentinel2-derived
-- 数据引用：Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann,
+- Citation: Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann,
 C., Kirches, G., Wevers, J., Cartus, O., Santoro, M., Fritz, S., Lesiv, M.,
 Herold, M., Tsendbazar, N.E., Xu, P., Ramoino, F., Arino, O., 2022. ESA
 WorldCover 10 m 2021 v200.
 ([doi:10.5281/zenodo.7254221](https://doi.org/10.5281/zenodo.7254221))
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

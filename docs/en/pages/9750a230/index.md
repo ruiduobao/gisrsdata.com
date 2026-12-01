@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # EUCROPMAP
 
+<!-- imgpipe:hero -->
+![EUCROPMAP sample image](/img/datasets/9750a230.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/D5/EUCROPMAP/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: EUCROPMAP
 
 ## What this dataset is
@@ -22,7 +28,7 @@ Sentinel-1 and Sentinel-2 imagery with temperature and elevation data, supported
 ## Coverage and time range
 
 - Coverage: Coverage: Europe (EU); time: 2018 and 2022; resolution: 10 m.
-- Time range: 2018-01-01 至 2022-01-01
+- Time range: 2018-01-01 to 2022-01-01
 
 ## Resolution and specifications
 
@@ -55,13 +61,13 @@ var dataset = ee.ImageCollection('JRC/D5/EUCROPMAP/V1');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, crop, eu, jrc, lucas, sentinel1-derived
-- 数据引用：d'Andrimont, R., Verhegghen, A., Lemoine, G., Kempeneers, P., Meroni, M.,
+- Citation: d'Andrimont, R., Verhegghen, A., Lemoine, G., Kempeneers, P., Meroni, M.,
 & Van der Velde, M. (2021). From parcel to continental scale-A first
 European crop type map based on Sentinel-1 and LUCAS Copernicus in-situ
 observations. Remote sensing of environment, 266, 112708.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

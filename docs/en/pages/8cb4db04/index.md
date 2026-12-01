@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m
 
+<!-- imgpipe:hero -->
+![VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m sample image](/img/datasets/8cb4db04.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/VNP46A2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m
 
 ## What this dataset is
@@ -29,7 +35,7 @@ BRDF-Adjusted Nighttime Lights Daily L3 Global 500m Linear Lat Lon Grid.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 500 m.
-- Time range: 2012-01-19 至 2026-10-28
+- Time range: 2012-01-19 to 2026-10-28
 
 ## Resolution and specifications
 
@@ -71,15 +77,15 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/VNP46A2');
 
 - License: proprietary
 - Keywords: brdf, daily, nasa, nighttime, noaa, population, viirs
-- 数据引用：Román, M.O., Wang, Z., Sun, Q., Kalb, V., Miller, S.D., Molthan, A.,
+- Citation: Román, M.O., Wang, Z., Sun, Q., Kalb, V., Miller, S.D., Molthan, A.,
 Schultz, L., Bell, J., Stokes, E.C., Pandey, B. and Seto, K.C., et al.
 (2018). NASA's Black Marble nighttime lights product suite.
 Remote Sensing of Environment 210, 113-143.
 [10.1016/j.rse.2018.03.017](https://doi.org/10.1016/j.rse.2018.03.017)
 
-- DOI：10.5067/VIIRS/VNP46A2.002
+- DOI: 10.5067/VIIRS/VNP46A2.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD09GA.061 Aqua Surface Reflectance Daily Global 1km and 500m
 
+<!-- imgpipe:hero -->
+![MYD09GA.061 Aqua Surface Reflectance Daily Global 1km and 500m sample image](/img/datasets/a0871702.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MYD09GA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD09GA.061 Aqua Surface Reflectance Daily Global 1km and 500m
 
 ## What this dataset is
@@ -20,7 +26,7 @@ and 1km observation and geolocation statistics.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2026; resolution: mixed (reflectance 500 m; observation and geolocation statistics 1 km).
-- Time range: 2002-07-04 至 2026-10-29
+- Time range: 2002-07-04 to 2026-10-29
 
 ## Resolution and specifications
 
@@ -76,12 +82,12 @@ var dataset = ee.ImageCollection('MODIS/061/MYD09GA');
 
 - License: proprietary
 - Keywords: aqua, daily, global, modis, myd09ga, nasa, satellite-imagery, sr, surface-reflectance, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MYD09GA.061
+- DOI: 10.5067/MODIS/MYD09GA.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

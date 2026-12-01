@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Landsat Global Land Survey 2005, Landsat 5 scenes
 
+<!-- imgpipe:hero -->
+![Landsat Global Land Survey 2005, Landsat 5 scenes sample image](/img/datasets/5c492644.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/GLS2005_L5); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Landsat Global Land Survey 2005, Landsat 5 scenes
 
 ## What this dataset is
@@ -21,7 +27,7 @@ This collection contains just the subset of the GLS2005 images
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 2003 to 2008; resolution: 30 m.
-- Time range: 2003-08-14 至 2008-05-29
+- Time range: 2003-08-14 to 2008-05-29
 
 ## Resolution and specifications
 
@@ -59,7 +65,7 @@ var dataset = ee.ImageCollection('LANDSAT/GLS2005_L5');
 
 - License: PDDL-1.0
 - Keywords: etm, gls, l5, landsat, radiance, satellite-imagery, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

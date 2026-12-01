@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR AVHRR NDVI: Normalized Difference Vegetation Index, Version 4 [deprecated]
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR NDVI: Normalized Difference Vegetation Index, Version 4 [deprecated] sample image](/img/datasets/b23fbb86.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/AVHRR/NDVI/V4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR AVHRR NDVI: Normalized Difference Vegetation Index, Version 4 [deprecated]
 
 ## What this dataset is
@@ -30,7 +36,7 @@ See [technical note from the data provider](https://www1.ncdc.noaa.gov/pub/data/
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time span: 1981 to 2019; resolution: 5,566 m.
-- Time range: 1981-06-24 至 2019-05-16
+- Time range: 1981-06-24 to 2019-05-16
 
 ## Resolution and specifications
 
@@ -65,16 +71,16 @@ var dataset = ee.ImageCollection('NOAA/CDR/AVHRR/NDVI/V4');
 
 - License: proprietary
 - Keywords: avhrr, cdr, daily, land, ndvi, noaa, vegetation-indices
-- 数据引用：Eric Vermote, Chris Justice, Ivan Csiszar, Jeff Eidenshink, Ranga Myneni,
+- Citation: Eric Vermote, Chris Justice, Ivan Csiszar, Jeff Eidenshink, Ranga Myneni,
 Frederic Baret, Ed Masuoka, Robert Wolfe, Martin Claverie and NOAA CDR
 Program (2014): NOAA Climate Data Record (CDR) of Normalized Difference
 Vegetation Index (NDVI), Version 4. [indicate subset used]. NOAA National
 Climatic Data Center.
 [doi:10.7289/V5PZ56R6](https://data.nodc.noaa.gov/cgi-bin/iso?id=gov.noaa.ncdc:C00813)
 
-- DOI：10.7289/V5PZ56R6
+- DOI: 10.7289/V5PZ56R6
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

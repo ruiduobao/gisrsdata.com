@@ -17,6 +17,12 @@ tags:
 
 # MCD12Q1.061 MODIS 土地覆盖类型年度全球 500 米
 
+<!-- imgpipe:hero -->
+![MCD12Q1.061 MODIS 土地覆盖类型年度全球 500 米 示例图](/img/datasets/676a6522.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD12Q1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD12Q1.061 MODIS Land Cover Type Yearly Global 500m
 
 ## 这是什么数据

@@ -21,6 +21,12 @@ tags:
 
 # 全球 ALOS 多尺度地形位置指数（mTPI）
 
+<!-- imgpipe:hero -->
+![全球 ALOS 多尺度地形位置指数（mTPI） 示例图](/img/datasets/e565b408.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/ALOS_mTPI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global ALOS mTPI (Multi-Scale Topographic Position Index)
 
 ## 这是什么数据

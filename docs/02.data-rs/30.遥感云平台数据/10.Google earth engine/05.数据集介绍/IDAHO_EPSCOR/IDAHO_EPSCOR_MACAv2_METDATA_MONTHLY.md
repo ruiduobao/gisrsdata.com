@@ -18,6 +18,12 @@ tags:
 
 # MACAv2-METDATA 月度汇总：爱达荷大学，应用于全球气候模型的多变量自适应构造类比
 
+<!-- imgpipe:hero -->
+![MACAv2-METDATA 月度汇总：爱达荷大学，应用于全球气候模型的多变量自适应构造类比 示例图](/img/datasets/f81aa130.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IDAHO_EPSCOR/MACAv2_METDATA_MONTHLY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MACAv2-METDATA Monthly Summaries: University of Idaho, Multivariate Adaptive Constructed Analogs Applied to Global  Climate Models
 
 ## 这是什么数据

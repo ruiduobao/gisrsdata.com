@@ -22,6 +22,12 @@ tags:
 
 # MYD11A1.006 Aqua 地表温度与发射率日产品全球 1 公里（已弃用）
 
+<!-- imgpipe:hero -->
+![MYD11A1.006 Aqua 地表温度与发射率日产品全球 1 公里（已弃用） 示例图](/img/datasets/316e7556.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MYD11A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD11A1.006 Aqua Land Surface Temperature and Emissivity Daily Global 1km [deprecated]
 
 ## 这是什么数据

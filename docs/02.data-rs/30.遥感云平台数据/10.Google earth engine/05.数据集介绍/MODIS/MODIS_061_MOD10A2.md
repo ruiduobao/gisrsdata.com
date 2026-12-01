@@ -20,6 +20,12 @@ tags:
 
 # MOD10A2.061 Terra 雪覆盖 8 天 L3 全球 500 米
 
+<!-- imgpipe:hero -->
+![MOD10A2.061 Terra 雪覆盖 8 天 L3 全球 500 米 示例图](/img/datasets/cf65a02a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD10A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD10A2.061 Terra Snow Cover 8-Day L3 Global 500m
 
 ## 这是什么数据

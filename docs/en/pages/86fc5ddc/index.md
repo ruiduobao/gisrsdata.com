@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD44B.006 Terra Vegetation Continuous Fields Yearly Global 250m [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD44B.006 Terra Vegetation Continuous Fields Yearly Global 250m [deprecated] sample image](/img/datasets/86fc5ddc.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/006/MOD44B); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD44B.006 Terra Vegetation Continuous Fields Yearly Global 250m [deprecated]
 
 ## What this dataset is
@@ -26,7 +32,7 @@ data, including all seven bands, and Land Surface Temperature.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2023; resolution: 250 m.
-- Time range: 2000-03-05 至 2023-07-31
+- Time range: 2000-03-05 to 2023-07-31
 
 ## Resolution and specifications
 
@@ -68,11 +74,11 @@ var dataset = ee.ImageCollection('MODIS/006/MOD44B');
 
 - License: proprietary
 - Keywords: annual, geophysical, global, landuse-landcover, mod44b, modis, nasa, terra, tree-cover, vegetation
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

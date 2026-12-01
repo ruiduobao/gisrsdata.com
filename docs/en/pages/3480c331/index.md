@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GOES-17 FDCF Series ABI Level 2 Fire/Hot Spot Characterization Full Disk
 
+<!-- imgpipe:hero -->
+![GOES-17 FDCF Series ABI Level 2 Fire/Hot Spot Characterization Full Disk sample image](/img/datasets/3480c331.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/GOES/17/FDCF); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GOES-17 FDCF Series ABI Level 2 Fire/Hot Spot Characterization Full Disk
 
 ## What this dataset is
@@ -35,7 +41,7 @@ channel with status updates.
 ## Coverage and time range
 
 - Coverage: Coverage: full disk (Americas); time span: 2018 to 2023; resolution: 2,000 m.
-- Time range: 2018-08-27 至 2023-01-10
+- Time range: 2018-08-27 to 2023-01-10
 
 ## Resolution and specifications
 
@@ -74,7 +80,7 @@ var dataset = ee.ImageCollection('NOAA/GOES/17/FDCF');
 
 - License: proprietary
 - Keywords: abi, fdc, fire, goes, goes-17, goes-s, hotspot, nesdis, noaa, ospo, wildfire
-- 数据引用：Early characterization of the active fire detection products derived from the next generation
+- Citation: Early characterization of the active fire detection products derived from the next generation
 NPOESS/VIIRS and GOES-R/ABI instruments.  Schroeder, W., Csiszar, I., et al, (2010), Early
 characterization of the active fire detection products derived from the next generation
 NPOESS/VIIRS and GOES-R/ABI instruments, paper presented at 2010 IEEE International Geoscience
@@ -82,7 +88,7 @@ and Remote Sensing Symposium (IGARSS), Honolulu, HI.
 [doi:10.1109/IGARSS.2010.5650863](https://doi.org/10.1109/IGARSS.2010.5650863)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

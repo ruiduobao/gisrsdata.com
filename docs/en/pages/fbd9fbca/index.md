@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Oxford MAP: Malaria Atlas Project Fractional International Geosphere-Biosphere Programme Landcover
 
+<!-- imgpipe:hero -->
+![Oxford MAP: Malaria Atlas Project Fractional International Geosphere-Biosphere Programme Landcover sample image](/img/datasets/fbd9fbca.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Oxford/MAP/IGBP_Fractional_Landcover_5km_Annual); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Oxford MAP: Malaria Atlas Project Fractional International Geosphere-Biosphere Programme Landcover
 
 ## What this dataset is
@@ -22,7 +28,7 @@ United Kingdom, [https://malariaatlas.org/](https://malariaatlas.org/)).
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2001 to 2013 (annual); resolution: 5,000 m.
-- Time range: 2001-01-01 至 2013-01-01
+- Time range: 2001-01-01 to 2013-01-01
 
 ## Resolution and specifications
 
@@ -74,13 +80,13 @@ var dataset = ee.ImageCollection('Oxford/MAP/IGBP_Fractional_Landcover_5km_Annua
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: igbp, landcover, landuse-landcover, map
-- 数据引用：Weiss, D.J., P.M. Atkinson, S. Bhatt, B. Mappin, S.I. Hay & P.W. Gething
+- Citation: Weiss, D.J., P.M. Atkinson, S. Bhatt, B. Mappin, S.I. Hay & P.W. Gething
 (2014) An effective approach for gap-filling continental scale remotely
 sensed time-series. ISPRS Journal of Photogrammetry and Remote Sensing,
 98, 106-118.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

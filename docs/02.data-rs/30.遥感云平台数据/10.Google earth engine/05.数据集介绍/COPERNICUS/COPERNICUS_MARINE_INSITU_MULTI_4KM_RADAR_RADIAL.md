@@ -16,6 +16,12 @@ tags:
 
 # 哥白尼海洋原位观测：高频雷达径向流
 
+<!-- imgpipe:hero -->
+![哥白尼海洋原位观测：高频雷达径向流 示例图](/img/datasets/954f2a11.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_RADIAL），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global In-situ Observations of Ocean Currents - Radar Radial
 
 ## 这是什么数据

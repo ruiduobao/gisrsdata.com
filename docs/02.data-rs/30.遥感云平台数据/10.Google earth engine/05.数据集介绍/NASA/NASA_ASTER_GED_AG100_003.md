@@ -23,6 +23,12 @@ tags:
 
 # AG100：ASTER 全球发射率数据集 100 米 V003
 
+<!-- imgpipe:hero -->
+![AG100：ASTER 全球发射率数据集 100 米 V003 示例图](/img/datasets/3510f165.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ASTER_GED/AG100_003），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：AG100: ASTER Global Emissivity Dataset 100-meter V003
 
 ## 这是什么数据

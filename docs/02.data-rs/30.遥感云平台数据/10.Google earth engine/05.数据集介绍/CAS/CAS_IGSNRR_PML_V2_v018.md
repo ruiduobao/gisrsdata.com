@@ -15,6 +15,12 @@ tags:
 
 # 全球蒸散发与总初级生产力 PML_V2.1.7（已弃用）
 
+<!-- imgpipe:hero -->
+![全球蒸散发与总初级生产力 PML_V2.1.7（已弃用） 示例图](/img/datasets/78dca129.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CAS/IGSNRR/PML/V2_v018），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PML_V2.1.8: Coupled Evapotranspiration and Gross Primary Product (GPP) [deprecated]
 
 ## 这是什么数据

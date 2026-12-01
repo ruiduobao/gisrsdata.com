@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GPM: Monthly Global Precipitation Measurement (GPM) vRelease 07
 
+<!-- imgpipe:hero -->
+![GPM: Monthly Global Precipitation Measurement (GPM) vRelease 07 sample image](/img/datasets/29f02f85.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GPM_L3/IMERG_MONTHLY_V07); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GPM: Monthly Global Precipitation Measurement (GPM) vRelease 07
 
 ## What this dataset is
@@ -33,7 +39,7 @@ This collection contains data from
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1998 to 2025; resolution: 11,132 m.
-- Time range: 1998-01-01 至 2025-09-01
+- Time range: 1998-01-01 to 2025-09-01
 
 ## Resolution and specifications
 
@@ -77,14 +83,14 @@ var dataset = ee.ImageCollection('NASA/GPM_L3/IMERG_MONTHLY_V07');
 
 - License: proprietary
 - Keywords: climate, geophysical, gpm, imerg, jaxa, monthly, nasa, precipitation, weather
-- 数据引用：Huffman, G.J., E.F. Stocker, D.T. Bolvin, E.J. Nelkin, Jackson Tan (2019),
+- Citation: Huffman, G.J., E.F. Stocker, D.T. Bolvin, E.J. Nelkin, Jackson Tan (2019),
 GPM IMERG Final Precipitation L3 1 month 0.1 degree x 0.1 degree V07,
 Greenbelt, MD, Goddard Earth Sciences Data and Information Services Center
 (GES DISC), Accessed: [Data Access Date], 10.5067/GPM/IMERG/3B-MONTH/07
 
-- DOI：10.5067/GPM/IMERG/3B-MONTH/07
+- DOI: 10.5067/GPM/IMERG/3B-MONTH/07
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

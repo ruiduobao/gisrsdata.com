@@ -19,6 +19,12 @@ tags:
 
 # MYD09GA.005 Aqua 地表反射率日 L2G 全球 1 公里与 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MYD09GA.005 Aqua 地表反射率日 L2G 全球 1 公里与 500 米 [已弃用] 示例图](/img/datasets/4e2cdb33.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD09GA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09GA.005 Aqua Surface Reflectance Daily L2G Global 1km and 500m [deprecated]
 
 ## 这是什么数据

@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 可提取铁
 
+<!-- imgpipe:hero -->
+![iSDAsoil 可提取铁 示例图](/img/datasets/43c016e5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/iron_extractable），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Extractable Iron
 
 ## 这是什么数据

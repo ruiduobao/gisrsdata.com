@@ -20,6 +20,12 @@ tags:
 
 # MCD43A2.005 BRDF-反照率质量 16 天全球 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MCD43A2.005 BRDF-反照率质量 16 天全球 500 米 [已弃用] 示例图](/img/datasets/383ffd43.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MCD43A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43A2.005 BRDF-Albedo Quality 16-Day Global 500m [deprecated]
 
 ## 这是什么数据

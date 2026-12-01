@@ -17,6 +17,12 @@ tags:
 
 # 清华 FROM-GLC 不透水面变化年份（GAIA）
 
+<!-- imgpipe:hero -->
+![清华 FROM-GLC 不透水面变化年份（GAIA） 示例图](/img/datasets/40b0b1e8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Tsinghua/FROM-GLC/GAIA/v10），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Tsinghua FROM-GLC Year of Change to Impervious Surface
 
 ## 这是什么数据

@@ -23,6 +23,12 @@ tags:
 
 # ECMWF 近实时 IFS 大气预报
 
+<!-- imgpipe:hero -->
+![ECMWF 近实时 IFS 大气预报 示例图](/img/datasets/3fdfa56d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/NRT_FORECAST/IFS/OPER），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ECMWF Near-Realtime IFS Atmospheric Forecasts
 
 ## 这是什么数据

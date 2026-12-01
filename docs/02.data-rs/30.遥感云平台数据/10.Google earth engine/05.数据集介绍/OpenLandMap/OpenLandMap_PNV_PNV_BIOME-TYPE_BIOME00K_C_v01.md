@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 生物群系潜在分布
 
+<!-- imgpipe:hero -->
+![OpenLandMap 生物群系潜在分布 示例图](/img/datasets/edd16381.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/PNV/PNV_BIOME-TYPE_BIOME00K_C/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Potential Distribution of Biomes
 
 ## 这是什么数据

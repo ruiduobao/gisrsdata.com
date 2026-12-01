@@ -20,6 +20,12 @@ tags:
 
 # MOD21C1.061 Terra 地表温度与三波段发射率日 L3 全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MOD21C1.061 Terra 地表温度与三波段发射率日 L3 全球 0.05 度 CMG 示例图](/img/datasets/4593321a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD21C1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD21C1.061 Terra Land Surface Temperature and 3-Band Emissivity Daily L3 Global 0.05 Deg CMG
 
 ## 这是什么数据

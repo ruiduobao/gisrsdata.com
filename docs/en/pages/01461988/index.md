@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Tallo: A Global Tree Allometry and Crown Architecture Database V1
 
+<!-- imgpipe:hero -->
+![Tallo: A Global Tree Allometry and Crown Architecture Database V1 sample image](/img/datasets/01461988.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TALLO/TALLO_V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Tallo: A Global Tree Allometry and Crown Architecture Database V1
 
 ## What this dataset is
@@ -26,7 +32,7 @@ This dataset is available through BigQuery at
 ## Coverage and time range
 
 - Coverage: Spatial: 61,856 sampling sites globally; temporal: released 2022; type: table (BigQuery).
-- Time range: 2022-06-08 至 2022-06-09
+- Time range: 2022-06-08 to 2022-06-09
 
 ## Resolution and specifications
 
@@ -71,14 +77,14 @@ var dataset = ee.ImageCollection('TALLO/TALLO_V1');
 
 - License: CC-BY-4.0
 - Keywords: bigquery, biodiversity, biomass, canopy, ecosystems, forest, forest-biomass, height, species
-- 数据引用：Jucker, T., Fischer, F. J., Chave, J., Coomes, D. A., Caspersen, J., Ali, A.,
+- Citation: Jucker, T., Fischer, F. J., Chave, J., Coomes, D. A., Caspersen, J., Ali, A.,
 ... & Zavala, M. A. (2022). Tallo: A global tree allometry and crown
 architecture database. Global Change Biology, 28(17), 5254-5268.
 [doi:10.1111/gcb.16302](https://doi.org/10.1111/gcb.16302)
 
-- DOI：10.1111/gcb.16302
+- DOI: 10.1111/gcb.16302
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

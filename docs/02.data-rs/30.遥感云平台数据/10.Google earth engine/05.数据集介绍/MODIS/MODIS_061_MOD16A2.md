@@ -18,6 +18,12 @@ tags:
 
 # MOD16A2.061 Terra 净蒸散 8 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MOD16A2.061 Terra 净蒸散 8 天全球 500 米 示例图](/img/datasets/040259df.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MOD16A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD16A2.061: Terra Net Evapotranspiration 8-Day Global 500m
 
 ## 这是什么数据

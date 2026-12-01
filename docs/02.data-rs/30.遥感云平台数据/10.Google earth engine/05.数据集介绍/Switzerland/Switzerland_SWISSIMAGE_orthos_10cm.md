@@ -15,6 +15,12 @@ tags:
 
 # SWISSIMAGE 10 厘米 RGB 影像
 
+<!-- imgpipe:hero -->
+![SWISSIMAGE 10 厘米 RGB 影像 示例图](/img/datasets/b8e806f0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Switzerland/SWISSIMAGE/orthos/10cm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SWISSIMAGE 10 cm RGB imagery
 
 ## 这是什么数据

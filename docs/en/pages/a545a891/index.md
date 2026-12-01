@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # World Settlement Footprint 2015
 
+<!-- imgpipe:hero -->
+![World Settlement Footprint 2015 sample image](/img/datasets/a545a891.jpg)
+
+*Sample image from the Google Earth Engine data catalog (DLR/WSF/WSF2015/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: World Settlement Footprint 2015
 
 ## What this dataset is
@@ -25,7 +31,7 @@ For all technical details, please refer to [the publication](https://www.nature.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2015-01-01 至 2016-01-01
+- Time range: 2015-01-01 to 2016-01-01
 
 ## Resolution and specifications
 
@@ -57,14 +63,14 @@ var dataset = ee.Image('DLR/WSF/WSF2015/v1');
 
 - License: CC0-1.0
 - Keywords: landcover, landsat-derived, population, sentinel1-derived, settlement, urban
-- 数据引用：Marconcini, M., Metz-Marconcini, A., Üreyen, S., Palacios-Lopez, D., Hanke, W., Bachofer, F.,
+- Citation: Marconcini, M., Metz-Marconcini, A., Üreyen, S., Palacios-Lopez, D., Hanke, W., Bachofer, F.,
 Zeidler, J., Esch, T., Gorelick, N., Kakarla, A., Paganini, M., Strano, E. (2020).
 Outlining where humans live, the World Settlement Footprint 2015. Scientific Data, 7(1), 1-14.
 [doi:10.1038/s41597-020-00580-5](https://doi.org/10.1038/s41597-020-00580-5)
 
-- DOI：10.1038/s41597-020-00580-5
+- DOI: 10.1038/s41597-020-00580-5
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

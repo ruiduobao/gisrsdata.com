@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-2 Cloud Probability
 
+<!-- imgpipe:hero -->
+![Sentinel-2 Cloud Probability sample image](/img/datasets/1a2cfa86.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S2_CLOUD_PROBABILITY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-2: Cloud Probability
 
 ## What this dataset is
@@ -20,7 +26,7 @@ See [this tutorial](https://developers.google.com/earth-engine/tutorials/communi
 ## Coverage and time range
 
 - Coverage: Global land and coastal areas imaged by Sentinel-2
-- Time range: 2015-06-27 至 2026-11-03
+- Time range: 2015-06-27 to 2026-11-03
 
 ## Resolution and specifications
 
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S2_CLOUD_PROBABILITY');
 
 - License: proprietary
 - Keywords: cloud, copernicus, esa, eu, msi, radiance, satellite-imagery, sentinel, sentinelhub
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

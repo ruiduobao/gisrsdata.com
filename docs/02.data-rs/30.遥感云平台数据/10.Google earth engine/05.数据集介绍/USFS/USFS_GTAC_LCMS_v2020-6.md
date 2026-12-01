@@ -1,5 +1,5 @@
 ---
-title: "USFS Landscape Change Monitoring System v2020.6 (Puerto Rico - US Virgin Islands only) [deprecated]"
+title: "USFS 景观变化监测系统 v2020.6（仅波多黎各-美属维尔京群岛）[已弃用]"
 date: 2026-11-03 12:00:00
 permalink: /pages/92ac8d46/
 categories:
@@ -21,84 +21,45 @@ tags:
   - "sentinel2-derived"
 ---
 
-# USFS Landscape Change Monitoring System v2020.6 (Puerto Rico - US Virgin Islands only) [deprecated]
+# USFS 景观变化监测系统 v2020.6（仅波多黎各-美属维尔京群岛）[已弃用]
 
-> **注意：该数据集已被官方标记为弃用（deprecated），请优先考虑其替代产品。**
+<!-- imgpipe:hero -->
+![USFS 景观变化监测系统 v2020.6（仅波多黎各-美属维尔京群岛）[已弃用] 示例图](/img/datasets/92ac8d46.jpg)
 
-## 数据集简介
+*示例图来源：Google Earth Engine 官方数据目录（USFS/GTAC/LCMS/v2020-6），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-This product is part of the Landscape Change Monitoring System (LCMS) data
-suite. It shows LCMS-modeled change, land cover, and/or land use classes
-for each year. This LCMS version covers Puerto Rico U.S. Virgin Islands (PRUSVI).
+英文原名：USFS Landscape Change Monitoring System v2020.6 (Puerto Rico - US Virgin Islands only) [deprecated]
 
-LCMS is a remote sensing-based system for mapping and monitoring landscape
-change across the United States. Its objective is to develop a consistent
-approach using the latest technology and advancements in change detection to
-produce a "best available" map of landscape change.
+## 这是什么数据
 
-Outputs include three annual products: change, land cover, and land use.
-Change relates specifically to vegetation cover and includes slow loss, fast
-loss (which also includes hydrologic changes such as inundation or
-desiccation), and gain. These values are predicted for each year of the
-Landsat time series and serve as the foundational products for LCMS. Land
-cover and land use maps depict life-form level land cover and broad-level
-land use for each year.
+本产品是景观变化监测系统（LCMS）数据套件的一部分。它显示每年的 LCMS 建模变化、土地覆盖与/或土地利用类别。此 LCMS 版本覆盖波多黎各-美属维尔京群岛（PRUSVI）。
 
-Because no algorithm performs best in all situations, LCMS uses an ensemble
-of models as predictors, which improves map accuracy across a range of
-ecosystems and change processes (Healey et al., 2018). The resulting suite
-of LCMS change, land cover, and land use maps offer a holistic depiction of
-landscape change across the United States over the past four decades.
+LCMS 是一个基于遥感的系统，用于制图与监测全美的景观变化。其目标是开发一种一致的方法，使用最新技术与变化检测进展，生产景观变化的「最佳可用」图。
 
-Predictor layers for the LCMS model include outputs from the LandTrendr and
-CCDC change detection algorithms, and terrain information. These components
-are all accessed and processed using Google Earth Engine (Gorelick et al.,
-2017).
+产出包括三个年度产品：变化、土地覆盖与土地利用。变化专门与植被覆盖相关，包括缓慢损失、快速损失（也包括淹没或干涸等水文变化）与增加。这些值针对 Landsat 时间序列的每一年预测，是 LCMS 的基础产品。土地覆盖与土地利用图描绘每一年的生活型级土地覆盖与大类级土地利用。
 
-Landsat Tier 1 and Sentinel 2A, 2B Level-1C top of atmosphere reflectance
-data are used directly in CCDC and to produce annual composites for
-LandTrendr. cFmask (Zhu and Woodcock, 2012) (Landsat-only), cloudScore
-(Chastain et al., 2019) (Landsat-only), and s2cloudless (Sentinel-Hub, 2021)
-(Sentinel 2-only) are used to mask clouds, while TDOM (Chastain et al.,
-2019) is used to mask cloud shadows (Landsat and Sentinel 2). For
-LandTrendr, the annual medoid is then computed to summarize cloud and cloud
-shadow-free values from each year into a single composite.
+因为没有哪种算法在所有情况下都表现最好，LCMS 使用模型集合作为预测器，这提高了在一系列生态系统与变化过程中的制图精度（Healey 等，2018）。所得 LCMS 变化、土地覆盖与土地利用图套件，整体描绘了过去四十年全美的景观变化。
 
-The composite time series is temporally segmented using LandTrendr (Kennedy
-et al., 2010; Kennedy et al., 2018; Cohen et al., 2018).
+LCMS 模型的预测图层包括 LandTrendr 与 CCDC 变化检测算法的产出，以及地形信息。这些组成部分都使用 Google Earth Engine 访问与处理（Gorelick 等，2017）。
 
-All cloud and cloud shadow free values are also temporally segmented using
-the CCDC algorithm (Zhu and Woodcock, 2014).
+Landsat Tier 1 与 Sentinel-2A、2B 的 1C 级大气顶反射率数据直接用于 CCDC，并用于为 LandTrendr 生产年度合成。cFmask（Zhu 与 Woodcock，2012）（仅 Landsat）、cloudScore（Chastain 等，2019）（仅 Landsat）与 s2cloudless（Sentinel-Hub，2021）（仅 Sentinel-2）用于掩膜云，TDOM（Chastain 等，2019）用于掩膜云影（Landsat 与 Sentinel-2）。对 LandTrendr，然后计算年度中值合成（medoid），将每年的无云与无云影值汇总为单个合成。
 
-The raw composite values, LandTrendr fitted values, pair-wise differences,
-segment duration, change magnitude, and slope, and CCDC September 1 sine and
-cosine coefficients (first 3 harmonics), fitted values, and pairwise
-differences, along with elevation, slope, sine of aspect, cosine of aspect,
-and topographic position indices (Weiss, 2001) from the Digital Elevation
-Models of Puerto Rico (Taylor et al 2008) and the National Oceanic and
-Atmospheric Administration Digital Elevation Model for USVI (Love et
-al. 2014), are used as independent predictor variables in a Random Forest
-(Breiman, 2001) model.
+合成时间序列使用 LandTrendr 做时间分割（Kennedy 等，2010；Kennedy 等，2018；Cohen 等，2018）。
 
-Reference data are collected using TimeSync, a web-based tool that helps
-analysts visualize and interpret the Landsat data record from 1984-present
-(Cohen et al., 2010).
+所有无云与无云影值也使用 CCDC 算法做时间分割（Zhu 与 Woodcock，2014）。
 
-**Additional Resources**
+原始合成值、LandTrendr 拟合值、成对差异、段持续时间、变化幅度与斜率，以及 CCDC 的 9 月 1 日正弦与余弦系数（前 3 个谐波）、拟合值与成对差异，连同来自波多黎各数字高程模型（Taylor 等 2008）与美国国家海洋和大气管理局美属维尔京群岛数字高程模型（Love 等 2014）的高程、坡度、坡向正弦、坡向余弦与地形位置指数（Weiss，2001），被用作随机森林（Breiman，2001）模型的自变量预测器。
 
-* [A more detailed code example of using LCMS data](https://github.com/google/earthengine-community/blob/master/datasets/scripts/LCMS_Visualization.js).
+参考数据使用 TimeSync 收集，这是一个基于网络的工具，帮助分析人员可视化与解译 1984 年至今的 Landsat 数据记录（Cohen 等，2010）。
 
-* The [LCMS Data Explorer](https://apps.fs.usda.gov/lcms-viewer) is a web-based application that
-  provides users the ability to view, analyze, summarize and download LCMS data.
+**其他资源**
 
-* Please see the [LCMS Methods Brief](https://data.fs.usda.gov/geodata/rastergateway/LCMS/LCMS_v2020-6_Methods.pdf)
-  for more detailed information regarding methods and accuracy assessment, or the
-  [LCMS Geodata Clearinghouse](https://data.fs.usda.gov/geodata/rastergateway/LCMS/index.php)
-  for data downloads, metadata, and support documents.
+* [LCMS 数据浏览器](https://apps.fs.usda.gov/lcms-viewer)是一个基于网络的应用，提供用户查看、分析、汇总与下载 LCMS 数据的能力。
 
-Contact [sm.fs.lcms@usda.gov] with any
-questions or specific data requests.
-* **Breiman, L., 2001.**
+* 方法与精度评估的更详细信息请见 [LCMS 方法简报](https://data.fs.usda.gov/geodata/rastergateway/LCMS/LCMS_v2020-6_Methods.pdf)，数据下载、元数据与支持文档见 [LCMS 地理数据交换站](https://data.fs.usda.gov/geodata/rastergateway/LCMS/index.php)。
+
+有任何问题或具体数据请求，请联系 [sm.fs.lcms@usda.gov]。 * **Breiman, L., 2001.**
 Machine Learning. *Springer*,
 45(3): 261-277
 [doi:10.1023/a:1017934522171](https://doi.org/10.1023/a:1017934522171)
@@ -174,59 +135,91 @@ In Remote Sensing of Environment. *Science Direct*,
 144: 152-171
 [doi:10.1016/j.rse.2014.01.011](https://doi.org/10.1016/j.rse.2014.01.011)
 
-## 基本信息
+## 覆盖范围与时间
 
-- 数据集编号（Earth Engine ID）：`USFS/GTAC/LCMS/v2020-6`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：USDA Forest Service (USFS) Geospatial Technology and Applications Center (GTAC)、Google Earth Engine
+- 覆盖范围：空间：波多黎各与美属维尔京群岛；时间：1985 年至 2021 年（逐年）；分辨率：30 米。
 - 时间范围：1985-06-01 至 2021-05-31
-- 空间分辨率：30 米
-- 许可：proprietary
-- 关键词：change, change-detection, forest, gtac, landcover, landsat-derived, landuse, landuse-landcover, lcms, redcastle-resources, rmrs, sentinel2-derived, time-series, usda, usfs
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 30 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| Change | Final thematic LCMS change product. A total of three change classes (slow loss, fast loss, and gain) are mapped for each year. Each class is predicted using a separate Random Forest model, which outputs a probability (proportion of the trees within the Random Forest model) that the pixel belongs to that class. Because of this, individual pixels have three different model outputs for each year. Final classes are assigned to the change class with the highest probability that is also above a specified threshold. Any pixel that does not have any value above each class's respective threshold is assigned to the Stable class.  | 30 |  |
-| Land_Cover | Final thematic LCMS land cover product. A total of 14 land cover classes are mapped on an annual basis using TimeSync reference data and spectral information derived from Landsat imagery. Each class is predicted using a separate Random Forest model, which outputs a probability (proportion of the trees within the Random Forest model) that the pixel belongs to that class. Because of this, individual pixels have 14 different model outputs for each year, and final classes are assigned to the land cover with the highest probability. Seven of the 14 land cover classes indicate a single land cover, where that land cover type covers most of the pixel's area and no other class covers more than 10% of the pixel. There are also seven mixed classes. These represent pixels in which an additional land cover class covers at least 10% of the pixel.  | 30 |  |
-| Land_Use | Final thematic LCMS land use product. A total of 6 land use classes are mapped on an annual basis using TimeSync reference data and spectral information derived from Landsat imagery. Each class is predicted using a separate Random Forest model, which outputs a probability (proportion of the trees within the Random Forest model) that the pixel belongs to that class. Because of this, individual pixels have 6 different model outputs for each year, and final classes are assigned to the land use with the highest probability.  | 30 |  |
-| Change_Raw_Probability_Slow_Loss | Raw LCMS modeled probability of Slow Loss. Defined as: Slow Loss includes the following classes from the TimeSync change process interpretation-    * Structural Decline - Land where trees or other woody vegetation is physically altered by   unfavorable growing conditions brought on by non-anthropogenic or non-mechanical factors.   This type of loss should generally create a trend in the spectral signal(s) (e.g. NDVI   decreasing, Wetness decreasing; SWIR increasing; etc.) however the trend can be subtle.   Structural decline occurs in woody vegetation environments, most likely from insects,   disease, drought, acid rain, etc. Structural decline can include defoliation events that do   not result in mortality such as in Gypsy moth and spruce budworm infestations which may   recover within 1 or 2 years.    * Spectral Decline - A plot where the spectral signal shows a   trend in one or more of the spectral bands or indices (e.g. NDVI decreasing, Wetness   decreasing; SWIR increasing; etc.). Examples include cases where: a) non-forest/non-woody   vegetation shows a trend suggestive of decline (e.g. NDVI decreasing, Wetness decreasing;   SWIR increasing; etc.), or b) where woody vegetation shows a decline trend which is not   related to the loss of woody vegetation, such as when mature tree canopies close resulting   in increased shadowing, when species composition changes from conifer to hardwood, or when   a dry period (as opposed to stronger, more acute drought) causes an apparent decline in   vigor, but no loss of woody material or leaf area.  | 30 |  |
-| Change_Raw_Probability_Fast_Loss | Raw LCMS modeled probability of Fast Loss. Defined as: Fast Loss includes the following classes from the TimeSync change process interpretation-  * Fire - Land altered by fire, regardless of the cause of the ignition (natural or anthropogenic), severity, or land use.  * Harvest - Forest land where trees, shrubs or other vegetation have been severed or removed by anthropogenic means. Examples include clearcutting, salvage logging after fire or insect outbreaks, thinning and other forest management prescriptions (e.g. shelterwood/seedtree harvest).  * Mechanical - Non-forest land where trees, shrubs or other vegetation has been mechanically severed or removed by chaining, scraping, brush sawing, bulldozing, or any other methods of non-forest vegetation removal.  * Wind/ice - Land (regardless of use) where vegetation is altered by wind from hurricanes, tornados, storms and other severe weather events including freezing rain from ice storms.  * Hydrology - Land where flooding has significantly altered woody cover or other Land cover elements regardless of land use (e.g. new mixtures of gravel and vegetation in and around streambeds after a flood).  * Debris - Land (regardless of use) altered by natural material movement associated with landslides, avalanches, volcanos, debris flows, etc.  * Other - Land (regardless of use) where the spectral trend or other supporting evidence suggests a disturbance or change event has occurred but the definitive cause cannot be determined or the type of change fails to meet any of the change process categories defined above.  | 30 |  |
-| Change_Raw_Probability_Gain | Raw LCMS modeled probability of Gain. Defined as: Land exhibiting an increase in vegetation cover due to growth and succession over one or more years. Applicable to any areas that may express spectral change associated with vegetation regrowth. In developed areas, growth can result from maturing vegetation and/or newly installed lawns and landscaping. In forests, growth includes vegetation growth from bare ground, as well as the over topping of intermediate and co-dominate trees and/or lower-lying grasses and shrubs. Growth/Recovery segments recorded following forest harvest will likely transition through different land cover classes as the forest regenerates. For these changes to be considered growth/recovery, spectral values should closely adhere to an increasing trend line (e.g. a positive slope that would, if extended to ~20 years, be on the order of .10 units of NDVI) which persists for several years.  | 30 |  |
-| Land_Cover_Raw_Probability_Trees | Raw LCMS modeled probability of Trees. Defined as: The majority of the pixel is comprised of live or standing dead trees.  | 30 |  |
-| Land_Cover_Raw_Probability_Tall-Shrubs-and-Trees-Mix | Raw LCMS modeled probability of Tall Shrubs and Trees Mix (SEAK Only). Defined as: The majority of the pixel is comprised of shrubs greater than 1m in height and is also comprised of at least 10% live or standing dead trees.  | 30 |  |
-| Land_Cover_Raw_Probability_Shrubs-and-Trees-Mix | Raw LCMS modeled probability of Shrubs and Trees Mix. Defined as: The majority of the pixel is comprised of shrubs and is also comprised of at least 10% live or standing dead trees.  | 30 |  |
-| Land_Cover_Raw_Probability_Grass-Forb-Herb-and-Trees-Mix | Raw LCMS modeled probability of Grass/Forb/Herb and Trees Mix. Defined as: The majority of the pixel is comprised of perennial grasses, forbs, or other forms of herbaceous vegetation and is also comprised of at least 10% live or standing dead trees.  | 30 |  |
-| Land_Cover_Raw_Probability_Barren-and-Trees-Mix | Raw LCMS modeled probability of Barren and Trees Mix. Defined as: The majority of the pixel is comprised of bare soil exposed by disturbance (e.g., soil uncovered by mechanical clearing or forest harvest), as well as perennially barren areas such as deserts, playas, rock outcroppings (including minerals and other geologic materials exposed by surface mining activities), sand dunes, salt flats, and beaches. Roads made of dirt and gravel are also considered barren and is also comprised of at least 10% live or standing dead trees.  | 30 |  |
-| Land_Cover_Raw_Probability_Tall-Shrubs | Raw LCMS modeled probability of Tall Shrubs (SEAK Only). Defined as: The majority of the pixel is comprised of shrubs greater than 1m in height.  | 30 |  |
-| Land_Cover_Raw_Probability_Shrubs | Raw LCMS modeled probability of Shrubs. Defined as: The majority of the pixel is comprised of shrubs.  | 30 |  |
-| Land_Cover_Raw_Probability_Grass-Forb-Herb-and-Shrubs-Mix | Raw LCMS modeled probability of Grass/Forb/Herb and Shrubs Mix. Defined as: The majority of the pixel is comprised of perennial grasses, forbs, or other forms of herbaceous vegetation and is also comprised of at least 10% shrubs.  | 30 |  |
-| Land_Cover_Raw_Probability_Barren-and-Shrubs-Mix | Raw LCMS modeled probability of Barren and Shrubs Mix. Defined as: The majority of the pixel is comprised of bare soil exposed by disturbance (e.g., soil uncovered by mechanical clearing or forest harvest), as well as perennially barren areas such as deserts, playas, rock outcroppings (including minerals and other geologic materials exposed by surface mining activities), sand dunes, salt flats, and beaches. Roads made of dirt and gravel are also considered barren and is also comprised of at least 10% shrubs.  | 30 |  |
-| Land_Cover_Raw_Probability_Grass-Forb-Herb | Raw LCMS modeled probability of Grass/Forb/Herb. Defined as: The majority of the pixel is comprised of perennial grasses, forbs, or other forms of herbaceous vegetation.  | 30 |  |
-| Land_Cover_Raw_Probability_Barren-and-Grass-Forb-Herb-Mix | Raw LCMS modeled probability of Barren and Grass/Forb/Herb Mix. Defined as: The majority of the pixel is comprised of bare soil exposed by disturbance (e.g., soil uncovered by mechanical clearing or forest harvest), as well as perennially barren areas such as deserts, playas, rock outcroppings (including minerals and other geologic materials exposed by surface mining activities), sand dunes, salt flats, and beaches. Roads made of dirt and gravel are also considered barren and is also comprised of at least 10% perennial grasses, forbs, or other forms of herbaceous vegetation.  | 30 |  |
-| Land_Cover_Raw_Probability_Barren-or-Impervious | Raw LCMS modeled probability of Barren or Impervious. Defined as: The majority of the pixel is comprised of 1) bare soil exposed by disturbance (e.g., soil uncovered by mechanical clearing or forest harvest), as well as perennially barren areas such as deserts, playas, rock outcroppings (including minerals and other geologic materials exposed by surface mining activities), sand dunes, salt flats, and beaches. Roads made of dirt and gravel are also considered barren or 2) man-made materials that water cannot penetrate, such as paved roads, rooftops, and parking lots.  | 30 |  |
-| Land_Cover_Raw_Probability_Snow-or-Ice | Raw LCMS modeled probability of Snow or Ice. Defined as: The majority of the pixel is comprised of snow or ice.  | 30 |  |
-| Land_Cover_Raw_Probability_Water | Raw LCMS modeled probability of Water. Defined as: The majority of the pixel is comprised of water.  | 30 |  |
-| Land_Use_Raw_Probability_Agriculture | Raw LCMS modeled probability of Agriculture. Defined as: Land used for the production of food, fiber and fuels which is in either a vegetated or non-vegetated state. This includes but is not limited to cultivated and uncultivated croplands, hay lands, orchards, vineyards, confined livestock operations, and areas planted for production of fruits, nuts or berries. Roads used primarily for agricultural use (i.e. not used for public transport from town to town) are considered agriculture land use.  | 30 |  |
-| Land_Use_Raw_Probability_Developed | Raw LCMS modeled probability of Developed. Defined as: Land covered by man-made structures (e.g. high density residential, commercial, industrial, mining or transportation), or a mixture of both vegetation (including trees) and structures (e.g., low density residential, lawns, recreational facilities, cemeteries, transportation and utility corridors, etc.), including any land functionally altered by human activity.  | 30 |  |
-| Land_Use_Raw_Probability_Forest | Raw LCMS modeled probability of Forest. Defined as: Land that is planted or naturally vegetated and which contains (or is likely to contain) 10% or greater tree cover at some time during a near-term successional sequence. This may include deciduous, evergreen and/or mixed categories of natural forest, forest plantations, and woody wetlands.  | 30 |  |
-| Land_Use_Raw_Probability_Non-Forest-Wetland | Raw LCMS modeled probability of Non-Forest Wetland. Defined as: Lands adjacent to or within a visible water table (either permanently or seasonally saturated) dominated by shrubs or persistent emergents. These wetlands may be situated shoreward of lakes, river channels, or estuaries; on river floodplains; in isolated catchments; or on slopes. They may also occur as prairie potholes, drainage ditches and stock ponds in agricultural landscapes and may also appear as islands in the middle of lakes or rivers. Other examples also include marshes, bogs, swamps, quagmires, muskegs, sloughs, fens, and bayous.  | 30 |  |
-| Land_Use_Raw_Probability_Other | Raw LCMS modeled probability of Other. Defined as: Land (regardless of use) where the spectral trend or other supporting evidence suggests a disturbance or change event has occurred but the definitive cause cannot be determined or the type of change fails to meet any of the change process categories defined above.  | 30 |  |
-| Land_Use_Raw_Probability_Rangeland-or-Pasture | Raw LCMS modeled probability of Rangeland or Pasture. Defined as: This class includes any area that is either a.) Rangeland, where vegetation is a mix of native grasses, shrubs, forbs and grass-like plants largely arising from natural factors and processes such as rainfall, temperature, elevation and fire, although limited management may include prescribed burning as well as grazing by domestic and wild herbivores; or b.) Pasture, where vegetation may range from mixed, largely natural grasses, forbs and herbs to more managed vegetation dominated by grass species that have been seeded and managed to maintain near monoculture.  | 30 |  |
-| QA_Bits | Ancillary information on the origin of the annual LCMS product output values.  | 30 |  |
+| Change | 最终专题 LCMS 变化产品。每年共制图三个变化类别（缓慢损失、快速损失与增加）。每个类别用单独的随机森林模型预测，输出像元属于该类别的概率（随机森林模型中树的比例）。因此，单个像元每年有三个不同的模型输出。最终类别被赋为概率最高且超过指定阈值的变化类别。没有任何值超过各类别各自阈值的像元被赋为稳定（Stable）类别。 | 30 |  |
+| Land_Cover | 最终专题 LCMS 土地覆盖产品。每年共使用 TimeSync 参考数据与源自 Landsat 影像的光谱信息制图 14 个土地覆盖类别。每个类别用单独的随机森林模型预测，输出像元属于该类别的概率。因此，单个像元每年有 14 个不同的模型输出，最终类别被赋为概率最高的土地覆盖。14 个土地覆盖类别中 7 个指示单一土地覆盖，即该土地覆盖类型占据像元大部分面积且没有其他类别覆盖像元的 10% 以上。另有 7 个混合类别，表示像元中还有一种土地覆盖类别覆盖至少 10%。 | 30 |  |
+| Land_Use | 最终专题 LCMS 土地利用产品。每年共使用 TimeSync 参考数据与源自 Landsat 影像的光谱信息制图 6 个土地利用类别。每个类别用单独的随机森林模型预测，输出像元属于该类别的概率。因此，单个像元每年有 6 个不同的模型输出，最终类别被赋为概率最高的土地利用。 | 30 |  |
+| Change_Raw_Probability_Slow_Loss | LCMS 建模的缓慢损失原始概率。定义为：缓慢损失包括 TimeSync 变化过程解译中的以下类别——结构衰退：树木或其他木本植被被非人为或非机械因素带来的不利生长条件物理改变的土地。此类损失通常应在光谱信号中形成趋势（如 NDVI 下降、湿度下降、SWIR 上升等），但趋势可能微妙。结构衰退发生在木本植被环境中，最可能来自昆虫、疾病、干旱、酸雨等。结构衰退可包括不导致死亡的落叶事件，如舞毒蛾与云杉芽虫侵染，可能在 1、2 年内恢复。光谱衰退：地块的光谱信号在一个或多个光谱波段或指数上呈趋势（如 NDVI 下降、湿度下降、SWIR 上升等）。例子包括：a) 非森林/非木本植被呈提示衰退的趋势，或 b) 木本植被呈与木本植被损失无关的衰退趋势，如成熟树冠闭合导致阴影增加、物种组成从针叶变为阔叶，或干旱期（相对于更强、更急性的干旱）导致活力明显下降但无木质材料或叶面积损失。 | 30 |  |
+| Change_Raw_Probability_Fast_Loss | LCMS 建模的快速损失原始概率。定义为：快速损失包括 TimeSync 变化过程解译中的以下类别——火：被火改变的土地，不论点火原因（自然或人为）、严重程度或土地利用。采伐：树木、灌木或其他植被被人为主段切断或移除的林地。例子包括皆伐、火或虫害后的抢救性采伐、间伐与其他森林经营处方（如伞伐/留母树采伐）。机械：树木、灌木或其他植被被链式、刮擦、刷锯、推土或其他非森林植被移除方法机械切断或移除的非林地。风/冰：植被被飓风、龙卷风、风暴等恶劣天气事件的风（包括冰暴的冻雨）改变的土地（不论用途）。水文：洪水显著改变木本覆盖或其他土地覆盖要素的土地（不论用途）（如洪水后河床内外的砾石与植被新混合物）。堆积：被与滑坡、雪崩、火山、泥石流等相关的自然物质运动改变的土地（不论用途）。其他：光谱趋势或其他支持证据提示已发生扰动或变化事件，但确切原因无法确定、或变化类型不符合上述任何变化过程类别的土地（不论用途）。 | 30 |  |
+| Change_Raw_Probability_Gain | LCMS 建模的增加原始概率。定义为：因一年或多年生长与演替而植被覆盖增加的土地。适用于任何可能表达与植被再生长相关的光谱变化的区域。在建成区，生长可来自植被成熟与/或新铺设的草坪与景观。在森林中，生长包括从裸地起的植被生长，以及中间层与共优势树木的超越生长与/或低矮草与灌木。对这些变化被视为生长/恢复，光谱值应紧密遵循上升趋势线（如正斜率，若延伸至约 20 年，量级约为 0.10 个 NDVI 单位）并持续数年。 | 30 |  |
+| Land_Cover_Raw_Probability_Trees | LCMS 建模的树木原始概率。定义为：像元大部分由活立木或站立枯死树组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Tall-Shrubs-and-Trees-Mix | LCMS 建模的高灌木与树木混合原始概率（仅 SEAK）。定义为：像元大部分由高度超过 1 米的灌木组成，且至少 10% 由活立木或站立枯死树组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Shrubs-and-Trees-Mix | LCMS 建模的灌木与树木混合原始概率。定义为：像元大部分由灌木组成，且至少 10% 由活立木或站立枯死树组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Grass-Forb-Herb-and-Trees-Mix | LCMS 建模的草/杂类草/草本与树木混合原始概率。定义为：像元大部分由多年生草、杂类草或其他草本植被组成，且至少 10% 由活立木或站立枯死树组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Barren-and-Trees-Mix | LCMS 建模的裸地与树木混合原始概率。定义为：像元大部分由扰动暴露的裸土（如机械清理或森林采伐揭露的土壤）以及沙漠、干盐湖、岩石露头（包括地表采矿活动暴露的矿物与其他地质材料）、沙丘、盐滩与海滩等常年裸地组成。土路与砾石路也被视为裸地，且至少 10% 由活立木或站立枯死树组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Tall-Shrubs | LCMS 建模的高灌木原始概率（仅 SEAK）。定义为：像元大部分由高度超过 1 米的灌木组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Shrubs | LCMS 建模的灌木原始概率。定义为：像元大部分由灌木组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Grass-Forb-Herb-and-Shrubs-Mix | LCMS 建模的草/杂类草/草本与灌木混合原始概率。定义为：像元大部分由多年生草、杂类草或其他草本植被组成，且至少 10% 由灌木组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Barren-and-Shrubs-Mix | LCMS 建模的裸地与灌木混合原始概率。定义为：像元大部分由扰动暴露的裸土（如机械清理或森林采伐揭露的土壤）以及沙漠、干盐湖、岩石露头（包括地表采矿活动暴露的矿物与其他地质材料）、沙丘、盐滩与海滩等常年裸地组成。土路与砾石路也被视为裸地，且至少 10% 由灌木组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Grass-Forb-Herb | LCMS 建模的草/杂类草/草本原始概率。定义为：像元大部分由多年生草、杂类草或其他草本植被组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Barren-and-Grass-Forb-Herb-Mix | LCMS 建模的裸地与草/杂类草/草本混合原始概率。定义为：像元大部分由扰动暴露的裸土（如机械清理或森林采伐揭露的土壤）以及沙漠、干盐湖、岩石露头（包括地表采矿活动暴露的矿物与其他地质材料）、沙丘、盐滩与海滩等常年裸地组成。土路与砾石路也被视为裸地，且至少 10% 由多年生草、杂类草或其他草本植被组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Barren-or-Impervious | LCMS 建模的裸地或不透水原始概率。定义为：像元大部分由 1) 扰动暴露的裸土以及沙漠、干盐湖、岩石露头、沙丘、盐滩与海滩等常年裸地（土路与砾石路也被视为裸地），或 2) 水不能渗透的人造材料，如铺砌道路、屋顶与停车场组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Snow-or-Ice | LCMS 建模的雪或冰原始概率。定义为：像元大部分由雪或冰组成。 | 30 |  |
+| Land_Cover_Raw_Probability_Water | LCMS 建模的水体原始概率。定义为：像元大部分由水组成。 | 30 |  |
+| Land_Use_Raw_Probability_Agriculture | LCMS 建模的农业原始概率。定义为：用于生产食物、纤维与燃料的土地，处于植被或非植被状态。包括但不限于耕作与未耕作农田、干草地、果园、葡萄园、集中式牲畜养殖场，以及种植用于生产水果、坚果或浆果的区域。主要用于农业用途的道路（即不用于城镇间公共交通的道路）被视为农业土地利用。 | 30 |  |
+| Land_Use_Raw_Probability_Developed | LCMS 建模的建成原始概率。定义为：被人造结构覆盖的土地（如高密度住宅、商业、工业、采矿或交通），或植被（包括树木）与结构的混合（如低密度住宅、草坪、休闲设施、墓地、交通与公用设施走廊等），包括任何被人类活动功能性改变的土地。 | 30 |  |
+| Land_Use_Raw_Probability_Forest | LCMS 建模的森林原始概率。定义为：被种植或自然植被覆盖、且在近期演替序列的某个时刻含有（或可能含有）10% 或以上树冠覆盖的土地。这可包括天然林的落叶、常绿与/或混交类别、人工林与木本湿地。 | 30 |  |
+| Land_Use_Raw_Probability_Non-Forest-Wetland | LCMS 建模的非森林湿地原始概率。定义为：毗邻可见水位或位于其内（永久或季节性饱和）、以灌木或多年生挺水植物为主的土地。这些湿地可位于湖泊、河道或河口的向岸侧；在河流洪泛区；在孤立的集水区；或在坡地上。它们也可作为农业景观中的草原洼地、排水沟与牲畜池塘出现，也可作为湖泊或河流中央的岛屿出现。其他例子还包括沼泽（marshes、bogs、swamps）、泥沼、 muskeg、slough、fen 与 bayou。 | 30 |  |
+| Land_Use_Raw_Probability_Other | LCMS 建模的其他原始概率。定义为：光谱趋势或其他支持证据提示已发生扰动或变化事件，但确切原因无法确定、或变化类型不符合上述任何变化过程类别的土地（不论用途）。 | 30 |  |
+| Land_Use_Raw_Probability_Rangeland-or-Pasture | LCMS 建模的牧场或草场原始概率。定义为：此类包括以下任一区域：a) 牧场（rangeland），植被是原生草、灌木、杂类草与草类植物的混合，主要由降雨、温度、高程与火等自然因素与过程产生，有限管理可包括计划烧除以及家养与野生食草动物放牧；或 b) 草场（pasture），植被可从混合的、大体天然的草、杂类草与草本，到被播种与管理以维持近单一种植的、以草种为主的更受管理的植被。 | 30 |  |
+| QA_Bits | 关于年度 LCMS 产品产出值来源的辅助信息。 | 30 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全美景观变化年度监测。
+- 分析森林扰动与恢复轨迹。
+- 为土地管理提供变化/覆盖/利用三套产品。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('USFS/GTAC/LCMS/v2020-6');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`USFS/GTAC/LCMS/v2020-6`
+- 提供方：USDA Forest Service (USFS) Geospatial Technology and Applications Center (GTAC)、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/USFS_GTAC_LCMS_v2020-6
+* [A more detailed code example of using LCMS data](https://github.com/google/earthengine-community/blob/master/datasets/scripts/LCMS_Visualization.js).
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：change, change-detection, forest, gtac, landcover, landsat-derived, landuse, landuse-landcover, lcms, redcastle-resources, rmrs, sentinel2-derived, time-series, usda, usfs
 - 数据引用：USDA Forest Service. 2021. USFS Landscape Change Monitoring System
 v2020.6 (Puerto Rico - US Virgin Islands only). Salt Lake City, Utah.
 
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 精确空间范围：经度 -135.286° 至 -56.4463°，纬度 20.3838° 至 52.4594°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：1985-06-01 至 2021-05-31。〔来源：STAC extent.temporal.interval〕
+- 原生地面采样距离（GSD）：30 米（与金字塔名义像元大小口径可能不同，引用分辨率时请注明）。〔来源：STAC summaries.gsd〕
+- 官方推荐可视化参数：ChangeViz（波段 Change，拉伸 1 – 5，调色板 3d4551, f39268, d54309, 00a398, 1b1716, b30088）；lcViz（波段 Land_Cover，拉伸 1 – 15，调色板 15 色）；luViz（波段 Land_Use，拉伸 1 – 7，调色板 3d4551, f39268, d54309, 00a398, 1b1716）。〔来源：STAC summaries.gee:visualizations〕
+- 使用条款原文：The USDA Forest Service makes no warranty, expressed or implied, including the warranties of merchantability and fitness for a particular purpose, nor assumes any legal liability or responsibility for the accuracy, reliability, completeness or utility of these geospatial data, or for the improper or incorrect use of these geospatial data. These geospatial data and related maps or graphics are not legal documents and are not intended to be used as such. The data and maps may not be used to determine title, ownership, legal descriptions or boundaries, legal jurisdiction, or restrictions that may be in place on either public or private land. Natural hazards may or may not be depicted on the data and maps, and land users should exercise due caution. The data are dynamic and may change over time. The user is responsible to verify the limitations of the geospatial data and to use the data accordingly. These data were collected using funding from the U.S. Government and can be used without additional permissions or fees. If you use these data in a publication, presentation, or other research product please use the following citation: USDA Forest Service. 2021. USFS Landscape Change Monitoring System v2020.6 (Puerto Rico - US Virgin Islands only). Salt Lake City, Utah.（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：deprecated = true（已弃用）；gee:status = deprecated；version = v2020.6；latest-version: USFS_GTAC_LCMS_v2022-8；successor-version: USFS_GTAC_LCMS_v2022-8。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：USDA Forest Service (USFS) Geospatial Technology and Applications Center (GTAC)（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/USFS/USFS_GTAC_LCMS_v2020-6.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [USFS Landscape Change Monitoring System  v2024-10 (CONUS and OCONUS) [deprecated]](/pages/fde64ac6/)
+- [USFS Landscape Change Monitoring System v2020.5 (Conterminous United States and Southeastern Alaska) [deprecated]](/pages/b89ba2b0/)
+- [USFS Landscape Change Monitoring System v2021.7 (Conterminous United States and Southeastern Alaska) [deprecated]](/pages/ff17e0cf/)
+- [USFS Landscape Change Monitoring System v2022.8 (CONUS and OCONUS) [deprecated]](/pages/1a91d679/)
+
+> **注意：该数据集已被官方标记为弃用（deprecated），请优先考虑其替代产品。**

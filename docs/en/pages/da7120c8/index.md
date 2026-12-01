@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MEaSUREs Greenland Ice Velocity: Selected Glacier Site Velocity Maps from Optical Images Version 2
 
+<!-- imgpipe:hero -->
+![MEaSUREs Greenland Ice Velocity: Selected Glacier Site Velocity Maps from Optical Images Version 2 sample image](/img/datasets/da7120c8.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OSU/GIMP/ICE_VELOCITY_OPT); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MEaSUREs Greenland Ice Velocity: Selected Glacier Site Velocity Maps from Optical Images Version 2
 
 ## What this dataset is
@@ -33,7 +39,7 @@ dates used are included as per-image metadata fields.
 ## Coverage and time range
 
 - Coverage: Spatial: selected Greenland glacier outlet areas; temporal: 1985 to 2016 (monthly); resolution: 100 m.
-- Time range: 1985-03-01 至 2016-09-30
+- Time range: 1985-03-01 to 2016-09-30
 
 ## Resolution and specifications
 
@@ -69,16 +75,16 @@ var dataset = ee.ImageCollection('OSU/GIMP/ICE_VELOCITY_OPT');
 
 - License: proprietary
 - Keywords: arctic, cryosphere, gimp, greenland, ice, nasa, polar, velocity
-- 数据引用：Howat, I. 2017. MEaSUREs Greenland Ice Velocity: Selected
+- Citation: Howat, I. 2017. MEaSUREs Greenland Ice Velocity: Selected
 Glacier Site Velocity Maps from Optical Images, Version 2.
 [Indicate subset used]. Boulder, Colorado USA. NASA National
 Snow and Ice Data Center Distributed Active Archive Center.
 [doi:10.5067/VM5DZ20MYF5C](https://doi.org/10.5067/VM5DZ20MYF5C).
 [Date Accessed].
 
-- DOI：10.5067/VM5DZ20MYF5C
+- DOI: 10.5067/VM5DZ20MYF5C
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

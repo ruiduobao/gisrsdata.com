@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEOS-CF rpl tavg1hr v1: Goddard Earth Observing System Composition Forecast
 
+<!-- imgpipe:hero -->
+![GEOS-CF rpl tavg1hr v1: Goddard Earth Observing System Composition Forecast sample image](/img/datasets/b0d4fd6a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GEOS-CF/v1/rpl/tavg1hr); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEOS-CF rpl tavg1hr v1: Goddard Earth Observing System Composition Forecast
 
 ## What this dataset is
@@ -60,7 +66,7 @@ when deciding which version to use in your analysis.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2018 to 2026; resolution: 27,750 m.
-- Time range: 2018-01-01 至 2026-01-02
+- Time range: 2018-01-01 to 2026-01-02
 
 ## Resolution and specifications
 
@@ -172,15 +178,15 @@ var dataset = ee.ImageCollection('NASA/GEOS-CF/v1/rpl/tavg1hr');
 
 - License: proprietary
 - Keywords: atmosphere, composition, forecast, geos, gmao, nasa
-- 数据引用：Keller, C. A., Knowland, K. E., Duncan, B. N., Liu, J., Anderson, D. C.,
+- Citation: Keller, C. A., Knowland, K. E., Duncan, B. N., Liu, J., Anderson, D. C.,
 Das, S., ... & Pawson, S. (2021). Description of the NASA GEOS composition
 forecast modeling system GEOS-CF v1. 0. Journal of Advances in Modeling
 Earth Systems, 13(4), e2020MS002413.
 [doi:10.1029/2020MS002413](https://doi.org/10.1029/2020MS002413)
 
-- DOI：10.1029/2020MS002413
+- DOI: 10.1029/2020MS002413
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

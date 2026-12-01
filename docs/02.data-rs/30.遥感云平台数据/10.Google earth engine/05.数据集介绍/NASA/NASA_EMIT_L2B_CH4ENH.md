@@ -16,6 +16,12 @@ tags:
 
 # 地球表面矿物尘源调查-甲烷增强
 
+<!-- imgpipe:hero -->
+![地球表面矿物尘源调查-甲烷增强 示例图](/img/datasets/88d470ff.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/EMIT/L2B/CH4ENH），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Earth Surface Mineral Dust Source Investigation- Methane Enhancement
 
 ## 这是什么数据

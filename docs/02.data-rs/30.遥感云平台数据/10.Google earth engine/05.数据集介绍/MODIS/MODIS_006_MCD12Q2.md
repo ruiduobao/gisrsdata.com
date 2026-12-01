@@ -19,6 +19,12 @@ tags:
 
 # MCD12Q2.006 土地覆盖动力学年度全球 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MCD12Q2.006 土地覆盖动力学年度全球 500 米（已弃用） 示例图](/img/datasets/d42cf828.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MCD12Q2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD12Q2.006 Land Cover Dynamics Yearly Global 500m [deprecated]
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE MFRI（平均火返回间隔）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE MFRI（平均火返回间隔）v1.2.0 示例图](/img/datasets/fde00c02.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/MFRI/v1_2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE MFRI (Mean Fire Return Interval) v1.2.0
 
 ## 这是什么数据

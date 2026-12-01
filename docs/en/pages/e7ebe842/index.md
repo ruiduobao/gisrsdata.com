@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Sentinel-3 OLCI EFR: Ocean and Land Colour Instrument, Full Resolution
 
+<!-- imgpipe:hero -->
+![Sentinel-3 OLCI EFR: Ocean and Land Colour Instrument, Full Resolution sample image](/img/datasets/e7ebe842.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/S3/OLCI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Sentinel-3 OLCI EFR: Ocean and Land Color Instrument Earth Observation Full Resolution
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The Sentinel-3 OLCI instrument is based on the opto-mechanical and imaging desig
 ## Coverage and time range
 
 - Coverage: Global, about every 2 days
-- Time range: 2016-10-18 至 2026-11-02
+- Time range: 2016-10-18 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -72,7 +78,7 @@ var dataset = ee.ImageCollection('COPERNICUS/S3/OLCI');
 
 - License: proprietary
 - Keywords: copernicus, esa, eu, olci, radiance, satellite-imagery, sentinel, toa
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -16,6 +16,12 @@ tags:
 
 # ECOSTRESS 分片辅助 NDVI 与反照率 L2 全球 70 米 V002
 
+<!-- imgpipe:hero -->
+![ECOSTRESS 分片辅助 NDVI 与反照率 L2 全球 70 米 V002 示例图](/img/datasets/a7bebe55.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ECOSTRESS/L2T_STARS/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ECOSTRESS Tiled Ancillary NDVI and Albedo L2 Global 70 m V002
 
 ## 这是什么数据

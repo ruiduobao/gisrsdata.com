@@ -20,6 +20,12 @@ tags:
 
 # VNP09GA：VIIRS 地表反射率逐日 500 米与 1 公里 [已弃用]
 
+<!-- imgpipe:hero -->
+![VNP09GA：VIIRS 地表反射率逐日 500 米与 1 公里 [已弃用] 示例图](/img/datasets/940b557d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP09GA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP09GA: VIIRS Surface Reflectance Daily 500m and 1km [deprecated]
 
 ## 这是什么数据

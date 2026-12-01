@@ -19,6 +19,12 @@ tags:
 
 # MYD14A2.061：Aqua 热异常与火 8 天全球 1 公里
 
+<!-- imgpipe:hero -->
+![MYD14A2.061：Aqua 热异常与火 8 天全球 1 公里 示例图](/img/datasets/0b8d7e79.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD14A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD14A2.061: Aqua Thermal Anomalies & Fire 8-Day Global 1km
 
 ## 这是什么数据

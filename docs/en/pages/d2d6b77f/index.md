@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # iSDAsoil Depth to Bedrock
 
+<!-- imgpipe:hero -->
+![iSDAsoil Depth to Bedrock sample image](/img/datasets/d2d6b77f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ISDASOIL/Africa/v1/bedrock_depth); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: iSDAsoil Depth to Bedrock
 
 ## What this dataset is
@@ -33,7 +39,7 @@ Further information can be found in the
 ## Coverage and time range
 
 - Coverage: Africa
-- Time range: 2001-01-01 至 2017-01-01
+- Time range: 2001-01-01 to 2017-01-01
 
 ## Resolution and specifications
 
@@ -67,13 +73,13 @@ var dataset = ee.Image('ISDASOIL/Africa/v1/bedrock_depth');
 
 - License: CC-BY-4.0
 - Keywords: africa, bedrock, isda, soil
-- 数据引用：Hengl, T., Miller, M.A.E., Kri&zcaron;an, J., et al. African soil properties and nutrients
+- Citation: Hengl, T., Miller, M.A.E., Kri&zcaron;an, J., et al. African soil properties and nutrients
 mapped at 30 m spatial resolution using two-scale ensemble machine learning.
 Sci Rep 11, 6130 (2021).
 [doi:10.1038/s41598-021-85639-y](https://doi.org/10.1038/s41598-021-85639-y)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

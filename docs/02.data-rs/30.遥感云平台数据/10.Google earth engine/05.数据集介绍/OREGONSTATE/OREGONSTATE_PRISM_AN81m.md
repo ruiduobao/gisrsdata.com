@@ -21,6 +21,12 @@ tags:
 
 # PRISM 逐月空间数据集 AN81m [已弃用]
 
+<!-- imgpipe:hero -->
+![PRISM 逐月空间数据集 AN81m [已弃用] 示例图](/img/datasets/b865a04a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OREGONSTATE/PRISM/AN81m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PRISM Monthly Spatial Dataset AN81m [deprecated]
 
 ## 这是什么数据

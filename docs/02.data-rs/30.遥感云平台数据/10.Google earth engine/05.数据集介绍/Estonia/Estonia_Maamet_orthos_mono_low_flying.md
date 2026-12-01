@@ -14,6 +14,12 @@ tags:
 
 # 爱沙尼亚单色低空正射影像
 
+<!-- imgpipe:hero -->
+![爱沙尼亚单色低空正射影像 示例图](/img/datasets/ddf5edfa.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Estonia/Maamet/orthos/mono_low_flying），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Estonia mono low flying orthophotos
 
 ## 这是什么数据

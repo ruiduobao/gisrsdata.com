@@ -17,6 +17,12 @@ tags:
 
 # VNP43IA1：BRDF/反照率模型参数逐日 L3 全球 500 米 SIN 网格
 
+<!-- imgpipe:hero -->
+![VNP43IA1：BRDF/反照率模型参数逐日 L3 全球 500 米 SIN 网格 示例图](/img/datasets/3e009701.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP43IA1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP43IA1: BRDF/Albedo Model Parameters Daily L3 Global 500m SIN Grid
 
 ## 这是什么数据

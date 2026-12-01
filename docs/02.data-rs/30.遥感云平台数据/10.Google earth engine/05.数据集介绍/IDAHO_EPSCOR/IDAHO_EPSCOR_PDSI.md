@@ -21,6 +21,12 @@ tags:
 
 # PDSI：爱达荷大学帕尔默干旱严重指数（已弃用）
 
+<!-- imgpipe:hero -->
+![PDSI：爱达荷大学帕尔默干旱严重指数（已弃用） 示例图](/img/datasets/14a8e5bc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IDAHO_EPSCOR/PDSI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PDSI: University of Idaho Palmer Drought Severity Index [deprecated]
 
 ## 这是什么数据

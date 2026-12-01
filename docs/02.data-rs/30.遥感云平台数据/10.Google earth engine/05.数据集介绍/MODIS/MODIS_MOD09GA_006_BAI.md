@@ -20,6 +20,12 @@ tags:
 
 # MODIS Terra 每日 BAI
 
+<!-- imgpipe:hero -->
+![MODIS Terra 每日 BAI 示例图](/img/datasets/8c427a86.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MOD09GA_006_BAI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Terra Daily BAI
 
 ## 这是什么数据

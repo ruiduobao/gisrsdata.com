@@ -20,6 +20,12 @@ tags:
 
 # GPM：月度全球降水测量（GPM）v6
 
+<!-- imgpipe:hero -->
+![GPM：月度全球降水测量（GPM）v6 示例图](/img/datasets/0308328b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GPM_L3/IMERG_MONTHLY_V06），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPM: Monthly Global Precipitation Measurement (GPM) v6
 
 ## 这是什么数据

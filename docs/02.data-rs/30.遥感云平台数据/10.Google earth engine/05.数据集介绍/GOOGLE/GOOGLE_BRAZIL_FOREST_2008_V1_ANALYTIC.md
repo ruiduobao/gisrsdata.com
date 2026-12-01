@@ -18,6 +18,12 @@ tags:
 
 # 巴西森林影像数据集 2008：分析底图
 
+<!-- imgpipe:hero -->
+![巴西森林影像数据集 2008：分析底图 示例图](/img/datasets/9ead8e0f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/BRAZIL_FOREST_2008/V1/ANALYTIC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Brazil Forest Imagery Dataset 2008: Analytic Basemap
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET geeSEBAL Monthly Evapotranspiration v2.1
 
+<!-- imgpipe:hero -->
+![OpenET geeSEBAL Monthly Evapotranspiration v2.1 sample image](/img/datasets/567adab6.jpg)
+
+*Sample image from the Google Earth Engine data catalog (projects/openet/assets/geesebal/conus/gridmet/monthly/v2_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET geeSEBAL Monthly Evapotranspiration v2.1
 
 ## What this dataset is
@@ -86,7 +92,7 @@ Landsat LST data.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 2015 to 2026 (monthly); resolution: 30 m.
-- Time range: 2015-10-01 至 2026-09-01
+- Time range: 2015-10-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -120,16 +126,16 @@ var dataset = ee.ImageCollection('projects/openet/assets/geesebal/conus/gridmet/
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Laipelt, L., Kayser, R.H.B., Fleischmann, A.S., Ruhoff, A., Bastiaanssen,
+- Citation: Laipelt, L., Kayser, R.H.B., Fleischmann, A.S., Ruhoff, A., Bastiaanssen,
 W., Erickson, T.A. and Melton, F., 2021. Long-term monitoring of
 evapotranspiration using the SEBAL algorithm and Google Earth Engine cloud
 computing. ISPRS Journal of Photogrammetry and Remote Sensing, 178,
 pp.81-96.
 [doi:10.1016/j.isprsjprs.2021.05.018](https://doi.org/10.1016/j.isprsjprs.2021.05.018)
 
-- DOI：10.1016/j.isprsjprs.2021.05.018
+- DOI: 10.1016/j.isprsjprs.2021.05.018
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

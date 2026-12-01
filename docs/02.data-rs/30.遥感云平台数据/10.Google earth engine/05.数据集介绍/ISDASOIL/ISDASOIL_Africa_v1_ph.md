@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil pH
 
+<!-- imgpipe:hero -->
+![iSDAsoil pH 示例图](/img/datasets/2442f2c8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/ph），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil pH
 
 ## 这是什么数据

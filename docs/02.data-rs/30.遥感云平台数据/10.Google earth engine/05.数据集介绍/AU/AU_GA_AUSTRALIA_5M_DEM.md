@@ -19,6 +19,12 @@ tags:
 
 # 澳大利亚 5 米高程模型（LiDAR 汇编）
 
+<!-- imgpipe:hero -->
+![澳大利亚 5 米高程模型（LiDAR 汇编） 示例图](/img/datasets/eb3acc3a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AU/GA/AUSTRALIA_5M_DEM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Australian 5M DEM
 
 ## 这是什么数据

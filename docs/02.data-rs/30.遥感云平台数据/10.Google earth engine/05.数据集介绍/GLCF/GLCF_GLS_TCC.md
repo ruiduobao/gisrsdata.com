@@ -17,6 +17,12 @@ tags:
 
 # GLCF：Landsat 树冠覆盖连续场（已弃用）
 
+<!-- imgpipe:hero -->
+![GLCF：Landsat 树冠覆盖连续场（已弃用） 示例图](/img/datasets/c133e62e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GLCF/GLS_TCC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GLCF: Landsat Tree Cover Continuous Fields [deprecated]
 
 ## 这是什么数据

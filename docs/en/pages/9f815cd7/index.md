@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # EO-1 Hyperion Hyperspectral Imager
 
+<!-- imgpipe:hero -->
+![EO-1 Hyperion Hyperspectral Imager sample image](/img/datasets/9f815cd7.jpg)
+
+*Sample image from the Google Earth Engine data catalog (EO1/HYPERION); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: EO-1 Hyperion Hyperspectral Imager
 
 ## What this dataset is
@@ -33,7 +39,7 @@ original source have been downloaded.
 ## Coverage and time range
 
 - Coverage: Global (by scene)
-- Time range: 2001-05-01 至 2017-03-13
+- Time range: 2001-05-01 to 2017-03-13
 
 ## Resolution and specifications
 
@@ -145,9 +151,9 @@ var dataset = ee.ImageCollection('EO1/HYPERION');
 
 - License: proprietary
 - Keywords: eo-1, hyperion, hyperspectral, satellite-imagery, usgs
-- 数据引用：Data available from the U.S. Geological Survey.
+- Citation: Data available from the U.S. Geological Survey.
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

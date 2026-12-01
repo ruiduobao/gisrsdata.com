@@ -19,6 +19,12 @@ tags:
 
 # 协调 Landsat Sentinel-2 动态地表水体范围（DSWx-HLS）V1
 
+<!-- imgpipe:hero -->
+![协调 Landsat Sentinel-2 动态地表水体范围（DSWx-HLS）V1 示例图](/img/datasets/0bb51b32.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OPERA/DSWX/L3_V1/HLS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Dynamic Surface Water Extent from Harmonized Landsat Sentinel-2 (DSWx-HLS) V1
 
 ## 这是什么数据

@@ -22,6 +22,12 @@ tags:
 
 # GOES-17 MCMIPF 系列 ABI 二级云与水分影像全圆盘
 
+<!-- imgpipe:hero -->
+![GOES-17 MCMIPF 系列 ABI 二级云与水分影像全圆盘 示例图](/img/datasets/919f02a3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GOES/17/MCMIPF），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GOES-17 MCMIPF Series ABI Level 2 Cloud and Moisture Imagery Full Disk
 
 ## 这是什么数据

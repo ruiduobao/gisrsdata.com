@@ -20,6 +20,12 @@ tags:
 
 # 澳大利亚水文强化高程模型 DEM-H
 
+<!-- imgpipe:hero -->
+![澳大利亚水文强化高程模型 DEM-H 示例图](/img/datasets/583e2ba3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AU/GA/DEM_1SEC/v10/DEM-H），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：DEM-H: Australian SRTM Hydrologically Enforced Digital Elevation Model
 
 ## 这是什么数据

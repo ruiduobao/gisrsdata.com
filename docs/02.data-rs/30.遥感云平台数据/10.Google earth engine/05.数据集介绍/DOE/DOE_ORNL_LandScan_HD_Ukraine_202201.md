@@ -14,6 +14,12 @@ tags:
 
 # LandScan 高清人口数据：乌克兰（2022 年 1 月）
 
+<!-- imgpipe:hero -->
+![LandScan 高清人口数据：乌克兰（2022 年 1 月） 示例图](/img/datasets/c7a57ce4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（DOE/ORNL/LandScan_HD/Ukraine_202201），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LandScan High Definition Data for Ukraine, January 2022
 
 ## 这是什么数据

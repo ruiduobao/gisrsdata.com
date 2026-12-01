@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ALOS DSM: Global 30m  v4.1
 
+<!-- imgpipe:hero -->
+![ALOS DSM: Global 30m  v4.1 sample image](/img/datasets/774620fb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/ALOS/AW3D30/V4_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ALOS DSM: Global 30m  v4.1
 
 ## What this dataset is
@@ -62,7 +68,7 @@ and ice areas, which cause some height errors in the final DSM.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 24 January 2006 to 12 May 2011 (source data period); resolution: 30 m.
-- Time range: 2006-01-24 至 2011-05-12
+- Time range: 2006-01-24 to 2011-05-12
 
 ## Resolution and specifications
 
@@ -97,13 +103,13 @@ var dataset = ee.ImageCollection('JAXA/ALOS/AW3D30/V4_1');
 
 - License: proprietary
 - Keywords: alos, dem, elevation, elevation-topography, geophysical, jaxa, topography
-- 数据引用：T. Tadono, H. Ishida, F. Oda, S. Naito, K. Minakawa, H. Iwamoto
+- Citation: T. Tadono, H. Ishida, F. Oda, S. Naito, K. Minakawa, H. Iwamoto
 : Precise Global DEM Generation By ALOS PRISM, ISPRS Annals of
 the Photogrammetry, Remote Sensing and Spatial Information Sciences,
 Vol.II-4, pp.71-76, 2014. [PDF file](https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/II-4/71/2014/isprsannals-II-4-71-2014.pdf)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

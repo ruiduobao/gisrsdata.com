@@ -16,6 +16,12 @@ tags:
 
 # 芬兰 NRG NLS 正射影像 50 厘米（SMK 提供）
 
+<!-- imgpipe:hero -->
+![芬兰 NRG NLS 正射影像 50 厘米（SMK 提供） 示例图](/img/datasets/f4209a99.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Finland/SMK/VV/50cm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Finland NRG NLS orthophotos 50 cm by SMK
 
 ## 这是什么数据

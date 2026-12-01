@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Colour — Transparency, Multi-Sensor 4 km
 
+<!-- imgpipe:hero -->
+![Global Ocean Colour — Transparency, Multi-Sensor 4 km sample image](/img/datasets/ab75e1cd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/OC_GLO_BGC/TRANSPARENCY_MULTI_4KM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Ocean Colour: Bio-Geo-Chemical, L4, from Satellite Observations, Transparency, Multi-Sensor, 4KM
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Note: the provider may remove Copernicus Marine data (especially Near Real-Time,
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2025-02-10 至 2026-10-26
+- Time range: 2025-02-10 to 2026-10-26
 
 ## Resolution and specifications
 
@@ -58,13 +64,13 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/OC_GLO_BGC/TRANSPARENCY_MULT
 
 - License: CC-BY-4.0
 - Keywords: copernicus, oceans
-- 数据引用：Copernicus Global Ocean Colour:  Global Ocean Satellite Observations,
+- Citation: Copernicus Global Ocean Colour:  Global Ocean Satellite Observations,
 ACRI-ST company (Sophia Antipolis, France) is providing Bio-Geo-Chemical
 (BGC) products based on the Copernicus-GlobColour processor.
 [doi:10.48670/moi-00279](https://doi.org/10.48670/moi-00279)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

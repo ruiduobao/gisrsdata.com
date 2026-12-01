@@ -18,6 +18,12 @@ tags:
 
 # OpenLandMap 潜在 FAPAR 逐月
 
+<!-- imgpipe:hero -->
+![OpenLandMap 潜在 FAPAR 逐月 示例图](/img/datasets/284f7bab.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/PNV/PNV_FAPAR_PROBA-V_D/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Potential FAPAR Monthly
 
 ## 这是什么数据

@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE PLS（低严重度火百分比）v1.2.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE PLS（低严重度火百分比）v1.2.0 示例图](/img/datasets/cfcc463e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/PLS/v1_2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE PLS (Percent Low-severity Fire) v1.2.0
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # 哥白尼全球土地覆盖 LC100 第 3 集合（100 米）
 
+<!-- imgpipe:hero -->
+![哥白尼全球土地覆盖 LC100 第 3 集合（100 米） 示例图](/img/datasets/ab21afa1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/Landcover/100m/Proba-V-C3/Global），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Land Cover Layers: CGLS-LC100 Collection 3
 
 ## 这是什么数据

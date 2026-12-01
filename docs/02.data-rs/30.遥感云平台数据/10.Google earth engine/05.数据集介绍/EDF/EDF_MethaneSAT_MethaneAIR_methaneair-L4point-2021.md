@@ -20,6 +20,12 @@ tags:
 
 # MethaneAIR L4 点源 2021（已弃用）
 
+<!-- imgpipe:hero -->
+![MethaneAIR L4 点源 2021（已弃用） 示例图](/img/datasets/aafea29a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EDF/MethaneSAT/MethaneAIR/methaneair-L4point-2021），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MethaneAIR L4 Point Sources 2021 [deprecated]
 
 ## 这是什么数据

@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 可提取铝
 
+<!-- imgpipe:hero -->
+![iSDAsoil 可提取铝 示例图](/img/datasets/b264f71c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/aluminium_extractable），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil extractable Aluminium
 
 ## 这是什么数据

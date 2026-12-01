@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Oxford MAP LST: Malaria Atlas Project Gap-Filled Nighttime Land Surface Temperature [deprecated]
 
+<!-- imgpipe:hero -->
+![Oxford MAP LST: Malaria Atlas Project Gap-Filled Nighttime Land Surface Temperature [deprecated] sample image](/img/datasets/4b12bcbe.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Oxford/MAP/LST_Night_5km_Monthly); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Oxford MAP LST: Malaria Atlas Project Gap-Filled Nighttime Land Surface Temperature [deprecated]
 
 ## What this dataset is
@@ -22,7 +28,7 @@ United Kingdom, [https://malariaatlas.org/](https://malariaatlas.org/)).
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2001 to 2015 (monthly); resolution: 5,000 m.
-- Time range: 2001-03-01 至 2015-06-01
+- Time range: 2001-03-01 to 2015-06-01
 
 ## Resolution and specifications
 
@@ -56,13 +62,13 @@ var dataset = ee.ImageCollection('Oxford/MAP/LST_Night_5km_Monthly');
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: lst, map, oxford, surface-temperature, weather-and-climate
-- 数据引用：Weiss, D.J., P.M. Atkinson, S. Bhatt, B. Mappin, S.I. Hay & P.W. Gething
+- Citation: Weiss, D.J., P.M. Atkinson, S. Bhatt, B. Mappin, S.I. Hay & P.W. Gething
 (2014) An effective approach for gap-filling continental scale remotely
 sensed time-series. ISPRS Journal of Photogrammetry and Remote Sensing,
 98, 106-118.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

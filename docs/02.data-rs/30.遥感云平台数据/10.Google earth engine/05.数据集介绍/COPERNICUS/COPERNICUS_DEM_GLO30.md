@@ -16,6 +16,12 @@ tags:
 
 # 哥白尼全球 30 米高程模型 GLO-30（已弃用）
 
+<!-- imgpipe:hero -->
+![哥白尼全球 30 米高程模型 GLO-30（已弃用） 示例图](/img/datasets/191e6d51.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/DEM/GLO30），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus DEM GLO-30: Global 30m Digital Elevation Model [deprecated]
 
 ## 这是什么数据

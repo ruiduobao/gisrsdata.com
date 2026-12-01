@@ -23,6 +23,12 @@ tags:
 
 # 哨兵-5P 离线紫外气溶胶指数（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 离线紫外气溶胶指数（L3） 示例图](/img/datasets/7e8b854c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/OFFL/L3_AER_AI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P OFFL AER AI: Offline UV Aerosol Index
 
 ## 这是什么数据

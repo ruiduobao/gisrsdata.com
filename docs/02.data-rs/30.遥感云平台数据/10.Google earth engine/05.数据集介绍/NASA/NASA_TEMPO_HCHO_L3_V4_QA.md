@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网 HCHO（QA 过滤）垂直柱 V04
 
+<!-- imgpipe:hero -->
+![TEMPO 格网 HCHO（QA 过滤）垂直柱 V04 示例图](/img/datasets/cefdcd3d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/HCHO_L3_V4_QA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded HCHO (QA filtered) vertical columns V04
 
 ## 这是什么数据

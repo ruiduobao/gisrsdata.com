@@ -18,6 +18,12 @@ tags:
 
 # ALOS-2 PALSAR-2 条带模式 2.1 级产品（2024 年 1 月能登地震应急观测）
 
+<!-- imgpipe:hero -->
+![ALOS-2 PALSAR-2 条带模式 2.1 级产品（2024 年 1 月能登地震应急观测） 示例图](/img/datasets/b836b19e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/PALSAR-2/Level2_1/StripMap_202401），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ALOS-2 PALSAR-2 StripMap Level 2.1
 
 ## 这是什么数据

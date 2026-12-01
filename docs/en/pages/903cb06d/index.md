@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # PRISM Monthly Spatial Dataset ANm
 
+<!-- imgpipe:hero -->
+![PRISM Monthly Spatial Dataset ANm sample image](/img/datasets/903cb06d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OREGONSTATE/PRISM/ANm); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: PRISM Monthly Spatial Dataset ANm
 
 ## What this dataset is
@@ -43,7 +49,7 @@ Spatial Datasets](https://www.prism.oregonstate.edu/documents/PRISM_datasets.pdf
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 1895 to present (monthly); resolution: 4,638.3 m.
-- Time range: 1895-01-01 至 2026-09-01
+- Time range: 1895-01-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -82,13 +88,13 @@ var dataset = ee.ImageCollection('OREGONSTATE/PRISM/ANm');
 
 - License: proprietary
 - Keywords: geophysical, monthly, oregonstate, precipitation, pressure, prism, temperature, vapor, weather, weather-and-climate
-- 数据引用：[Daly, C., Halbleib, M., Smith, J.I., Gibson, W.P., Doggett, M.K.,
+- Citation: [Daly, C., Halbleib, M., Smith, J.I., Gibson, W.P., Doggett, M.K.,
 Taylor, G.H., Curtis, J., and Pasteris, P.A. 2008. Physiographically-sensitive
 mapping of temperature and precipitation across the conterminous
 United States. International Journal of Climatology, 28: 2031-2064](https://www.prism.oregonstate.edu/documents/pubs/2008intjclim_physiographicMapping_daly.pdf)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

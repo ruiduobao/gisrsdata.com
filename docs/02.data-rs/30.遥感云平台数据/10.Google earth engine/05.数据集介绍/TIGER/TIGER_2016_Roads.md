@@ -17,6 +17,12 @@ tags:
 
 # TIGER：美国人口普查道路
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查道路 示例图](/img/datasets/978de92e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2016/Roads），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census Roads
 
 ## 这是什么数据

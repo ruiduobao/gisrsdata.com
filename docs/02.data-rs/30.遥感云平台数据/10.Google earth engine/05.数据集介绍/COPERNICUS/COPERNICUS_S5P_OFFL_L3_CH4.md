@@ -22,6 +22,12 @@ tags:
 
 # 哨兵-5P 离线甲烷（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 离线甲烷（L3） 示例图](/img/datasets/26f73ae7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/OFFL/L3_CH4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P OFFL CH4: Offline Methane
 
 ## 这是什么数据

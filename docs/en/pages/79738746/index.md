@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OPERA Land Surface Disturbance Annual from Harmonized Landsat Sentinel-2 (DIST-ANN-HLS) V1
 
+<!-- imgpipe:hero -->
+![OPERA Land Surface Disturbance Annual from Harmonized Landsat Sentinel-2 (DIST-ANN-HLS) V1 sample image](/img/datasets/79738746.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OPERA/DIST/L3_DIST-ANN-HLS/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OPERA Land Surface Disturbance Annual from Harmonized Landsat Sentinel-2 (DIST-ANN-HLS) V1
 
 ## What this dataset is
@@ -24,7 +30,7 @@ and generic disturbance metrics (GEN) across 21 raster layers.
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2023 to 2025 (annual); resolution: 30 m.
-- Time range: 2023-01-01 至 2025-01-01
+- Time range: 2023-01-01 to 2025-01-01
 
 ## Resolution and specifications
 
@@ -82,7 +88,7 @@ var dataset = ee.ImageCollection('OPERA/DIST/L3_DIST-ANN-HLS/V1');
 
 - License: proprietary
 - Keywords: disturbance, forest, forest-biomass, geophysical, landsat-derived, nasa, opera, sentinel2-derived, vegetation
-- 数据引用：Hansen, M. (2024). OPERA Land Surface Disturbance Annual from Harmonized Landsat
+- Citation: Hansen, M. (2024). OPERA Land Surface Disturbance Annual from Harmonized Landsat
 Sentinel-2 product (Version 1) [Dataset]. NASA Land Processes Distributed Active
 Archive Center.
 [https://doi.org/10.5067/SNWG/OPERA_L3_DIST-ANN-HLS_V1.001](https://doi.org/10.5067/SNWG/OPERA_L3_DIST-ANN-HLS_V1.001)
@@ -92,9 +98,9 @@ Kerr, T., Mikus, A., Dominguez, C. O., Tyukavina, A., & Lima, A. (2025).
 Rapid monitoring of global land change. Nature Communications, 16, 8820.
 [https://doi.org/10.1038/s41467-025-64014-9](https://doi.org/10.1038/s41467-025-64014-9)
 
-- DOI：10.5067/SNWG/OPERA_L3_DIST-ANN-HLS_V1.001
+- DOI: 10.5067/SNWG/OPERA_L3_DIST-ANN-HLS_V1.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

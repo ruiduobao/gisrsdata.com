@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global built-up surface 1975-2030 (P2023A)
 
+<!-- imgpipe:hero -->
+![GHSL: Global built-up surface 1975-2030 (P2023A) sample image](/img/datasets/9724c860.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_BUILT_S); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global built-up surface 1975-2030 (P2023A)
 
 ## What this dataset is
@@ -28,7 +34,7 @@ Regional and Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 1975 to 2030 (5-year intervals, interpolated/extrapolated); resolution: 100 m.
-- Time range: 1975-01-01 至 2030-12-31
+- Time range: 1975-01-01 to 2030-12-31
 
 ## Resolution and specifications
 
@@ -62,9 +68,9 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_BUILT_S');
 
 - License: proprietary
 - Keywords: built, built-environment, builtup, copernicus, ghsl, jrc, landcover, landsat-derived, population, sdg, sentinel2-derived, settlement, urban
-- DOI：10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA
+- DOI: 10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

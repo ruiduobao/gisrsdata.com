@@ -20,6 +20,12 @@ tags:
 
 # 哨兵-2 云概率
 
+<!-- imgpipe:hero -->
+![哨兵-2 云概率 示例图](/img/datasets/1a2cfa86.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S2_CLOUD_PROBABILITY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-2: Cloud Probability
 
 ## 这是什么数据

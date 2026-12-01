@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # IPCC AR6 Sea Level Projections Regional (Medium Confidence)
 
+<!-- imgpipe:hero -->
+![IPCC AR6 Sea Level Projections Regional (Medium Confidence) sample image](/img/datasets/fd53e731.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IPCC/AR6/SLP); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: IPCC AR6 Sea Level Projections Regional (Medium Confidence)
 
 ## What this dataset is
@@ -57,7 +63,7 @@ verticallandmotion      | Vertical Land Motion (non-climatic processes)
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2020-01-01 至 2120-01-01
+- Time range: 2020-01-01 to 2120-01-01
 
 ## Resolution and specifications
 
@@ -169,7 +175,7 @@ var dataset = ee.ImageCollection('IPCC/AR6/SLP');
 
 - License: CC-BY-4.0
 - Keywords: ipcc, oceans, sea-level-changes
-- 数据引用：Garner, G. G., T. Hermans, R. E. Kopp, A. B. A. Slangen, T. L. Edwards,
+- Citation: Garner, G. G., T. Hermans, R. E. Kopp, A. B. A. Slangen, T. L. Edwards,
 A. Levermann, S. Nowikci, M. D. Palmer, C. Smith, B. Fox-Kemper,
 H. T. Hewitt, C. Xiao, G. Aðalgeirsdóttir, S. S. Drijfhout, T. L. Edwards,
 N. R. Golledge, M. Hemer, G. Krinner, A. Mix, D. Notz, S. Nowicki,
@@ -179,7 +185,7 @@ accessed [YYYY-MM-DD] at
 [10.5281/zenodo.5914709](https://doi.org/10.5281/zenodo.5914709)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

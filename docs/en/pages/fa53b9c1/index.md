@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
+<!-- imgpipe:hero -->
+![AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid sample image](/img/datasets/fa53b9c1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid
 
 ## What this dataset is
@@ -25,7 +31,7 @@ global grid (EPSG:4326).
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2018 to 2026; resolution: 111,320 m.
-- Time range: 2018-02-17 至 2026-10-28
+- Time range: 2018-02-17 to 2026-10-28
 
 ## Resolution and specifications
 
@@ -99,13 +105,13 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20');
 
 - License: CC0-1.0
 - Keywords: aerosol, aot, atmosphere, daily, nasa, noaa, viirs
-- 数据引用：Hsu, C., et al. (2019). VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3
+- Citation: Hsu, C., et al. (2019). VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3
 Global 1.0 Deg Grid. NASA Goddard Space Flight Center,
 [doi:10.5067/VIIRS/AERDB_D3_VIIRS_NOAA20.002](https://doi.org/10.5067/VIIRS/AERDB_D3_VIIRS_NOAA20.002)
 
-- DOI：10.5067/VIIRS/AERDB_D3_VIIRS_NOAA20.002
+- DOI: 10.5067/VIIRS/AERDB_D3_VIIRS_NOAA20.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

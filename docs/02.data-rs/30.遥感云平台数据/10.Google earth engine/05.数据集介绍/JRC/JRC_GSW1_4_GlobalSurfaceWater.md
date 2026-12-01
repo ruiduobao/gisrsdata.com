@@ -19,6 +19,12 @@ tags:
 
 # JRC 全球地表水制图图层 v1.4
 
+<!-- imgpipe:hero -->
+![JRC 全球地表水制图图层 v1.4 示例图](/img/datasets/0d647c0f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GSW1_4/GlobalSurfaceWater），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：JRC Global Surface Water Mapping Layers, v1.4
 
 ## 这是什么数据

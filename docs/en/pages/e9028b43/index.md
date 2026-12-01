@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ESA CCI Above-Ground Biomass for 2007, 2010, 2015-2022 (v6.0)
 
+<!-- imgpipe:hero -->
+![ESA CCI Above-Ground Biomass for 2007, 2010, 2015-2022 (v6.0) sample image](/img/datasets/e9028b43.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ESA/CCI/Above_Ground_Biomass/V6_0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ESA CCI Above-Ground Biomass for 2007, 2010, 2015-2022 (v6.0)
 
 ## What this dataset is
@@ -34,7 +40,7 @@ data, limiting biases between the 2007-2010 and the 2015+ maps.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2007-01-01 至 2023-01-01
+- Time range: 2007-01-01 to 2023-01-01
 - Cadence: Selected years (2007, 2010, 2015-2022)
 
 ## Resolution and specifications
@@ -69,15 +75,15 @@ var dataset = ee.ImageCollection('ESA/CCI/Above_Ground_Biomass/V6_0');
 
 - License: CC-BY-4.0
 - Keywords: biomass, cci, ecosystems, esa, forest
-- 数据引用：Santoro, M.; Cartus, O. (2025): ESA Biomass Climate Change Initiative
+- Citation: Santoro, M.; Cartus, O. (2025): ESA Biomass Climate Change Initiative
 (Biomass_cci): Global datasets of forest above-ground biomass for the
 years 2007, 2010, 2015, 2016, 2017, 2018, 2019, 2020, 2021 and 2022,
 v6.0. NERC EDS Centre for Environmental Data Analysis, 17 April 2025.
 doi:10.5285/95913ffb6467447ca72c4e9d8cf30501.
 
-- DOI：10.5285/95913ffb6467447ca72c4e9d8cf30501
+- DOI: 10.5285/95913ffb6467447ca72c4e9d8cf30501
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

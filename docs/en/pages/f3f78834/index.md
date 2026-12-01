@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP09GA: VIIRS Surface Reflectance Daily 500m and 1km
 
+<!-- imgpipe:hero -->
+![VNP09GA: VIIRS Surface Reflectance Daily 500m and 1km sample image](/img/datasets/f3f78834.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/VNP09GA); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP09GA: VIIRS Surface Reflectance Daily 500m and 1km
 
 ## What this dataset is
@@ -33,7 +39,7 @@ Assessment website](https://landweb.modaps.eosdis.nasa.gov/browse?sensor=VIIRS&s
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 500 m and 1 km.
-- Time range: 2012-01-19 至 2026-10-28
+- Time range: 2012-01-19 to 2026-10-28
 
 ## Resolution and specifications
 
@@ -96,11 +102,11 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/VNP09GA');
 
 - License: proprietary
 - Keywords: daily, nasa, noaa, npp, reflectance, satellite-imagery, sr, viirs, vnp09ga
-- 数据引用：Vermote, E., Franch, B., Claverie, M. (2023). VIIRS/NPP Surface Reflectance Daily L2G Global 1km and 500m SIN Grid V002 [Data set]. NASA EOSDIS Land Processes Distributed Active Archive Center.
+- Citation: Vermote, E., Franch, B., Claverie, M. (2023). VIIRS/NPP Surface Reflectance Daily L2G Global 1km and 500m SIN Grid V002 [Data set]. NASA EOSDIS Land Processes Distributed Active Archive Center.
 
-- DOI：10.5067/VIIRS/VNP09GA.002
+- DOI: 10.5067/VIIRS/VNP09GA.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

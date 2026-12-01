@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m [deprecated] sample image](/img/datasets/877e12fd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP46A2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m [deprecated]
 
 ## What this dataset is
@@ -27,7 +33,7 @@ Function (BRDF).
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2012 to 2024 (daily); resolution: 500 m.
-- Time range: 2012-01-19 至 2024-12-26
+- Time range: 2012-01-19 to 2024-12-26
 
 ## Resolution and specifications
 
@@ -69,10 +75,10 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP46A2');
 
 - License: proprietary
 - Keywords: brdf, daily, nasa, nighttime, noaa, population, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
-- DOI：10.5067/VIIRS/VNP46A2.001
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- DOI: 10.5067/VIIRS/VNP46A2.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

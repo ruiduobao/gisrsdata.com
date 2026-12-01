@@ -19,6 +19,12 @@ tags:
 
 # MEaSUREs 格陵兰冰流速：光学影像选定冰川站点流速图第 2 版
 
+<!-- imgpipe:hero -->
+![MEaSUREs 格陵兰冰流速：光学影像选定冰川站点流速图第 2 版 示例图](/img/datasets/da7120c8.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OSU/GIMP/ICE_VELOCITY_OPT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MEaSUREs Greenland Ice Velocity: Selected Glacier Site Velocity Maps from Optical Images Version 2
 
 ## 这是什么数据

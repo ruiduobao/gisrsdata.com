@@ -23,6 +23,12 @@ tags:
 
 # GHSL：全球建成区表面 10 米（P2023A）
 
+<!-- imgpipe:hero -->
+![GHSL：全球建成区表面 10 米（P2023A） 示例图](/img/datasets/a10e4a06.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2023A/GHS_BUILT_S_10m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global built-up surface 10m (P2023A)
 
 ## 这是什么数据

@@ -17,6 +17,12 @@ tags:
 
 # IBGE：巴西近邻地理区 2025
 
+<!-- imgpipe:hero -->
+![IBGE：巴西近邻地理区 2025 示例图](/img/datasets/251a85fa.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IBGE/IMEDIATAS/V2025），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：IBGE: Brazil Immediate Geographic Regions 2025
 
 ## 这是什么数据

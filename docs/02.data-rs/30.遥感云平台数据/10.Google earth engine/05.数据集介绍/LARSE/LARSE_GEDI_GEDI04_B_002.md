@@ -18,6 +18,12 @@ tags:
 
 # GEDI L4B 格网地上生物量密度（版本 2）
 
+<!-- imgpipe:hero -->
+![GEDI L4B 格网地上生物量密度（版本 2） 示例图](/img/datasets/188c3bdf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI04_B_002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L4B Gridded Aboveground Biomass Density (Version 2)
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # MYD21C1.061 Aqua 地表温度与三波段发射率日 L3 全球 0.05 度 CMG
 
+<!-- imgpipe:hero -->
+![MYD21C1.061 Aqua 地表温度与三波段发射率日 L3 全球 0.05 度 CMG 示例图](/img/datasets/e25ce455.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD21C1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD21C1.061 Aqua Land Surface Temperature and 3-Band Emissivity Daily L3 Global 0.05 Deg CMG
 
 ## 这是什么数据

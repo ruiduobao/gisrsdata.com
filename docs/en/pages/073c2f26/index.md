@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Colour — Plankton, OLCI 300 m
 
+<!-- imgpipe:hero -->
+![Global Ocean Colour — Plankton, OLCI 300 m sample image](/img/datasets/073c2f26.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/OC_GLO_BGC/PLANKTON_OLCI_300M); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Ocean Colour: Bio-Geo-Chemical, L4, from Satellite Observations, Plankton, OLCI, 300M
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Note: the provider may remove Copernicus Marine data (especially Near Real-Time,
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2025-03-01 至 2026-09-01
+- Time range: 2025-03-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -56,13 +62,13 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/OC_GLO_BGC/PLANKTON_OLCI_300
 
 - License: CC-BY-4.0
 - Keywords: copernicus, oceans
-- 数据引用：Copernicus Global Ocean Colour:  Global Ocean Satellite Observations,
+- Citation: Copernicus Global Ocean Colour:  Global Ocean Satellite Observations,
 ACRI-ST company (Sophia Antipolis, France) is providing Bio-Geo-Chemical
 (BGC) products based on the Copernicus-GlobColour processor.
 [doi:10.48670/moi-00279](https://doi.org/10.48670/moi-00279)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

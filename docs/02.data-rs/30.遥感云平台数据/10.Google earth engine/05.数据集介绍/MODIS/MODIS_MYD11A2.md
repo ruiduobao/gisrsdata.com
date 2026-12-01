@@ -20,6 +20,12 @@ tags:
 
 # MYD11A2.005 地表温度与发射率 8 天 L3 全球 1 公里 [已弃用]
 
+<!-- imgpipe:hero -->
+![MYD11A2.005 地表温度与发射率 8 天 L3 全球 1 公里 [已弃用] 示例图](/img/datasets/d602c2cf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD11A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD11A2.005 Land Surface Temperature and Emissivity 8-Day L3 Global 1km [deprecated]
 
 ## 这是什么数据

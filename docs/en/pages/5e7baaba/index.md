@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # TOMS and OMI Merged Ozone Data v3 [deprecated]
 
+<!-- imgpipe:hero -->
+![TOMS and OMI Merged Ozone Data v3 [deprecated] sample image](/img/datasets/5e7baaba.jpg)
+
+*Sample image from the Google Earth Engine data catalog (TOMS/MERGED); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: TOMS and OMI Merged Ozone Data v3 [deprecated]
 
 ## What this dataset is
@@ -27,7 +33,7 @@ with no data.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 1978 to present; resolution: 111,000 m (about 1 degree).
-- Time range: 1978-11-01 至 2026-04-11
+- Time range: 1978-11-01 to 2026-04-11
 
 ## Resolution and specifications
 
@@ -60,7 +66,7 @@ var dataset = ee.ImageCollection('TOMS/MERGED');
 
 - License: proprietary
 - Keywords: atmosphere, aura, climate, geophysical, ges-disc, goddard, nasa, omi, ozone, toms, weather-and-climate
-- 数据引用：The data set source should be properly cited when the data are used.
+- Citation: The data set source should be properly cited when the data are used.
 A formal reference of the form: \<authors\>, 2012, last updated 2013:
 \<dataset name\>. NASA/GSFC, Greenbelt, MD, USA, NASA Goddard Earth Sciences
 Data and Information Services Center (GES DISC). Accessed
@@ -69,7 +75,7 @@ Parsons et al. (2010),
 [doi:10.1029/2010EO340001](https://doi.org/10.1029/2010EO340001)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

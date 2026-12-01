@@ -21,6 +21,12 @@ tags:
 
 # MOD09GA.006 Terra 地表反射率日产品全球 1 公里与 500 米（已弃用）
 
+<!-- imgpipe:hero -->
+![MOD09GA.006 Terra 地表反射率日产品全球 1 公里与 500 米（已弃用） 示例图](/img/datasets/f24617c1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MOD09GA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MOD09GA.006 Terra Surface Reflectance Daily Global 1km and 500m [deprecated]
 
 ## 这是什么数据

@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 总氮
 
+<!-- imgpipe:hero -->
+![iSDAsoil 总氮 示例图](/img/datasets/8312ef42.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/nitrogen_total），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Total Nitrogen
 
 ## 这是什么数据

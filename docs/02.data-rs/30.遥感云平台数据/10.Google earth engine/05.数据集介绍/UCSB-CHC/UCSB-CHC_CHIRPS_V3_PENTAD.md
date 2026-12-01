@@ -18,6 +18,12 @@ tags:
 
 # CHIRPS 降水候：气候危害中心带站点的红外降水（3.0 版）
 
+<!-- imgpipe:hero -->
+![CHIRPS 降水候：气候危害中心带站点的红外降水（3.0 版） 示例图](/img/datasets/babe4e05.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UCSB-CHC/CHIRPS/V3/PENTAD），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CHIRPS Precipitation Pentad: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0)
 
 ## 这是什么数据

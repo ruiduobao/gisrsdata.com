@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # 2000 Greenland Mosaic - Greenland Ice Mapping Project (GIMP)
 
+<!-- imgpipe:hero -->
+![2000 Greenland Mosaic - Greenland Ice Mapping Project (GIMP) sample image](/img/datasets/c8cdeaa2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (OSU/GIMP/2000_IMAGERY_MOSAIC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: 2000 Greenland Mosaic - Greenland Ice Mapping Project (GIMP)
 
 ## What this dataset is
@@ -33,7 +39,7 @@ the resolution of Landsat band-8.
 ## Coverage and time range
 
 - Coverage: Spatial: Greenland ice sheet; temporal: 1999 to 2002; resolution: 15 m.
-- Time range: 1999-06-30 至 2002-09-04
+- Time range: 1999-06-30 to 2002-09-04
 
 ## Resolution and specifications
 
@@ -74,15 +80,15 @@ var dataset = ee.Image('OSU/GIMP/2000_IMAGERY_MOSAIC');
 
 - License: proprietary
 - Keywords: arctic, gimp, greenland, imagery, nasa, polar, radarsat-1, satellite-imagery
-- 数据引用：Howat, I.M., A. Negrete, B.E. Smith, 2014, The Greenland Ice
+- Citation: Howat, I.M., A. Negrete, B.E. Smith, 2014, The Greenland Ice
 Mapping Project (GIMP) land classification and surface elevation
 datasets, The Cryosphere, 8, 1509-1518,
 [doi:10.5194/tc-8-1509-2014](https://doi.org/10.5194/tc-8-1509-2014)
 [article pdf](https://www.the-cryosphere.net/8/1509/2014/tc-8-1509-2014.pdf)
 
-- DOI：10.5067/4RNTRRE4JCYD
+- DOI: 10.5067/4RNTRRE4JCYD
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

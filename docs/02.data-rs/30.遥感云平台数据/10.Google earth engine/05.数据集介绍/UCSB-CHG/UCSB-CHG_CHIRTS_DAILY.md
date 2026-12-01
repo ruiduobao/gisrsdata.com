@@ -21,6 +21,12 @@ tags:
 
 # CHIRTS 温度逐日：气候危害中心带站点的红外温度逐日数据产品
 
+<!-- imgpipe:hero -->
+![CHIRTS 温度逐日：气候危害中心带站点的红外温度逐日数据产品 示例图](/img/datasets/b88bfce7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UCSB-CHG/CHIRTS/DAILY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CHIRTS Temperature Daily: Climate Hazards Center InfraRed Temperature with Stations daily data product
 
 ## 这是什么数据

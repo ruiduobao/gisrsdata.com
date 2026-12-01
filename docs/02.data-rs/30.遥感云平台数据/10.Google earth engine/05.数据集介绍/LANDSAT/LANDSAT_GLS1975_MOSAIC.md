@@ -16,6 +16,12 @@ tags:
 
 # Landsat 全球土地调查 1975 镶嵌图
 
+<!-- imgpipe:hero -->
+![Landsat 全球土地调查 1975 镶嵌图 示例图](/img/datasets/d566ae8a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/GLS1975_MOSAIC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Global Land Survey 1975 Mosaic
 
 ## 这是什么数据

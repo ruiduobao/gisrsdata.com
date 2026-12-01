@@ -21,6 +21,12 @@ tags:
 
 # MYD09A1.061 Aqua 地表反射率 8 天全球 500 米
 
+<!-- imgpipe:hero -->
+![MYD09A1.061 Aqua 地表反射率 8 天全球 500 米 示例图](/img/datasets/d644386b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD09A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09A1.061 Aqua Surface Reflectance 8-Day Global 500m
 
 ## 这是什么数据

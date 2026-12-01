@@ -18,6 +18,12 @@ tags:
 
 # 协调版哨兵-2 MSI 一级 C 大气顶反射率
 
+<!-- imgpipe:hero -->
+![协调版哨兵-2 MSI 一级 C 大气顶反射率 示例图](/img/datasets/07bc7cbd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S2_HARMONIZED），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Harmonized Sentinel-2 MSI: MultiSpectral Instrument, Level-1C (TOA)
 
 ## 这是什么数据

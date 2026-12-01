@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR GRIDSAT-B1: Geostationary IR Channel Brightness Temperature
 
+<!-- imgpipe:hero -->
+![NOAA CDR GRIDSAT-B1: Geostationary IR Channel Brightness Temperature sample image](/img/datasets/a8c34af0.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/GRIDSAT-B1/V2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR GRIDSAT-B1: Geostationary IR Channel Brightness Temperature
 
 ## What this dataset is
@@ -49,7 +55,7 @@ Notes:
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1980 to 2024; resolution: 7,792 m.
-- Time range: 1980-01-01 至 2024-09-30
+- Time range: 1980-01-01 to 2024-09-30
 
 ## Resolution and specifications
 
@@ -96,15 +102,15 @@ var dataset = ee.ImageCollection('NOAA/CDR/GRIDSAT-B1/V2');
 
 - License: proprietary
 - Keywords: brightness, cdr, climate, fundamental, geostationary, infrared, isccp, noaa, reflectance, sr, weather-and-climate
-- 数据引用：Kenneth R. Knapp, and NOAA CDR Program (2014): NOAA Climate Data Record
+- Citation: Kenneth R. Knapp, and NOAA CDR Program (2014): NOAA Climate Data Record
 (CDR) of Gridded Satellite Data from ISCCP B1 (GridSat-B1) 11 micron
 Brightness Temperature, Version 2. [indicate subset used]. NOAA National
 Climatic Data Center. [doi:10.7289/V59P2ZKR](https://doi.org/10.7289/V59P2ZKR)
 [access date].
 
-- DOI：10.7289/V59P2ZKR
+- DOI: 10.7289/V59P2ZKR
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -18,6 +18,12 @@ tags:
 
 # 全球摩擦面 2019 [已弃用]
 
+<!-- imgpipe:hero -->
+![全球摩擦面 2019 [已弃用] 示例图](/img/datasets/67001827.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Oxford/MAP/friction_surface_2019），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Friction Surface 2019 [deprecated]
 
 ## 这是什么数据

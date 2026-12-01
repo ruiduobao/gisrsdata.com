@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MERIT Hydro: Global Hydrography Datasets
 
+<!-- imgpipe:hero -->
+![MERIT Hydro: Global Hydrography Datasets sample image](/img/datasets/bfe11eff.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MERIT/Hydro/v1_0_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MERIT Hydro: Global Hydrography Datasets
 
 ## What this dataset is
@@ -61,7 +67,7 @@ Data Sources:
 ## Coverage and time range
 
 - Coverage: Coverage: 90° N to 60° S; resolution: 3 arc-seconds (about 92.77 m).
-- Time range: 1987-01-01 至 2017-01-01
+- Time range: 1987-01-01 to 2017-01-01
 
 ## Resolution and specifications
 
@@ -106,14 +112,14 @@ var dataset = ee.Image('MERIT/Hydro/v1_0_1');
 
 - License: ODbL-1.0
 - Keywords: dem, elevation, flow-direction, hand, hydrography, hydrosheds, merit, river-width, surface-ground-water, upstream-drainage-area
-- 数据引用：Yamazaki D., D. Ikeshima, J. Sosa, P.D. Bates, G.H. Allen, T.M. Pavelsky.
+- Citation: Yamazaki D., D. Ikeshima, J. Sosa, P.D. Bates, G.H. Allen, T.M. Pavelsky.
 MERIT Hydro: A high-resolution global hydrography map based on latest
 topography datasets
 Water Resources Research, vol.55, pp.5053-5073, 2019,
 [doi:10.1029/2019WR024873](https://doi.org/10.1029/2019WR024873)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

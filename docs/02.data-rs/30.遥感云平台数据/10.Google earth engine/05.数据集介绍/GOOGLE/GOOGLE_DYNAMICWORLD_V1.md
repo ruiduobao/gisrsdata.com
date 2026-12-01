@@ -18,6 +18,12 @@ tags:
 
 # Dynamic World V1（动态世界）
 
+<!-- imgpipe:hero -->
+![Dynamic World V1（动态世界） 示例图](/img/datasets/a78539ca.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/DYNAMICWORLD/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Dynamic World V1
 
 ## 这是什么数据

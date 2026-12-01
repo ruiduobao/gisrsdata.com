@@ -18,6 +18,12 @@ tags:
 
 # ALOS 全球 30 米 DSM v2.1（已弃用）
 
+<!-- imgpipe:hero -->
+![ALOS 全球 30 米 DSM v2.1（已弃用） 示例图](/img/datasets/4e1fdf4b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/AW3D30/V2_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ALOS DSM: Global 30m v2.1 [deprecated]
 
 ## 这是什么数据

@@ -15,6 +15,12 @@ tags:
 
 # 西班牙 RGB 正射影像 10 厘米
 
+<!-- imgpipe:hero -->
+![西班牙 RGB 正射影像 10 厘米 示例图](/img/datasets/8464b62b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Spain/PNOA/PNOA10），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Spain RGB orthophotos 10 cm
 
 ## 这是什么数据

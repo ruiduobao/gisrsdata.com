@@ -18,6 +18,12 @@ tags:
 
 # CryoSat-2 南极 1 公里高程模型
 
+<!-- imgpipe:hero -->
+![CryoSat-2 南极 1 公里高程模型 示例图](/img/datasets/a0390601.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CPOM/CryoSat2/ANTARCTICA_DEM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CryoSat-2 Antarctica 1km DEM
 
 ## 这是什么数据

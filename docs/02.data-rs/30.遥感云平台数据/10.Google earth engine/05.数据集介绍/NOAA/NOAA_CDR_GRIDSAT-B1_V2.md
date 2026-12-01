@@ -22,6 +22,12 @@ tags:
 
 # NOAA CDR GRIDSAT-B1：地球静止红外通道亮温
 
+<!-- imgpipe:hero -->
+![NOAA CDR GRIDSAT-B1：地球静止红外通道亮温 示例图](/img/datasets/a8c34af0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/GRIDSAT-B1/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR GRIDSAT-B1: Geostationary IR Channel Brightness Temperature
 
 ## 这是什么数据

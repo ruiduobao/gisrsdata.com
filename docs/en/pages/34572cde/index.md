@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Canadian Digital Elevation Model
 
+<!-- imgpipe:hero -->
+![Canadian Digital Elevation Model sample image](/img/datasets/34572cde.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NRCan/CDEM); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Canadian Digital Elevation Model
 
 ## What this dataset is
@@ -24,7 +30,7 @@ Contains information licensed under the
 ## Coverage and time range
 
 - Coverage: Spatial: Canada; temporal: 1945 to 2011; resolution: 23.19 m (base 0.75 arc-seconds, varying with latitude).
-- Time range: 1945-01-01 至 2011-01-01
+- Time range: 1945-01-01 to 2011-01-01
 
 ## Resolution and specifications
 
@@ -57,7 +63,7 @@ var dataset = ee.ImageCollection('NRCan/CDEM');
 
 - License: OGL-Canada-2.0
 - Keywords: canada, cdem, dem, elevation, elevation-topography, geophysical, nrcan, topography
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

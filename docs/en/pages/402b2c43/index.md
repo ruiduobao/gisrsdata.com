@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Ocean Color SMI: Standard Mapped Image SeaWiFS Data
 
+<!-- imgpipe:hero -->
+![Ocean Color SMI: Standard Mapped Image SeaWiFS Data sample image](/img/datasets/402b2c43.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/OCEANDATA/SeaWiFS/L3SMI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Ocean Color SMI: Standard Mapped Image SeaWiFS Data
 
 ## What this dataset is
@@ -31,7 +37,7 @@ Scale factor and offset are already applied.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1997 to 2010; resolution: 9,200 m.
-- Time range: 1997-09-04 至 2010-12-10
+- Time range: 1997-09-04 to 2010-12-10
 
 ## Resolution and specifications
 
@@ -78,7 +84,7 @@ var dataset = ee.ImageCollection('NASA/OCEANDATA/SeaWiFS/L3SMI');
 
 - License: proprietary
 - Keywords: biology, chlorophyll, nasa, oceandata, oceans, reflectance, seawifs, temperature, weather
-- 数据引用：NASA Goddard Space Flight Center, Ocean Ecology Laboratory, Ocean Biology
+- Citation: NASA Goddard Space Flight Center, Ocean Ecology Laboratory, Ocean Biology
 Processing Group. Sea-viewing Wide Field-of-view Sensor (SeaWiFS) Level 3
 Binned Chlorophyll Data, NASA OB.DAAC, Greenbelt, MD, USA.
 [SeaWiFS-ORBVIEW-2 Citations](https://oceancolor.gsfc.nasa.gov/resources/how-to-cite/)
@@ -86,7 +92,7 @@ The old DOI for this publication was
 10.5067/ORBVIEW-2/SEAWIFS/L3B/CHL/2018.0.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

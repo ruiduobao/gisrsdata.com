@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NOAA CDR AVHRR AOT: Daily Aerosol Optical Thickness Over Global Oceans, v03 [deprecated]
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR AOT: Daily Aerosol Optical Thickness Over Global Oceans, v03 [deprecated] sample image](/img/datasets/53ecd31b.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CDR/AVHRR/AOT/V3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NOAA CDR AVHRR AOT: Daily Aerosol Optical Thickness Over Global Oceans, v03 [deprecated]
 
 ## What this dataset is
@@ -27,7 +33,7 @@ Image and data processing by NOAA's National Climatic Data Center.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1981 to 2022; resolution: 11,132 m.
-- Time range: 1981-01-01 至 2022-03-31
+- Time range: 1981-01-01 to 2022-03-31
 
 ## Resolution and specifications
 
@@ -60,15 +66,15 @@ var dataset = ee.ImageCollection('NOAA/CDR/AVHRR/AOT/V3');
 
 - License: proprietary
 - Keywords: aerosol, aot, atmosphere, atmospheric, avhrr, cdr, daily, noaa, optical, pollution
-- 数据引用：Zhao, Xuepeng; and NOAA CDR Program (2017): NOAA Climate Data Record (CDR)
+- Citation: Zhao, Xuepeng; and NOAA CDR Program (2017): NOAA Climate Data Record (CDR)
 of AVHRR Daily and Monthly Aerosol Optical Thickness (AOT) over Global
 Oceans, Version 3.0. [indicate subset used]. NOAA National Centers for
 Environmental Information. [doi:10.7289/V5BZ642P](https://doi.org/10.7289/V5BZ642P)
 [date accessed].
 
-- DOI：10.7289/V5BZ642P
+- DOI: 10.7289/V5BZ642P
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -14,6 +14,12 @@ tags:
 
 # IPCC AR6 海平面预估：区域（中等置信度）
 
+<!-- imgpipe:hero -->
+![IPCC AR6 海平面预估：区域（中等置信度） 示例图](/img/datasets/fd53e731.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IPCC/AR6/SLP），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：IPCC AR6 Sea Level Projections Regional (Medium Confidence)
 
 ## 这是什么数据

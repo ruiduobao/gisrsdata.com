@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # FLDAS: Famine Early Warning Systems Network (FEWS NET) Land Data Assimilation System
 
+<!-- imgpipe:hero -->
+![FLDAS: Famine Early Warning Systems Network (FEWS NET) Land Data Assimilation System sample image](/img/datasets/00ebbade.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/FLDAS/NOAH01/C/GL/M/V001); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: FLDAS: Famine Early Warning Systems Network (FEWS NET) Land Data Assimilation System
 
 ## What this dataset is
@@ -30,7 +36,7 @@ dataset designed for seasonal drought monitoring and trend analysis (Funk et al.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1982 to 2026; resolution: 11,132 m.
-- Time range: 1982-01-01 至 2026-09-01
+- Time range: 1982-01-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -93,7 +99,7 @@ var dataset = ee.ImageCollection('NASA/FLDAS/NOAH01/C/GL/M/V001');
 
 - License: proprietary
 - Keywords: climate, cryosphere, evapotranspiration, famine, fldas, humidity, ldas, monthly, nasa, precipitation, runoff, snow, soil, soil-moisture, soil-temperature, temperature, water-vapor, weather-and-climate, wind
-- 数据引用：If you use these data in your research or applications, please include a
+- Citation: If you use these data in your research or applications, please include a
 reference in your publication(s) similar to the following example:
 Amy McNally NASA/GSFC/HSL (2018), FLDAS Noah Land Surface Model L4 Global
 Monthly 0.1 x 0.1 degree (MERRA-2 and CHIRPS), Greenbelt, MD, USA, Goddard
@@ -101,7 +107,7 @@ Earth Sciences Data and Information Services Center (GES DISC), Accessed:
 [Data Access Date], [doi:10.5067/5NHC22T9375G](https://doi.org/10.5067/5NHC22T9375G)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -14,6 +14,12 @@ tags:
 
 # 全球海洋波浪静态水深
 
+<!-- imgpipe:hero -->
+![全球海洋波浪静态水深 示例图](/img/datasets/5f5a2e68.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/WAV/ANFC_0_083DEG_STATIC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Ocean Waves Static Bathymetry
 
 ## 这是什么数据

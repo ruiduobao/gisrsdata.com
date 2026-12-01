@@ -23,6 +23,12 @@ tags:
 
 # FLDAS：饥荒早期预警系统网络（FEWS NET）陆地数据同化系统
 
+<!-- imgpipe:hero -->
+![FLDAS：饥荒早期预警系统网络（FEWS NET）陆地数据同化系统 示例图](/img/datasets/00ebbade.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/FLDAS/NOAH01/C/GL/M/V001），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：FLDAS: Famine Early Warning Systems Network (FEWS NET) Land Data Assimilation System
 
 ## 这是什么数据

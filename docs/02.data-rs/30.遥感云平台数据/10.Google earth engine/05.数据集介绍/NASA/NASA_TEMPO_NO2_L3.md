@@ -18,6 +18,12 @@ tags:
 
 # TEMPO 格网 NO2 对流层与平流层柱 V03 [已弃用]
 
+<!-- imgpipe:hero -->
+![TEMPO 格网 NO2 对流层与平流层柱 V03 [已弃用] 示例图](/img/datasets/d6bb5ead.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/TEMPO/NO2_L3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TEMPO gridded NO2 tropospheric and stratospheric columns V03 [deprecated]
 
 ## 这是什么数据

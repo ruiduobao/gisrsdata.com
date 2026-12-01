@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD09GQ.005 Terra Surface Reflectance Daily L2G Global 250m [deprecated]
 
+<!-- imgpipe:hero -->
+![MOD09GQ.005 Terra Surface Reflectance Daily L2G Global 250m [deprecated] sample image](/img/datasets/34ab71f7.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MOD09GQ); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD09GQ.005 Terra Surface Reflectance Daily L2G Global 250m [deprecated]
 
 ## What this dataset is
@@ -29,7 +35,7 @@ Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2017; resolution: 250 m.
-- Time range: 2000-02-24 至 2017-03-30
+- Time range: 2000-02-24 to 2017-03-30
 
 ## Resolution and specifications
 
@@ -66,7 +72,7 @@ var dataset = ee.ImageCollection('MODIS/MOD09GQ');
 
 - License: proprietary
 - Keywords: daily, global, mod09gq, modis, satellite-imagery, surface-reflectance, terra, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

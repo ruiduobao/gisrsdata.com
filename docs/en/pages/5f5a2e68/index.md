@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Waves Static Bathymetry
 
+<!-- imgpipe:hero -->
+![Global Ocean Waves Static Bathymetry sample image](/img/datasets/5f5a2e68.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/WAV/ANFC_0_083DEG_STATIC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Ocean Waves Static Bathymetry
 
 ## What this dataset is
@@ -20,7 +26,7 @@ This is product GLOBAL_ANALYSISFORECAST_WAV_001_027, implemented by Mercator Oce
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2022-06-01 至 2001-09-01
+- Time range: 2022-06-01 to 2001-09-01
 
 ## Resolution and specifications
 
@@ -53,11 +59,11 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/WAV/ANFC_0_083DEG_STATIC');
 
 - License: CC-BY-4.0
 - Keywords: bathymetry, copernicus, oceans
-- 数据引用：E.U. Copernicus Marine Service Information (2024). Global Ocean Waves Analysis and Forecast.
+- Citation: E.U. Copernicus Marine Service Information (2024). Global Ocean Waves Analysis and Forecast.
 [doi.org/10.48670/moi-00017](https://doi.org/10.48670/moi-00017)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

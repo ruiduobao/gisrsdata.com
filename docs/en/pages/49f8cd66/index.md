@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GSMaP Reanalysis: Global Satellite Mapping of Precipitation
 
+<!-- imgpipe:hero -->
+![GSMaP Reanalysis: Global Satellite Mapping of Precipitation sample image](/img/datasets/49f8cd66.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/GPM_L3/GSMaP/v6/reanalysis); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GSMaP Reanalysis: Global Satellite Mapping of Precipitation
 
 ## What this dataset is
@@ -30,7 +36,7 @@ is also [available](JAXA_GPM_L3_GSMaP_v6_operational].
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1 March 2000 to 12 March 2014; resolution: about 11,132 m (0.1 x 0.1 degree).
-- Time range: 2000-03-01 至 2014-03-12
+- Time range: 2000-03-01 to 2014-03-12
 
 ## Resolution and specifications
 
@@ -67,15 +73,15 @@ var dataset = ee.ImageCollection('JAXA/GPM_L3/GSMaP/v6/reanalysis');
 
 - License: proprietary
 - Keywords: climate, geophysical, gpm, hourly, jaxa, precipitation, weather
-- 数据引用：Kubota, T., K. Aonashi, T. Ushio, S. Shige, Y. N. Takayabu, M. Kachi,
+- Citation: Kubota, T., K. Aonashi, T. Ushio, S. Shige, Y. N. Takayabu, M. Kachi,
 Y. Arai, T. Tashima, T. Masaki, N. Kawamoto, T. Mega, M. K. Yamamoto,
 A. Hamada, M. Yamaji, G. Liu and R. Oki 2020: Global Satellite Mapping of
 Precipitation (GSMaP) products in the GPM era, Satellite precipitation
 measurement, Springer, https://doi.org/10.1007/978-3-030-24568-9_20.
 
-- DOI：10.57746/EO.01gs73bkt358gfpy92y2qns5e9
+- DOI: 10.57746/EO.01gs73bkt358gfpy92y2qns5e9
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

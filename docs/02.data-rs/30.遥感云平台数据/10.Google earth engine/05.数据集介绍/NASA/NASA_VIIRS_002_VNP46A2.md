@@ -18,6 +18,12 @@ tags:
 
 # VNP46A2：VIIRS 月球填补 BRDF 夜间灯光逐日三级全球 500 米
 
+<!-- imgpipe:hero -->
+![VNP46A2：VIIRS 月球填补 BRDF 夜间灯光逐日三级全球 500 米 示例图](/img/datasets/8cb4db04.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/VIIRS/002/VNP46A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP46A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m
 
 ## 这是什么数据

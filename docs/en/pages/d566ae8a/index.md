@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Landsat Global Land Survey 1975 Mosaic
 
+<!-- imgpipe:hero -->
+![Landsat Global Land Survey 1975 Mosaic sample image](/img/datasets/d566ae8a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LANDSAT/GLS1975_MOSAIC); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Landsat Global Land Survey 1975 Mosaic
 
 ## What this dataset is
@@ -26,7 +32,7 @@ All scenes in the collection are included in this composite image.
 ## Coverage and time range
 
 - Coverage: Coverage: global land; time: around 1975; resolution: 60 m.
-- Time range: 1975-01-01 至 1976-01-01
+- Time range: 1975-01-01 to 1976-01-01
 
 ## Resolution and specifications
 
@@ -62,7 +68,7 @@ var dataset = ee.ImageCollection('LANDSAT/GLS1975_MOSAIC');
 
 - License: PDDL-1.0
 - Keywords: gls, landsat, radiance, satellite-imagery, usgs
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

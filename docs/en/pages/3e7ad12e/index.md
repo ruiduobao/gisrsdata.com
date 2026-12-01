@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Iran Land Cover Map v1 13-class (2017)
 
+<!-- imgpipe:hero -->
+![Iran Land Cover Map v1 13-class (2017) sample image](/img/datasets/3e7ad12e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (KNTU/LiDARLab/IranLandCover/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Iran Land Cover Map v1 13-class (2017)
 
 ## What this dataset is
@@ -19,7 +25,7 @@ classes to generate the Iran-wide land cover map.
 ## Coverage and time range
 
 - Coverage: Coverage: Iran; time: 2017; resolution: 10 m.
-- Time range: 2017-01-01 至 2018-01-01
+- Time range: 2017-01-01 to 2018-01-01
 
 ## Resolution and specifications
 
@@ -51,7 +57,7 @@ var dataset = ee.Image('KNTU/LiDARLab/IranLandCover/V1');
 
 - License: CC-BY-4.0
 - Keywords: iran, kntu, landcover, landuse-landcover
-- 数据引用：Ghorbanian, A., Kakooei, M., Amani, M., Mahdavi, S., Mohammadzadeh, A., &
+- Citation: Ghorbanian, A., Kakooei, M., Amani, M., Mahdavi, S., Mohammadzadeh, A., &
 Hasanlou, M. (2020). Improved land cover map of Iran using Sentinel imagery
 within Google Earth Engine and a novel automatic workflow for land cover
 classification using migrated training samples. ISPRS Journal of
@@ -59,7 +65,7 @@ Photogrammetry and Remote Sensing, 167, 276-288.
 [doi:10.1016/j.isprsjprs.2020.07.013](https://doi.org/10.1016/j.isprsjprs.2020.07.013)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

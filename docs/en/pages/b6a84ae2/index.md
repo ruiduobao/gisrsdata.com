@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP64A1: Burned Area Monthly L4 Global 500m SIN Grid [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP64A1: Burned Area Monthly L4 Global 500m SIN Grid [deprecated] sample image](/img/datasets/b6a84ae2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP64A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP64A1: Burned Area Monthly L4 Global 500m SIN Grid [deprecated]
 
 ## What this dataset is
@@ -23,7 +29,7 @@ types of change.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2014 to 2019 (monthly); resolution: 500 m.
-- Time range: 2014-01-01 至 2019-01-01
+- Time range: 2014-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -64,12 +70,12 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP64A1');
 
 - License: proprietary
 - Keywords: burn, change-detection, fire, land, nasa, noaa, surface, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP64A1.001
+- DOI: 10.5067/VIIRS/VNP64A1.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

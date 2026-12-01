@@ -20,6 +20,12 @@ tags:
 
 # GlobFire 最终火事件检测（基于 MCD64A1）
 
+<!-- imgpipe:hero -->
+![GlobFire 最终火事件检测（基于 MCD64A1） 示例图](/img/datasets/16d164e6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GWIS/GlobFire/v2/FinalPerimeters），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GlobFire Final Fire Event Detection Based on MCD64A1
 
 ## 这是什么数据

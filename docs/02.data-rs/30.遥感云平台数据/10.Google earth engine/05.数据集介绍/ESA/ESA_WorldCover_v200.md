@@ -17,6 +17,12 @@ tags:
 
 # ESA WorldCover 10 米 v200（2021）
 
+<!-- imgpipe:hero -->
+![ESA WorldCover 10 米 v200（2021） 示例图](/img/datasets/08a038e5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ESA/WorldCover/v200），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ESA WorldCover 10m v200
 
 ## 这是什么数据

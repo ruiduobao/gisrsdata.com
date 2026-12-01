@@ -16,6 +16,12 @@ tags:
 
 # 气候危害中心（CHC）耦合模式比较计划第六阶段（CHC-CMIP6）
 
+<!-- imgpipe:hero -->
+![气候危害中心（CHC）耦合模式比较计划第六阶段（CHC-CMIP6） 示例图](/img/datasets/835f6143.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（UCSB/CHC/CMIP6/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：The Climate Hazards Center (CHC) Coupled Model Intercomparison Project Phase 6 (CHC-CMIP6)
 
 ## 这是什么数据

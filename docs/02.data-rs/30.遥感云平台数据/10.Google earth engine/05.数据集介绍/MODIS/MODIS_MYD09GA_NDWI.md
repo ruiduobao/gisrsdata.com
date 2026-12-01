@@ -20,6 +20,12 @@ tags:
 
 # MODIS Aqua 每日 NDWI [已弃用]
 
+<!-- imgpipe:hero -->
+![MODIS Aqua 每日 NDWI [已弃用] 示例图](/img/datasets/ce784a9b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD09GA_NDWI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Aqua Daily NDWI [deprecated]
 
 ## 这是什么数据

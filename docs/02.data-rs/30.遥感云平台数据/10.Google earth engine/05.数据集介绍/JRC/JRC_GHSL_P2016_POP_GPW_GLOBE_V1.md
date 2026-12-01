@@ -15,6 +15,12 @@ tags:
 
 # GHSL：人口格网 1975/1990/2000/2015（P2016，已弃用）
 
+<!-- imgpipe:hero -->
+![GHSL：人口格网 1975/1990/2000/2015（P2016，已弃用） 示例图](/img/datasets/434906ce.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GHSL/P2016/POP_GPW_GLOBE_V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GHSL: Global Human Settlement Layers, Population Grid 1975-1990-2000-2015 (P2016) [deprecated]
 
 ## 这是什么数据

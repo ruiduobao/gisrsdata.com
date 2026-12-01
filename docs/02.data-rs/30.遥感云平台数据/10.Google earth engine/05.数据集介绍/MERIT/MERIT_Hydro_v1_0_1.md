@@ -21,6 +21,12 @@ tags:
 
 # MERIT Hydro：全球水文数据集
 
+<!-- imgpipe:hero -->
+![MERIT Hydro：全球水文数据集 示例图](/img/datasets/bfe11eff.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MERIT/Hydro/v1_0_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MERIT Hydro: Global Hydrography Datasets
 
 ## 这是什么数据

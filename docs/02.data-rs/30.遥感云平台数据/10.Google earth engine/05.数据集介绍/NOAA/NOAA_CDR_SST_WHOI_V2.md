@@ -20,6 +20,12 @@ tags:
 
 # NOAA CDR WHOI：海表温度，版本 2
 
+<!-- imgpipe:hero -->
+![NOAA CDR WHOI：海表温度，版本 2 示例图](/img/datasets/4fef452a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/SST_WHOI/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR WHOI: Sea Surface Temperature, Version 2
 
 ## 这是什么数据

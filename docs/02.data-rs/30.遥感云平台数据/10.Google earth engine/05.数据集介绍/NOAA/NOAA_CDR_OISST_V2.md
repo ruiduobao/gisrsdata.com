@@ -22,6 +22,12 @@ tags:
 
 # NOAA CDR OISST v2：最优插值海表温度 [已弃用]
 
+<!-- imgpipe:hero -->
+![NOAA CDR OISST v2：最优插值海表温度 [已弃用] 示例图](/img/datasets/0c219b07.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/OISST/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR OISST v2: Optimum Interpolation Sea Surface Temperature [deprecated]
 
 ## 这是什么数据

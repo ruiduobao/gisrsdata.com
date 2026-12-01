@@ -23,6 +23,12 @@ tags:
 
 # GOES-18 FDCF 系列 ABI 二级火/热点特征全圆盘
 
+<!-- imgpipe:hero -->
+![GOES-18 FDCF 系列 ABI 二级火/热点特征全圆盘 示例图](/img/datasets/58a89f03.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GOES/18/FDCF），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GOES-18 FDCF Series ABI Level 2 Fire/Hot Spot Characterization Full Disk
 
 ## 这是什么数据

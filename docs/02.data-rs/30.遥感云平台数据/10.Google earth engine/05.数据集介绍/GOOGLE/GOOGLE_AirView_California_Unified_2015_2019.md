@@ -16,6 +16,12 @@ tags:
 
 # Google 街景空气质量：加利福尼亚州高分辨率空气污染制图
 
+<!-- imgpipe:hero -->
+![Google 街景空气质量：加利福尼亚州高分辨率空气污染制图 示例图](/img/datasets/4a20302d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/AirView/California_Unified_2015_2019），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Google Street View Air Quality: High Resolution Air Pollution Mapping in California
 
 ## 这是什么数据

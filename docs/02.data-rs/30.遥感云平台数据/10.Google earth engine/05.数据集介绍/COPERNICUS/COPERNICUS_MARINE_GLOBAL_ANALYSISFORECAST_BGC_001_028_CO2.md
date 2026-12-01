@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼全球海洋生物地球化学预报 CO2（表层二氧化碳分压）
 
+<!-- imgpipe:hero -->
+![哥白尼全球海洋生物地球化学预报 CO2（表层二氧化碳分压） 示例图](/img/datasets/6e230781.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/CO2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Ocean Bio-Geo-Chemical Forecast - CO2
 
 ## 这是什么数据

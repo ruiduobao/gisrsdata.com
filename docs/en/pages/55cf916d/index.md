@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Waves Analysis and Forecast (3-hourly)
 
+<!-- imgpipe:hero -->
+![Global Ocean Waves Analysis and Forecast (3-hourly) sample image](/img/datasets/55cf916d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/WAV/ANFC_0_083DEG_PT3H); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Ocean Waves Analysis and Forecast 
 
 ## What this dataset is
@@ -18,7 +24,7 @@ This is product GLOBAL_ANALYSISFORECAST_WAV_001_027, implemented by Mercator Oce
 ## Coverage and time range
 
 - Coverage: Global ocean
-- Time range: 2022-06-01 至 2026-11-10
+- Time range: 2022-06-01 to 2026-11-10
 - Cadence: 3-hourly fields; analyses 4 times a day and a 10-day forecast, updated twice daily
 
 ## Resolution and specifications
@@ -70,11 +76,11 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/WAV/ANFC_0_083DEG_PT3H');
 
 - License: CC-BY-4.0
 - Keywords: copernicus, forecast, hourly, oceans
-- 数据引用：E.U. Copernicus Marine Service Information (2024). Global Ocean Waves Analysis and Forecast.
+- Citation: E.U. Copernicus Marine Service Information (2024). Global Ocean Waves Analysis and Forecast.
 [doi.org/10.48670/moi-00017](https://doi.org/10.48670/moi-00017)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

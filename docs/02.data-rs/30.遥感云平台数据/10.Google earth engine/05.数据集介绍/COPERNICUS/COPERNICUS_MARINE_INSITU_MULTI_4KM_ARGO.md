@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼海洋原位观测：Argo 浮标流速
 
+<!-- imgpipe:hero -->
+![哥白尼海洋原位观测：Argo 浮标流速 示例图](/img/datasets/e4b2de62.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/INSITU_MULTI_4KM/ARGO），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global In-situ Observations of Ocean Currents - Argo
 
 ## 这是什么数据

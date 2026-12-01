@@ -15,6 +15,12 @@ tags:
 
 # RGE ALTI：IGN 法国数字高程 1 米
 
+<!-- imgpipe:hero -->
+![RGE ALTI：IGN 法国数字高程 1 米 示例图](/img/datasets/36cc0dac.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（IGN/RGE_ALTI/1M/2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：RGE ALTI: IGN RGE ALTI Digital Elevation 1m
 
 ## 这是什么数据

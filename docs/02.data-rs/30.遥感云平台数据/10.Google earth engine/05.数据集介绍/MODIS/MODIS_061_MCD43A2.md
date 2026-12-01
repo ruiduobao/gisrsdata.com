@@ -21,6 +21,12 @@ tags:
 
 # MCD43A2.061 MODIS BRDF-反照率质量日产品 500 米
 
+<!-- imgpipe:hero -->
+![MCD43A2.061 MODIS BRDF-反照率质量日产品 500 米 示例图](/img/datasets/cc1794f9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD43A2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD43A2.061 MODIS BRDF-Albedo Quality Daily 500m
 
 ## 这是什么数据

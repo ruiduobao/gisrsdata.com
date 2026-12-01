@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP14A1.001: Thermal Anomalies/Fire Daily L3 Global 1km SIN Grid [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP14A1.001: Thermal Anomalies/Fire Daily L3 Global 1km SIN Grid [deprecated] sample image](/img/datasets/a3cdde8d.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP14A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP14A1.001: Thermal Anomalies/Fire Daily L3 Global 1km SIN Grid [deprecated]
 
 ## What this dataset is
@@ -20,7 +26,7 @@ Spectroradiometer (MODIS) Thermal Anomalies/Fire product suite.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2012 to 2024 (daily); resolution: 1,000 m.
-- Time range: 2012-01-19 至 2024-06-16
+- Time range: 2012-01-19 to 2024-06-16
 
 ## Resolution and specifications
 
@@ -60,12 +66,12 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP14A1');
 
 - License: proprietary
 - Keywords: fire, land, nasa, noaa, surface, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP14A1.001
+- DOI: 10.5067/VIIRS/VNP14A1.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

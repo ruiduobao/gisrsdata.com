@@ -16,6 +16,12 @@ tags:
 
 # WaPOR 旬净初级生产力 2.0
 
+<!-- imgpipe:hero -->
+![WaPOR 旬净初级生产力 2.0 示例图](/img/datasets/6412a419.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（FAO/WAPOR/2/L1_NPP_D），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：WAPOR Dekadal Net Primary Production 2.0
 
 ## 这是什么数据

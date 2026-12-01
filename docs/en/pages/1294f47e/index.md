@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MODIS Combined 16-Day NDWI
 
+<!-- imgpipe:hero -->
+![MODIS Combined 16-Day NDWI sample image](/img/datasets/1294f47e.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/MCD43A4_006_NDWI); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MODIS Combined 16-Day NDWI
 
 ## What this dataset is
@@ -20,7 +26,7 @@ for details. This product is generated from the MODIS/006/MCD43A4 surface reflec
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2023; resolution: about 463.3 m.
-- Time range: 2000-02-24 至 2023-02-10
+- Time range: 2000-02-24 to 2023-02-10
 
 ## Resolution and specifications
 
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('MODIS/MCD43A4_006_NDWI');
 
 - License: proprietary
 - Keywords: albedo, brdf, daily, global, mcd43a4, modis, nasa, ndwi, reflectance, usgs, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

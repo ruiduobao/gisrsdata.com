@@ -17,6 +17,12 @@ tags:
 
 # 2020 年全球森林类型图 V0（已弃用）
 
+<!-- imgpipe:hero -->
+![2020 年全球森林类型图 V0（已弃用） 示例图](/img/datasets/af23bf12.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GFC2020_subtypes/V0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global map of forest types 2020 V0 [deprecated]
 
 ## 这是什么数据

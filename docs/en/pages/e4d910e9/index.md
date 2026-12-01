@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ERA5 Hourly Pressure Levels — ECMWF Climate Reanalysis
 
+<!-- imgpipe:hero -->
+![ERA5 Hourly Pressure Levels — ECMWF Climate Reanalysis sample image](/img/datasets/e4d910e9.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/ERA5/HOURLY_PRESSURE_LEVELS); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ERA5 Hourly Pressure Levels - ECMWF Climate Reanalysis
 
 ## What this dataset is
@@ -19,7 +25,7 @@ This dataset contains 3D parameters at 37 pressure levels.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 1940-01-01 至 2026-10-27
+- Time range: 1940-01-01 to 2026-10-27
 - Cadence: Hourly
 
 ## Resolution and specifications
@@ -132,10 +138,10 @@ var dataset = ee.ImageCollection('ECMWF/ERA5/HOURLY_PRESSURE_LEVELS');
 
 - License: proprietary
 - Keywords: atmosphere, climate, copernicus, ecmwf, era5, hourly, pressure, reanalysis, temperature, weather, weather-and-climate, wind
-- 数据引用：Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horanyi, A., Munoz-Sabater, J., ... & Thepaut, J. N. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999-2049.
+- Citation: Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horanyi, A., Munoz-Sabater, J., ... & Thepaut, J. N. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999-2049.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Finland RGB NLS Orthophotos 50 cm by SMK
 
+<!-- imgpipe:hero -->
+![Finland RGB NLS Orthophotos 50 cm by SMK sample image](/img/datasets/9ac43642.jpg)
+
+*Sample image from the Google Earth Engine data catalog (Finland/SMK/V/50cm); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Finland RGB NLS orthophotos 50 cm by SMK
 
 ## What this dataset is
@@ -25,7 +31,7 @@ For more information, please see the
 ## Coverage and time range
 
 - Coverage: Finland, nationwide
-- Time range: 2015-01-01 至 2023-01-01
+- Time range: 2015-01-01 to 2023-01-01
 
 ## Resolution and specifications
 
@@ -60,9 +66,9 @@ var dataset = ee.ImageCollection('Finland/SMK/V/50cm');
 
 - License: CC-BY-4.0
 - Keywords: finland, orthophotos, rgb, smk
-- 数据引用：The National Land Survey of Finland
+- Citation: The National Land Survey of Finland
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

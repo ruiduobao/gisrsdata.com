@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Forest Cover Change (GFCC) Tree Cover Multi-Year Global 30m
 
+<!-- imgpipe:hero -->
+![Global Forest Cover Change (GFCC) Tree Cover Multi-Year Global 30m sample image](/img/datasets/3d80ca78.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/MEASURES/GFCC/TC/v3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Forest Cover Change (GFCC) Tree Cover Multi-Year Global 30m
 
 ## What this dataset is
@@ -42,7 +48,7 @@ www.terraPulse.com.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2015; resolution: 30 m.
-- Time range: 2000-01-01 至 2015-01-01
+- Time range: 2000-01-01 to 2015-01-01
 
 ## Resolution and specifications
 
@@ -79,7 +85,7 @@ var dataset = ee.ImageCollection('NASA/MEASURES/GFCC/TC/v3');
 
 - License: proprietary
 - Keywords: forest, forest-biomass, glcf, landsat-derived, nasa, umd
-- 数据引用：Paper/Methods Citation: Sexton, J. O., Song, X.-P., Feng, M., Noojipady,
+- Citation: Paper/Methods Citation: Sexton, J. O., Song, X.-P., Feng, M., Noojipady,
 P., Anand, A., Huang, C., Kim, D.-H., Collins, K.M., Channan, S.,
 DiMiceli, C., Townshend, J.R.G. (2013). Global, 30-m resolution
 continuous fields of tree cover: Landsat-based rescaling of MODIS
@@ -87,9 +93,9 @@ Vegetation Continuous Fields with lidar-based estimates of error.
 International Journal of Digital Earth, 130321031236007.
 [doi:10.1080/17538947.2013.786146](https://doi.org/10.1080/17538947.2013.786146).
 
-- DOI：10.5067/MEaSUREs/GFCC/GFCC30TC.003
+- DOI: 10.5067/MEaSUREs/GFCC/GFCC30TC.003
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

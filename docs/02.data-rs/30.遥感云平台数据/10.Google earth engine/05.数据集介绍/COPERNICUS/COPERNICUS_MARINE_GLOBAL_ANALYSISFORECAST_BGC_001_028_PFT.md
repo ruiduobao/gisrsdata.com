@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼全球海洋生物地球化学预报 PFT（叶绿素与浮游植物）
 
+<!-- imgpipe:hero -->
+![哥白尼全球海洋生物地球化学预报 PFT（叶绿素与浮游植物） 示例图](/img/datasets/70989d7f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/PFT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Ocean Bio-Geo-Chemical Forecast - PFT
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2)
 
+<!-- imgpipe:hero -->
+![GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2) sample image](/img/datasets/7bed5b79.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GEDI02_B_002); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2)
 
 ## What this dataset is
@@ -49,7 +55,7 @@ L4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)
 ## Coverage and time range
 
 - Coverage: Coverage: 51.6° N to 51.6° S globally; time span: 2019 to 2024; footprint about 25 m.
-- Time range: 2019-03-25 至 2024-11-29
+- Time range: 2019-03-25 to 2024-11-29
 
 ## Resolution and specifications
 
@@ -160,15 +166,15 @@ var dataset = ee.ImageCollection('LARSE/GEDI/GEDI02_B_002');
 
 - License: proprietary
 - Keywords: elevation, forest-biomass, gedi, larse, nasa, tree-cover, usgs
-- 数据引用：GEDI L2B Canopy Cover and Vertical Profile Metrics Data Global Footprint
+- Citation: GEDI L2B Canopy Cover and Vertical Profile Metrics Data Global Footprint
 Level - GEDI02_B Dubayah, R., H. Tang, J. Armston, S. Luthcke, M. Hofton,
 J. Blair. GEDI L2B Canopy Cover and Vertical Profile Metrics Data Global
 Footprint Level V002. 2021, distributed by NASA EOSDIS Land Processes DAAC.
 Accessed YYYY-MM-DD.
 
-- DOI：10.5067/GEDI/GEDI02_B.002
+- DOI: 10.5067/GEDI/GEDI02_B.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

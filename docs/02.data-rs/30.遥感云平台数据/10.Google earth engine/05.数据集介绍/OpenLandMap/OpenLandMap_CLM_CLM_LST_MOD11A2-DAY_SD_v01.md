@@ -20,6 +20,12 @@ tags:
 
 # OpenLandMap 长期地表温度白天逐月标准差
 
+<!-- imgpipe:hero -->
+![OpenLandMap 长期地表温度白天逐月标准差 示例图](/img/datasets/6064b050.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/CLM/CLM_LST_MOD11A2-DAY_SD/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Long-term Land Surface Temperature Daytime Monthly Standard Deviation
 
 ## 这是什么数据

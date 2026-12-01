@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GRIDMET: University of Idaho Gridded Surface Meteorological Dataset
 
+<!-- imgpipe:hero -->
+![GRIDMET: University of Idaho Gridded Surface Meteorological Dataset sample image](/img/datasets/824ff3bb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (IDAHO_EPSCOR/GRIDMET); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GRIDMET: University of Idaho Gridded Surface Meteorological Dataset
 
 ## What this dataset is
@@ -29,7 +35,7 @@ status='permanent'.
 ## Coverage and time range
 
 - Coverage: Contiguous United States
-- Time range: 1979-01-01 至 2026-10-26
+- Time range: 1979-01-01 to 2026-10-26
 
 ## Resolution and specifications
 
@@ -77,18 +83,18 @@ var dataset = ee.ImageCollection('IDAHO_EPSCOR/GRIDMET');
 
 - License: proprietary
 - Keywords: climate, fireburning, gridmet, humidity, merced, metdata, nfdrs, precipitation, radiation, temperature, water-vapor, weather-and-climate, wind
-- 数据引用：Abatzoglou J. T., Development of gridded surface meteorological
+- Citation: Abatzoglou J. T., Development of gridded surface meteorological
 data for ecological applications and modelling, International Journal
 of Climatology. (2012) [doi:10.1002/joc.3413](https://doi.org/10.1002/joc.3413)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 
 - [ERA5 Monthly Aggregates — ECMWF Climate Reanalysis](/en/pages/87085b9b/)
 - [ERA5 Daily Aggregates — ECMWF Climate Reanalysis](/en/pages/9ae9975a/)
-- [CHELSA气象数据](/pages/1849d6/)
+- [CHELSA Climate Data](/en/pages/1849d6/)
 - [CHIRPS Precipitation Daily Near-Real-Time: Climate Hazards Center InfraRed Precipitation With Station Data (Version 3.0, IMERG-based)](/pages/09ea3f30/)
 
 > This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.

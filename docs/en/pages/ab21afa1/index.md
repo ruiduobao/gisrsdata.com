@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Global Land Cover Layers: CGLS-LC100 Collection 3
 
+<!-- imgpipe:hero -->
+![Copernicus Global Land Cover Layers: CGLS-LC100 Collection 3 sample image](/img/datasets/ab21afa1.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/Landcover/100m/Proba-V-C3/Global); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Global Land Cover Layers: CGLS-LC100 Collection 3
 
 ## What this dataset is
@@ -18,7 +24,7 @@ Collection 3 (v3.0.1) provides consistent maps for 2015–2019 over the entire g
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2015-01-01 至 2019-12-31
+- Time range: 2015-01-01 to 2019-12-31
 - Cadence: Yearly maps, 2015–2019
 
 ## Resolution and specifications
@@ -69,13 +75,13 @@ var dataset = ee.ImageCollection('COPERNICUS/Landcover/100m/Proba-V-C3/Global');
 
 - License: proprietary
 - Keywords: copernicus, eea, esa, eu, landcover, landuse-landcover, proba, probav, vito
-- 数据引用：Buchhorn, M. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ; Bertels, L. ; Smets, B.
+- Citation: Buchhorn, M. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ; Bertels, L. ; Smets, B.
 Copernicus Global Land Cover Layers-Collection 2. Remote Sensing 2020, 12Volume 108, 1044.
 [doi:10.3390/rs12061044](https://doi.org/10.3390/rs12061044)
 
-- DOI：10.5281/zenodo.3518026
+- DOI: 10.5281/zenodo.3518026
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

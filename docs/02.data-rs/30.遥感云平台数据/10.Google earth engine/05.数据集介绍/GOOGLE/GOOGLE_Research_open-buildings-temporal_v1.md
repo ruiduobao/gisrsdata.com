@@ -22,6 +22,12 @@ tags:
 
 # 开放建筑物时序数据 V1
 
+<!-- imgpipe:hero -->
+![开放建筑物时序数据 V1 示例图](/img/datasets/c54fd477.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/Research/open-buildings-temporal/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Open Buildings Temporal V1
 
 ## 这是什么数据

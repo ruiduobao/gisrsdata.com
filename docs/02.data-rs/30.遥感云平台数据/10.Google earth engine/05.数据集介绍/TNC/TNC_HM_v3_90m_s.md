@@ -18,6 +18,12 @@ tags:
 
 # TNC 全球人类改造 v3（静态快照 90 米）
 
+<!-- imgpipe:hero -->
+![TNC 全球人类改造 v3（静态快照 90 米） 示例图](/img/datasets/b32eca78.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TNC/HM/v3/90m_s），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TNC Global Human Modification v3 (Static Snapshot 90m)
 
 ## 这是什么数据

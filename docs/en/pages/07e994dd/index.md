@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GIMMS NDVI From AVHRR Sensors (3rd Generation)
 
+<!-- imgpipe:hero -->
+![GIMMS NDVI From AVHRR Sensors (3rd Generation) sample image](/img/datasets/07e994dd.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/GIMMS/3GV0); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GIMMS NDVI From AVHRR Sensors (3rd Generation)
 
 ## What this dataset is
@@ -16,7 +22,7 @@ is named NDVI3g (third generation GIMMS NDVI from AVHRR sensors).
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 1981 to 2013; resolution: 9,277 m.
-- Time range: 1981-07-01 至 2013-12-16
+- Time range: 1981-07-01 to 2013-12-16
 
 ## Resolution and specifications
 
@@ -50,7 +56,7 @@ var dataset = ee.ImageCollection('NASA/GIMMS/3GV0');
 
 - License: proprietary
 - Keywords: avhrr, gimms, nasa, ndvi, noaa, vegetation, vegetation-indices
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -19,6 +19,12 @@ tags:
 
 # 2000 年格陵兰镶嵌影像——格陵兰冰制图项目（GIMP）
 
+<!-- imgpipe:hero -->
+![2000 年格陵兰镶嵌影像——格陵兰冰制图项目（GIMP） 示例图](/img/datasets/c8cdeaa2.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OSU/GIMP/2000_IMAGERY_MOSAIC），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：2000 Greenland Mosaic - Greenland Ice Mapping Project (GIMP)
 
 ## 这是什么数据

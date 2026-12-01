@@ -20,6 +20,12 @@ tags:
 
 # GLIMS 2016：全球陆地冰空间测量（已弃用）
 
+<!-- imgpipe:hero -->
+![GLIMS 2016：全球陆地冰空间测量（已弃用） 示例图](/img/datasets/113b624f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GLIMS/2016），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GLIMS 2016: Global Land Ice Measurements From Space [deprecated]
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Flood Database v1 (2000-2018)
 
+<!-- imgpipe:hero -->
+![Global Flood Database v1 (2000-2018) sample image](/img/datasets/e042bdf5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GLOBAL_FLOOD_DB/MODIS_EVENTS/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global Flood Database v1 (2000-2018)
 
 ## What this dataset is
@@ -41,7 +47,7 @@ by date, country, or Dartmouth Flood Observatory original ID.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2000-02-17 至 2018-12-10
+- Time range: 2000-02-17 to 2018-12-10
 
 ## Resolution and specifications
 
@@ -78,14 +84,14 @@ var dataset = ee.ImageCollection('GLOBAL_FLOOD_DB/MODIS_EVENTS/V1');
 
 - License: CC-BY-NC-4.0
 - Keywords: c2s, cloudtostreet, dartmouth, dfo, flood, gfd, inundation, surface, surface-ground-water, water
-- 数据引用：Tellman, B., J.A. Sullivan, C. Kuhn, A.J. Kettner, C.S. Doyle, G.R.
+- Citation: Tellman, B., J.A. Sullivan, C. Kuhn, A.J. Kettner, C.S. Doyle, G.R.
 Brakenridge, T. Erickson, D.A. Slayback. (Accepted.)
 Satellites observe increasing proportion of population exposed
 to floods. Nature.
 [doi:10.1038/s41586-021-03695-w](https://doi.org/10.1038/s41586-021-03695-w)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

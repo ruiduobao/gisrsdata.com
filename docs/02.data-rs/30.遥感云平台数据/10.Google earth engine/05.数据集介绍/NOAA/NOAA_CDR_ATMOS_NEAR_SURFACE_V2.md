@@ -20,6 +20,12 @@ tags:
 
 # NOAA CDR：海洋近地表大气特性，版本 2
 
+<!-- imgpipe:hero -->
+![NOAA CDR：海洋近地表大气特性，版本 2 示例图](/img/datasets/11c640c9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/ATMOS_NEAR_SURFACE/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR: Ocean Near-Surface Atmospheric Properties, Version 2
 
 ## 这是什么数据

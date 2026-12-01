@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MCD19A1.061: Land Surface BRF Daily L2G Global 500m and 1km
 
+<!-- imgpipe:hero -->
+![MCD19A1.061: Land Surface BRF Daily L2G Global 500m and 1km sample image](/img/datasets/18647d64.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MCD19A1_GRANULES); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MCD19A1.061: Land Surface BRF Daily L2G Global 500m and 1km
 
 ## What this dataset is
@@ -18,7 +24,7 @@ and 1 kilometer resolution. For more information see the
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 500 m and 1 km.
-- Time range: 2000-12-21 至 2026-10-29
+- Time range: 2000-12-21 to 2026-10-29
 
 ## Resolution and specifications
 
@@ -74,12 +80,12 @@ var dataset = ee.ImageCollection('MODIS/061/MCD19A1_GRANULES');
 
 - License: proprietary
 - Keywords: aerosol, aod, aqua, daily, global, maiac, modis, nasa, satellite-imagery, terra, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MCD19A1.061
+- DOI: 10.5067/MODIS/MCD19A1.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

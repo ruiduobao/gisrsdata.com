@@ -18,6 +18,12 @@ tags:
 
 # OpenET SIMS 逐月蒸散发 v2.1
 
+<!-- imgpipe:hero -->
+![OpenET SIMS 逐月蒸散发 v2.1 示例图](/img/datasets/c1a25a5b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（projects/openet/assets/sims/conus/gridmet/monthly/v2_1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenET SIMS Monthly Evapotranspiration v2.1
 
 ## 这是什么数据

@@ -17,6 +17,12 @@ tags:
 
 # VNP46A1：VIIRS 逐日格网日夜波段 500 米经纬线性网格夜间产品
 
+<!-- imgpipe:hero -->
+![VNP46A1：VIIRS 逐日格网日夜波段 500 米经纬线性网格夜间产品 示例图](/img/datasets/89a1d68e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/VIIRS/001/VNP46A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：VNP46A1: VIIRS Daily Gridded Day Night Band 500m Linear Lat Lon Grid Night
 
 ## 这是什么数据

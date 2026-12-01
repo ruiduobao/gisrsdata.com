@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global settlement characteristics (10 m) 2018 (P2023A)
 
+<!-- imgpipe:hero -->
+![GHSL: Global settlement characteristics (10 m) 2018 (P2023A) sample image](/img/datasets/465f5706.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_BUILT_C); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global settlement characteristics (10 m) 2018 (P2023A)
 
 ## What this dataset is
@@ -24,7 +30,7 @@ Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 2018; resolution: 10 m.
-- Time range: 2018-01-01 至 2018-12-31
+- Time range: 2018-01-01 to 2018-12-31
 
 ## Resolution and specifications
 
@@ -57,9 +63,9 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_BUILT_C');
 
 - License: proprietary
 - Keywords: building, built, builtup, copernicus, ghsl, height, jrc, landcover, population, roads, sdg, sentinel2-derived, settlement, urban
-- DOI：10.2905/3c60ddf6-0586-4190-854b-f6aa0edc2a30
+- DOI: 10.2905/3c60ddf6-0586-4190-854b-f6aa0edc2a30
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

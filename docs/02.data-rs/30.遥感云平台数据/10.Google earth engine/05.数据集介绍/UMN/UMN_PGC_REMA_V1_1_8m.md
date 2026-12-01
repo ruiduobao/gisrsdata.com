@@ -1,5 +1,5 @@
 ---
-title: "REMA Mosaic"
+title: "REMA 镶嵌"
 date: 2026-11-03 12:00:00
 permalink: /pages/74767b42/
 categories:
@@ -15,45 +15,82 @@ tags:
   - "umn"
 ---
 
-# REMA Mosaic
+# REMA 镶嵌
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![REMA 镶嵌 示例图](/img/datasets/74767b42.jpg)
 
-The Reference Elevation Model of Antarctica (REMA) is a high resolution,
-time-stamped Digital Surface Model (DSM) of Antarctica at 2-meter and 8-meter
-spatial resolutions.
+*示例图来源：Google Earth Engine 官方数据目录（UMN/PGC/REMA/V1_1/8m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-Mosaicked DEM files are compiled from multiple strips that have been
-co-registered, blended, and feathered to reduce edge-matching artifacts.
+英文原名：REMA Mosaic
 
-## 基本信息
+## 这是什么数据
 
-- 数据集编号（Earth Engine ID）：`UMN/PGC/REMA/V1_1/8m`
-- 数据类型：影像（Image）
-- 提供方：University of Minnesota Polar Geospatial Center、Google Earth Engine
+南极洲参考高程模型（REMA）是一个高分辨率、带时间戳的南极洲数字地表模型（DSM），空间分辨率有 2 米与 8 米两种。
+
+镶嵌 DEM 文件由多个条带汇编而成，经配准、混合与羽化以减少边缘匹配伪影。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：南极洲；时间：2009 年至 2018 年；分辨率：8 米。
 - 时间范围：2009-01-01 至 2018-01-01
-- 空间分辨率：8 米
-- 许可：proprietary
-- 关键词：dem, elevation-topography, geophysical, pgc, rema, umn
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 8 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| elevation | Elevation | 8 |  |
+| elevation | 高程 | 8 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做极地地形分析与冰川研究。
+- 为极地科考与制图提供高分辨率高程。
+- 监测极地地表高程变化。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('UMN/PGC/REMA/V1_1/8m');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`UMN/PGC/REMA/V1_1/8m`
+- 提供方：University of Minnesota Polar Geospatial Center、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/UMN_PGC_REMA_V1_1_8m
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：dem, elevation-topography, geophysical, pgc, rema, umn
 - 数据引用：Howat, I. M., Porter, C., Smith, B. E., Noh, M.-J., and Morin, P.:
 The Reference Elevation Model of Antarctica, The Cryosphere, 13, 665-674, 2019.
 
 - DOI：10.5194/tc-13-665-2019
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 波段单位：elevation = m。〔来源：STAC summaries.eo:bands 的 gee:units〕
+- 精确空间范围：经度 -180° 至 180°，纬度 -88.3° 至 -53.8°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：2009-01-01 至 2018-01-01。〔来源：STAC extent.temporal.interval〕
+- 原生地面采样距离（GSD）：8 米（与金字塔名义像元大小口径可能不同，引用分辨率时请注明）。〔来源：STAC summaries.gsd〕
+- 官方推荐可视化参数：Elevation（波段 elevation，拉伸 -50 – 1000，调色板 0d13d8, 60e1ff, ffffff）。〔来源：STAC summaries.gee:visualizations〕
+- 使用条款原文：National Science Foundation (PGC's primary funding source) policy requires researchers to acknowledge NSF support in all publications, web pages, and media interviews. By using PGC data in Earth Engine, users agree to cite PGC and its sponsorship by the NSF. The original source of any third-party data supplied by PGC must also be properly attributed. For more information see the PGC's [Acknowledgement Policy](https://www.pgc.umn.edu/guides/user-services/acknowledgement-policy/).（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：gee:status = ready；version = V1。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：University of Minnesota Polar Geospatial Center（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/UMN/UMN_PGC_REMA_V1_1_8m.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [ArcticDEM Mosaic V4.1](/pages/7ffa5c19/)
+- [ArcticDEM Strips](/pages/c2e20357/)
+- [REMA Strips 2m](/pages/21b57013/)
+- [REMA Strips 8m](/pages/8f5528a7/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

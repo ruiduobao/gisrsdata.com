@@ -19,6 +19,12 @@ tags:
 
 # BigEarthNet v1（Sentinel-2 基准档案）
 
+<!-- imgpipe:hero -->
+![BigEarthNet v1（Sentinel-2 基准档案） 示例图](/img/datasets/06aa410b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TUBerlin/BigEarthNet/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TUBerlin/BigEarthNet/v1
 
 ## 这是什么数据

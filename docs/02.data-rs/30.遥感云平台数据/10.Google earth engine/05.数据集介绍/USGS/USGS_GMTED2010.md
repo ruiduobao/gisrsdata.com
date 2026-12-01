@@ -1,5 +1,5 @@
 ---
-title: "GMTED2010: Global Multi-resolution Terrain Elevation Data 2010, Breakline Emphasis [deprecated]"
+title: "GMTED2010：全球多分辨率地形高程数据 2010，断线强调 [已弃用]"
 date: 2026-11-03 12:00:00
 permalink: /pages/cc549b91/
 categories:
@@ -16,62 +16,82 @@ tags:
   - "usgs"
 ---
 
-# GMTED2010: Global Multi-resolution Terrain Elevation Data 2010, Breakline Emphasis [deprecated]
+# GMTED2010：全球多分辨率地形高程数据 2010，断线强调 [已弃用]
 
-> **注意：该数据集已被官方标记为弃用（deprecated），请优先考虑其替代产品。**
+<!-- imgpipe:hero -->
+![GMTED2010：全球多分辨率地形高程数据 2010，断线强调 [已弃用] 示例图](/img/datasets/cc549b91.jpg)
 
-## 数据集简介
+*示例图来源：Google Earth Engine 官方数据目录（USGS/GMTED2010），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-The Global Multi-resolution Terrain Elevation Data
-2010 (GMTED2010) dataset contains elevation data for the globe
-collected from various sources. The version of the dataset available
-here is Breakline Emphasis, 7.5 arc-seconds resolution. Breakline
-emphasis maintains the critical topographic features (streams or
-ridges) within the landscape by maintaining any minimum elevation
-or maximum elevation value on a breakline that passes within the
-specified analysis window. More details are available in the dataset
-[report](https://pubs.usgs.gov/of/2011/1073/pdf/of2011-1073.pdf).
+英文原名：GMTED2010: Global Multi-resolution Terrain Elevation Data 2010, Breakline Emphasis [deprecated]
 
-The primary source dataset for GMTED2010 is NGA''s SRTM Digital
-Terrain Elevation Data (DTED&reg;, [https://www2.jpl.nasa.gov/srtm/](https://www2.jpl.nasa.gov/srtm/))
-(void-filled) 1-arc-second data. For the geographic areas outside
-the SRTM coverage area and to fill in remaining holes in the SRTM
-data, the following sources were used: non-SRTM DTED&reg;, Canadian
-Digital Elevation Data (CDED) at two resolutions, Satellite Pour
-l''Observation de la Terre (SPOT 5) Reference3D, National Elevation
-Dataset (NED) for the continental United States and Alaska, GEODATA
-9 second digital elevation model (DEM) for Australia, an Antarctica
-satellite radar and laser altimeter DEM, and a Greenland satellite
-radar altimeter DEM.
+## 这是什么数据
 
-This dataset replaces the GTOPO30 Elevation Model.
+全球多分辨率地形高程数据 2010（GMTED2010）数据集包含从各种来源收集的全球高程数据。此处提供的数据集版本是断线强调（Breakline Emphasis），7.5 角秒分辨率。断线强调通过保持在指定分析窗口内通过的断线上的任何最小或最大高程值，保持景观内的关键地形特征（溪流或山脊）。更多细节见数据集[报告](https://pubs.usgs.gov/of/2011/1073/pdf/of2011-1073.pdf)。
 
-## 基本信息
+GMTED2010 的主要源数据集是 NGA 的 SRTM 数字地形高程数据（DTED®，[https://www2.jpl.nasa.gov/srtm/](https://www2.jpl.nasa.gov/srtm/)）（空洞填补）1 角秒数据。对 SRTM 覆盖范围之外的地理区域并填补 SRTM 数据中剩余的空洞，使用了以下来源：非 SRTM DTED®、两种分辨率的加拿大数字高程数据（CDED）、Satellite Pour l'Observation de la Terre (SPOT 5) Reference3D、美国本土与阿拉斯加的国家高程数据集（NED）、澳大利亚的 GEODATA 9 秒数字高程模型（DEM）、一个南极洲卫星雷达与激光测高 DEM，以及一个格陵兰卫星雷达测高 DEM。
 
-- 数据集编号（Earth Engine ID）：`USGS/GMTED2010`
-- 数据类型：影像（Image）
-- 提供方：USGS、Google Earth Engine
+此数据集取代 GTOPO30 高程模型。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2010 年；分辨率：231.92 米（7.5 角秒）。
 - 时间范围：2010-01-01 至 2010-01-01
-- 空间分辨率：231.92 米
-- 许可：proprietary
-- 关键词：dem, elevation, elevation-topography, geophysical, srtm, topography, usgs
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 231.92 米
+- 数据类型：影像（Image），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| be75 | Elevation | 231.92 |  |
+| be75 | 高程 | 231.92 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全球地形分析与地貌研究。
+- 为水文与气候模型提供高程数据。
+- 做地形可视化与地貌制图。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.Image('USGS/GMTED2010');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`USGS/GMTED2010`
+- 提供方：USGS、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/USGS_GMTED2010
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：dem, elevation, elevation-topography, geophysical, srtm, topography, usgs
 - 数据引用：Global Multi-resolution Terrain Elevation Data 2010 courtesy of
 the U.S. Geological Survey
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 补充信息（官方核验补充）
+
+- 波段单位：be75 = m。〔来源：STAC summaries.eo:bands 的 gee:units〕
+- 精确空间范围：经度 -180° 至 180°，纬度 -56° 至 84°。〔来源：STAC extent.spatial.bbox〕
+- 时间范围（精确到日）：2010-01-01 至 2010-01-01。〔来源：STAC extent.temporal.interval〕
+- 原生地面采样距离（GSD）：231.92 米（与金字塔名义像元大小口径可能不同，引用分辨率时请注明）。〔来源：STAC summaries.gsd〕
+- 官方推荐可视化参数：Elevation（波段 be75，拉伸 -100 – 6500，gamma [3.5]）。〔来源：STAC summaries.gee:visualizations〕
+- 使用条款原文：Most U.S. Geological Survey (USGS) information resides in the public domain and may be used without restriction. Additional information on [Acknowledging or Crediting USGS as Information Source](https://www.usgs.gov/information-policies-and-instructions/crediting-usgs) is available.（注：本页许可字段为 proprietary，系目录分类标签，实际使用以上述条款原文为准）〔来源：STAC gee:terms_of_use〕
+- 弃用与版本信息：deprecated = true（已弃用）；gee:status = deprecated；version = 1.0；latest-version: USGS_GMTED2010_FULL；successor-version: USGS_GMTED2010_FULL。〔来源：STAC deprecated / gee:status / version / links〕
+- 提供方与角色：USGS（许可方、生产方）；Google Earth Engine（托管方）。〔来源：STAC providers〕
+
+> 本节为充实回填新增，事实均来自 Earth Engine 官方 STAC 元数据（https://earthengine-stac.storage.googleapis.com/catalog/USGS/USGS_GMTED2010.json），逐条标注了来源；与正文如有口径差异，以本节注明的来源为准。
+## 同类数据
+
+- [ALOS 全球 30 米 DSM v4.1](/pages/774620fb/)
+- [ASTER传感器(TERRA)](/pages/da7fa1/)
+- [CryoSat-2 南极 1 公里高程模型](/pages/a0390601/)
+- [GHSL：全球建筑体积 1975–2030（P2023A）](/pages/a37f30e2/)
+
+> **注意：该数据集已被官方标记为弃用（deprecated），请优先考虑其替代产品。**

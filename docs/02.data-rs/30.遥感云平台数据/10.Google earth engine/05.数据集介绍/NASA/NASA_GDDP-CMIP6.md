@@ -21,6 +21,12 @@ tags:
 
 # NEX-GDDP-CMIP6：NASA 地球交换全球每日降尺度气候预估
 
+<!-- imgpipe:hero -->
+![NEX-GDDP-CMIP6：NASA 地球交换全球每日降尺度气候预估 示例图](/img/datasets/85afcbe3.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/GDDP-CMIP6），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NEX-GDDP-CMIP6: NASA Earth Exchange Global Daily Downscaled Climate Projections
 
 ## 这是什么数据

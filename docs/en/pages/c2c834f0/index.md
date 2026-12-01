@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CCNL: Consistent and Corrected Nighttime Lights (1992–2013)
 
+<!-- imgpipe:hero -->
+![CCNL: Consistent and Corrected Nighttime Lights (1992–2013) sample image](/img/datasets/c2c834f0.jpg)
+
+*Sample image from the Google Earth Engine data catalog (BNU/FGS/CCNL/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CCNL: Consistent and Corrected Nighttime Light Dataset from DMSP-OLS (1992-2013) v1
 
 ## What this dataset is
@@ -16,7 +22,7 @@ CCNL Version 1 spans the globe from 75°N to 65°S at a 1 km pixel size, coverin
 ## Coverage and time range
 
 - Coverage: Global, 75°N to 65°S
-- Time range: 1992-01-01 至 2014-01-01
+- Time range: 1992-01-01 to 2014-01-01
 - Cadence: Yearly
 
 ## Resolution and specifications
@@ -50,12 +56,12 @@ var dataset = ee.ImageCollection('BNU/FGS/CCNL/v1');
 
 - License: CC-BY-4.0
 - Keywords: bnu, dmsp, eog, imagery, lights, nighttime, ols, population, visible, yearly
-- 数据引用：Zhao,Chenchen, Cao,Xin, Chen,Xuehong, & Cui,Xihong. (2020). A Consistent
+- Citation: Zhao,Chenchen, Cao,Xin, Chen,Xuehong, & Cui,Xihong. (2020). A Consistent
 and Corrected Nighttime Light dataset (CCNL 1992-2013) from DMSP-OLS data
 (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.6644980
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

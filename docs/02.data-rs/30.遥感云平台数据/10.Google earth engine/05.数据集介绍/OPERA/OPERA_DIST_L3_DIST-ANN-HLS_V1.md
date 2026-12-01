@@ -20,6 +20,12 @@ tags:
 
 # OPERA 协调 Landsat Sentinel-2 地表扰动年度产品（DIST-ANN-HLS）V1
 
+<!-- imgpipe:hero -->
+![OPERA 协调 Landsat Sentinel-2 地表扰动年度产品（DIST-ANN-HLS）V1 示例图](/img/datasets/79738746.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OPERA/DIST/L3_DIST-ANN-HLS/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OPERA Land Surface Disturbance Annual from Harmonized Landsat Sentinel-2 (DIST-ANN-HLS) V1
 
 ## 这是什么数据

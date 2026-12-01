@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time
 
+<!-- imgpipe:hero -->
+![Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time sample image](/img/datasets/4ff1abc5.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/CAMS/NRT); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time
 
 ## What this dataset is
@@ -16,7 +22,7 @@ Prior to 2021-07-01 only two parameters were available, 1. Total Aerosol Optical
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2016-06-22 至 2026-11-07
+- Time range: 2016-06-22 to 2026-11-07
 - Cadence: Two 5-day forecasts per day
 
 ## Resolution and specifications
@@ -79,14 +85,14 @@ var dataset = ee.ImageCollection('ECMWF/CAMS/NRT');
 
 - License: proprietary
 - Keywords: aerosol, atmosphere, climate, copernicus, ecmwf, forecast, particulate-matter
-- 数据引用：Benedetti, A., and Coauthors, 2009: Aerosol analysis and forecast in the
+- Citation: Benedetti, A., and Coauthors, 2009: Aerosol analysis and forecast in the
 ECMWF Integrated Forecast System. Part II : Data assimilation,
 J. Geophys. Res., 114, D13205
 [doi:10.1029/2008JD011115](https://doi.org/10.1029/2008JD011115).
 
-- DOI：10.1029/2008JD011115
+- DOI: 10.1029/2008JD011115
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

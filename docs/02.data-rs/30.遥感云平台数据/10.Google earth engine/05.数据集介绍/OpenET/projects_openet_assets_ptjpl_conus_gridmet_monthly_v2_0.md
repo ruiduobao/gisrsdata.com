@@ -18,6 +18,12 @@ tags:
 
 # OpenET PT-JPL 逐月蒸散发 v2.0
 
+<!-- imgpipe:hero -->
+![OpenET PT-JPL 逐月蒸散发 v2.0 示例图](/img/datasets/5e3fb372.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（projects/openet/assets/ptjpl/conus/gridmet/monthly/v2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenET PT-JPL Monthly Evapotranspiration v2.0
 
 ## 这是什么数据

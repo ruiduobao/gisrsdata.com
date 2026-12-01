@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 黏粒含量
 
+<!-- imgpipe:hero -->
+![OpenLandMap 黏粒含量 示例图](/img/datasets/f45c0586.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_CLAY-WFRACTION_USDA-3A1A1A_M/v02），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Clay Content
 
 ## 这是什么数据

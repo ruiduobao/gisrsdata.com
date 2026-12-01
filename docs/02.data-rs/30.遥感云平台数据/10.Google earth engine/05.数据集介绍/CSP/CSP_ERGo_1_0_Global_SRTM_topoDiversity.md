@@ -21,6 +21,12 @@ tags:
 
 # 全球 SRTM 地形多样性
 
+<!-- imgpipe:hero -->
+![全球 SRTM 地形多样性 示例图](/img/datasets/dd16aaff.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/Global/SRTM_topoDiversity），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global SRTM Topographic Diversity
 
 ## 这是什么数据

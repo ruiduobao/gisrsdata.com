@@ -18,6 +18,12 @@ tags:
 
 # PALSAR-2 ScanSAR 2.2 级产品
 
+<!-- imgpipe:hero -->
+![PALSAR-2 ScanSAR 2.2 级产品 示例图](/img/datasets/636ee51c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JAXA/ALOS/PALSAR-2/Level2_2/ScanSAR），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：PALSAR-2 ScanSAR Level 2.2
 
 ## 这是什么数据

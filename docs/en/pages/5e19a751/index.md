@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CSIRO Global Biodiversity Indicators
 
+<!-- imgpipe:hero -->
+![CSIRO Global Biodiversity Indicators sample image](/img/datasets/5e19a751.jpg)
+
+*Sample image from the Google Earth Engine data catalog (CSIRO/BHI/v4); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CSIRO Global Biodiversity Indicators
 
 ## What this dataset is
@@ -18,7 +24,7 @@ For more detailed explanations of the indicators and how they are derived, see [
 ## Coverage and time range
 
 - Coverage: Global (terrestrial)
-- Time range: 2000-01-01 至 2025-01-01
+- Time range: 2000-01-01 to 2025-01-01
 - Cadence: Annual
 
 ## Resolution and specifications
@@ -57,15 +63,15 @@ var dataset = ee.ImageCollection('CSIRO/BHI/v4');
 
 - License: CC-BY-NC-SA-4.0
 - Keywords: bhi, biodiversity, csiro, ecosystems, habitat, species
-- 数据引用：Ware, C., Valavi, R., Vickers, M., Giljohann, K., Mokany, K., Purvis, A.,
+- Citation: Ware, C., Valavi, R., Vickers, M., Giljohann, K., Mokany, K., Purvis, A.,
 Walkden, P., De Palma, A., Duffin, C., Contu, S., Harwood, T., Hoskins, A.,
 Ferrier, S. (2024). Global biodiversity indicator data for BHI, BERI,
 PARC-representativeness, PARC-connectedness and ecosystem condition
 (2000-2024). CSIRO. [doi:10.25919/3aka-y730](https://doi.org/10.25919/3aka-y730)
 
-- DOI：10.25919/3aka-y730
+- DOI: 10.25919/3aka-y730
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

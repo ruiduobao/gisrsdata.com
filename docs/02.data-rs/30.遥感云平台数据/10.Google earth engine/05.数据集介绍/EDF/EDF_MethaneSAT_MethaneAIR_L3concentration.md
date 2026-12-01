@@ -19,6 +19,12 @@ tags:
 
 # MethaneAIR L3 甲烷浓度 v1
 
+<!-- imgpipe:hero -->
+![MethaneAIR L3 甲烷浓度 v1 示例图](/img/datasets/7172790c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（EDF/MethaneSAT/MethaneAIR/L3concentration），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MethaneAIR L3 Concentration v1
 
 ## 这是什么数据

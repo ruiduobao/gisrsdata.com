@@ -15,6 +15,12 @@ tags:
 
 # 哥白尼全球海洋生物地球化学预报 NUT（营养盐）
 
+<!-- imgpipe:hero -->
+![哥白尼全球海洋生物地球化学预报 NUT（营养盐） 示例图](/img/datasets/0e1aef6c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_ANALYSISFORECAST_BGC_001_028/NUT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus Global Ocean Bio-Geo-Chemical Forecast - NUT
 
 ## 这是什么数据

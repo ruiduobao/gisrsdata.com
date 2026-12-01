@@ -21,6 +21,12 @@ tags:
 
 # 全球地上与地下生物量碳密度图
 
+<!-- imgpipe:hero -->
+![全球地上与地下生物量碳密度图 示例图](/img/datasets/f5cf8a95.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ORNL/biomass_carbon_density/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Aboveground and Belowground Biomass Carbon Density Maps
 
 ## 这是什么数据

@@ -21,6 +21,12 @@ tags:
 
 # 开放建筑物 V3 多边形
 
+<!-- imgpipe:hero -->
+![开放建筑物 V3 多边形 示例图](/img/datasets/93c5617e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/Research/open-buildings/v3/polygons），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Open Buildings V3 Polygons
 
 ## 这是什么数据

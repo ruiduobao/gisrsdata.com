@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 粉粒含量
 
+<!-- imgpipe:hero -->
+![iSDAsoil 粉粒含量 示例图](/img/datasets/c80da145.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/silt_content），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Silt Content
 
 ## 这是什么数据

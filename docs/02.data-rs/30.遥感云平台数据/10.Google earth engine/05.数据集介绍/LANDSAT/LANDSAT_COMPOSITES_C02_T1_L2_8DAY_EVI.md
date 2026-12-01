@@ -17,6 +17,12 @@ tags:
 
 # Landsat Collection 2 Tier 1 二级 8 天 EVI 合成
 
+<!-- imgpipe:hero -->
+![Landsat Collection 2 Tier 1 二级 8 天 EVI 合成 示例图](/img/datasets/8d96143c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/COMPOSITES/C02/T1_L2_8DAY_EVI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Collection 2 Tier 1 Level 2 8-Day EVI Composite
 
 ## 这是什么数据

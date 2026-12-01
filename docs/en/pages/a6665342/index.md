@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Open Buildings V1 Polygons [deprecated]
 
+<!-- imgpipe:hero -->
+![Open Buildings V1 Polygons [deprecated] sample image](/img/datasets/a6665342.jpg)
+
+*Sample image from the Google Earth Engine data catalog (GOOGLE/Research/open-buildings/v1/polygons); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Open Buildings V1 Polygons [deprecated]
 
 ## What this dataset is
@@ -37,7 +43,7 @@ Version 3.0 (with inference carried out on May 2023), is available as
 ## Coverage and time range
 
 - Coverage: Africa
-- Time range: 2021-04-30 至 2021-04-30
+- Time range: 2021-04-30 to 2021-04-30
 
 ## Resolution and specifications
 
@@ -72,13 +78,13 @@ var dataset = ee.FeatureCollection('GOOGLE/Research/open-buildings/v1/polygons')
 
 - License: CC-BY-4.0
 - Keywords: africa, building, built-up, open-buildings, population, structure, table
-- 数据引用：W. Sirko, S. Kashubin, M. Ritter, A. Annkah, Y.S.E. Bouchareb, Y. Dauphin,
+- Citation: W. Sirko, S. Kashubin, M. Ritter, A. Annkah, Y.S.E. Bouchareb, Y. Dauphin,
 D. Keysers, M. Neumann, M. Cisse, J.A. Quinn. Continental-scale building
 detection from high resolution satellite imagery.
 [arXiv:2107.12283](https://arxiv.org/abs/2107.12283), 2021.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

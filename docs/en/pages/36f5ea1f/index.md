@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global Ocean Sea Surface Salinity and Density (Daily)
 
+<!-- imgpipe:hero -->
+![Global Ocean Sea Surface Salinity and Density (Daily) sample image](/img/datasets/36f5ea1f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/REP_DAILY); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Multi-Year Reprocessed
 
 ## What this dataset is

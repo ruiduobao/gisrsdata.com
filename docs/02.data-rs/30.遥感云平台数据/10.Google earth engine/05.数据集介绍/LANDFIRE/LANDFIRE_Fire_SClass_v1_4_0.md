@@ -19,6 +19,12 @@ tags:
 
 # LANDFIRE SClass（演替类别）v1.4.0
 
+<!-- imgpipe:hero -->
+![LANDFIRE SClass（演替类别）v1.4.0 示例图](/img/datasets/82ebf50b.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDFIRE/Fire/SClass/v1_4_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：LANDFIRE SClass (Succession Classes) v1.4.0
 
 ## 这是什么数据

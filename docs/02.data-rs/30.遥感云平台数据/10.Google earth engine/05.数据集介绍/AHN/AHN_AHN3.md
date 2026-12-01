@@ -18,6 +18,12 @@ tags:
 
 # 荷兰高程数据 AHN3（0.5 米，含 DSM 与 DTM）
 
+<!-- imgpipe:hero -->
+![荷兰高程数据 AHN3（0.5 米，含 DSM 与 DTM） 示例图](/img/datasets/9769c309.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AHN/AHN3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：AHN3: Netherlands AHN 0.5m
 
 ## 这是什么数据

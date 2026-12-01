@@ -22,6 +22,12 @@ tags:
 
 # MYD10A1.061 Aqua 雪盖日产品全球 500 米
 
+<!-- imgpipe:hero -->
+![MYD10A1.061 Aqua 雪盖日产品全球 500 米 示例图](/img/datasets/fb16b7df.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MYD10A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD10A1.061 Aqua Snow Cover Daily Global 500m
 
 ## 这是什么数据

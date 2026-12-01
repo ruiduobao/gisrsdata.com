@@ -1,5 +1,5 @@
 ---
-title: "MethaneSAT L4 Area Sources Public Preview V2.0.0"
+title: "MethaneSAT L4 面源公共预览 V2.0.0"
 date: 2026-11-03 12:00:00
 permalink: /pages/96d54b07/
 categories:
@@ -16,104 +16,86 @@ tags:
   - "methanesat"
 ---
 
-# MethaneSAT L4 Area Sources Public Preview V2.0.0
+# MethaneSAT L4 面源公共预览 V2.0.0
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![MethaneSAT L4 面源公共预览 V2.0.0 示例图](/img/datasets/96d54b07.jpg)
 
-*The dispersed area emissions model is still in development and not
-representative of a final product.*
+*示例图来源：Google Earth Engine 官方数据目录（projects/edf-methanesat-ee/assets/public-preview/L4area_v2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-This early "Public Preview" dataset provides high precision data for methane
-emissions from dispersed area sources. These novel measurements demonstrate
-the importance of quantifying total methane emissions with high resolution
-to meet global methane mitigation goals.
+英文原名：MethaneSAT L4 Area Sources Public Preview V2.0.0
 
-Total emissions for a scene may be obtained by summing the area emissions
-for a given collection ID.
+## 这是什么数据
 
-Dispersed area emissions are estimated from methane concentration observations
-in the form of column-averaged dry-air mole fractions of methane (XCH4) using
-an inverse model. An atmospheric transport model - the Stochastic Time-Inverted
-Lagrangian Transport (STILT) model; [Lin et al. (2003)](https://doi.org/10.1029/2002JD003161),
-[Fasoli et al. (2018)](https://doi.org/10.5194/gmd-11-2813-2018); driven
-by meteorological data from the National Centers for Environmental
-Prediction ([NCEP](https://www.weather.gov/ncep/)) Global Forecast System
-([GFS](https://www.emc.ncep.noaa.gov/emc/pages/numerical_forecast_systems/gfs.php))
-- is used to link variations in observed XCH4 to potential upwind sources.
+*分散面源排放模型仍在开发中，不代表最终产品。*
 
-These predictive linkages are used to invert an estimated set of emissions
-from the observations of MethaneSAT using a novel Markov Chain Monte Carlo
-technique nicknamed CORE (Conserved and Optimized Retrieval of Emissions).
-Inflow across the domain boundary and pre-existing background concentrations
-are estimated, but not reported. 
+此早期「公共预览」数据集提供来自分散面源的甲烷排放的高精度数据。这些新颖测量展示了以高分辨率量化甲烷总排放以满足全球甲烷减缓目标的重要性。
 
-This set of initial observations made by MethaneSAT are consistent with
-independent empirical data where available from other sources. Not all data
-products (L3 concentration, L4 area and L4 points) are available for all
-collection IDs. Individual heat maps can have spatial misallocations due to
-several factors, including wind field uncertainty, observational
-uncertainty and variable emission rates. Users are advised to interpret
-individual emission grids with caution. For more about definitions and
-limitations, see our
-[technical explanation](https://www.methanesat.org/sites/default/files/2025-11/MethaneSAT%20Dispersed%20Area%20Emissions_Definitions%20and%20Limitations.pdf).
-Contact the data provider for more information about the project at this
-link:
-[https://www.methanesat.org/contact/](https://www.methanesat.org/contact/).
+一景的总排放可通过对给定收集 ID 求和面源排放获得。
+
+分散面源排放使用逆模型从柱平均干空气摩尔分数（XCH4）形式的甲烷浓度观测估计。一个大气传输模型——随机时间反演拉格朗日传输（STILT）模型；[Lin 等 (2003)](https://doi.org/10.1029/2002JD003161)、[Fasoli 等 (2018)](https://doi.org/10.5194/gmd-11-2813-2018)；由国家环境预测中心（[NCEP](https://www.weather.gov/ncep/)）全球预报系统（[GFS](https://www.emc.ncep.noaa.gov/emc/pages/numerical_forecast_systems/gfs.php)）的气象数据驱动——用于将观测 XCH4 的变化与潜在的上风向来源关联。
+
+这些预测关联用于使用一种昵称 CORE（排放的守恒与优化反演）的新颖马尔可夫链蒙特卡洛技术，从 MethaneSAT 观测反演一组估计排放。跨区域边界的流入与先存背景浓度被估计，但不报告。
+
+MethaneSAT 做的这组初始观测在有其他来源的独立经验数据处与之一致。并非所有数据产品（L3 浓度、L4 面源与 L4 点源）都对所有收集 ID 可用。单个热图可能由于若干因素（包括风场不确定性、观测不确定性与可变排放率）出现空间错配。建议用户谨慎解释单个排放格网。定义与局限的更多信息见我们的 [技术说明](https://www.methanesat.org/sites/default/files/2025-11/MethaneSAT%20Dispersed%20Area%20Emissions_Definitions%20and%20Limitations.pdf)。在此链接联系数据提供方了解项目更多信息：[https://www.methanesat.org/contact/](https://www.methanesat.org/contact/)。
 
 ---
 
-7/2/2025 Important Update: 
+2025 年 7 月 2 日重要更新：
 
-As you may be aware, we recently lost contact with the satellite. After
-exploring all possible recovery options, we have now confirmed that it is
-no longer functioning, due to an undetermined problem with the outer
-platform carrying our methane detector. While there is no question this is
-a setback, we are undeterred in our efforts to drive down methane pollution.
-Please see our official statement here:
-[MethaneSAT Loses Contact with Satellite | MethaneSAT](https://www.methanesat.org/project-updates/methanesat-loses-contact-satellite).
+如你可能所知，我们最近与卫星失去了联系。在探索所有可能的恢复选项后，我们现在确认它已不再工作，原因是搭载我们甲烷探测器的外部平台出现未确定的问题。尽管这无疑是一个挫折，我们在推动减少甲烷污染的努力中不会气馁。请见我们的官方声明：[MethaneSAT 与卫星失去联系 | MethaneSAT](https://www.methanesat.org/project-updates/methanesat-loses-contact-satellite)。
 
-What this means for the Public Preview data: The existing datasets will
-remain accessible on Google platforms and on our web portal for the
-foreseeable future. Additionally, over the next few months, we will release
-substantial new data collected by MethaneSAT prior to the loss of contact.
-This will include hundreds of scenes (of targets that are roughly
-200kmx200km). We hope this will be useful for you. Should there be any
-changes to data availability, we will notify you well in advance.
+这对公共预览数据意味着什么：现有数据集在可预见的未来仍可在 Google 平台与我们的门户网站上访问。此外，在接下来的几个月里，我们将发布 MethaneSAT 在失去联系前收集的大量新数据。这将包括数百景（目标约 200 公里 x 200 公里）。我们希望这对你有用。若数据可用性有任何变化，我们会提前通知你。
 
-Looking ahead: While we don’t have all the answers yet, we plan to leverage
-our advanced Data Processing Platform (DPP) to quantify other streams of
-satellite and/or aerial data. We will also take the necessary time to
-evaluate the best next step in our efforts to enable methane reductions. To
-stay up to date with further updates, feel free to sign up for our
-[newsletter](https://mailchi.mp/methanesat/methanesat-newsletter-sign-up).
+展望未来：虽然我们还没有所有答案，我们计划利用我们先进的数据处理平台（DPP）量化其他卫星和/或航空数据流。我们也将花必要的时间评估我们推动甲烷减排努力的最佳下一步。要及时了解进一步更新，请随时注册我们的 [通讯](https://mailchi.mp/methanesat/methanesat-newsletter-sign-up)。
 
-## 基本信息
+## 覆盖范围与时间
 
-- 数据集编号（Earth Engine ID）：`projects/edf-methanesat-ee/assets/public-preview/L4area_v2`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Environmental Defense Fund - MethaneSAT、Google Earth Engine
+- 覆盖范围：空间：全球油气盆地；时间：2024 年 5 月至 2025 年 6 月；分辨率：4,000 米。
 - 时间范围：2024-05-01 至 2025-06-14
-- 空间分辨率：4000 米
-- 许可：proprietary
-- 关键词：atmosphere, climate, edf, emissions, ghg, methane, methanesat
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 4,000 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| mean_flux | Methane emissions traceable to a 4km^2 area. | 4000 |  |
-| lower_bound_flux | Lower bound on the 95% confidence interval of flux. | 4000 |  |
-| upper_bound_flux | Upper bound on the 95% confidence interval of flux. | 4000 |  |
-| l4_retained_emitter | * 0: Emitter that is likely non-emitting and below noise threshold of   1 kg/hr/km^2. Emitter not included in emission totals. * 1: Emitter that is likely emitting and above noise threshold of 1   kg/hr/km^2. Emitter included in emission totals.  Only present on two step CORE products.  | 4000 |  |
+| mean_flux | 可追溯到 4 平方公里区域的甲烷排放。 | 4000 |  |
+| lower_bound_flux | 通量 95% 置信区间的下界。 | 4000 |  |
+| upper_bound_flux | 通量 95% 置信区间的上界。 | 4000 |  |
+| l4_retained_emitter | * 0：可能不排放、低于 1 kg/hr/km^2 噪声阈值的排放者。排放者不计入排放总量。* 1：可能排放、高于 1 kg/hr/km^2 噪声阈值的排放者。排放者计入排放总量。仅出现在两步 CORE 产品上。 | 4000 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做甲烷浓度与排放监测。
+- 定位高排放点源并量化通量。
+- 为甲烷减排提供观测证据。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/edf-methanesat-ee/assets/public-preview/L4area_v2');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/edf-methanesat-ee/assets/public-preview/L4area_v2`
+- 提供方：Environmental Defense Fund - MethaneSAT、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_edf-methanesat-ee_assets_public-preview_L4area_v2
+
+## 许可与引用
+
+- 许可：proprietary
+- 关键词：atmosphere, climate, edf, emissions, ghg, methane, methanesat
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [MethaneAIR L3 Concentration V1.1.0](/pages/e82b9d1e/)
+- [MethaneAIR L4 Point Sources V1.1.0](/pages/fbd098e5/)
+- [MethaneSAT L3 Concentration Public Preview V1.0.0](/pages/10eeb031/)
+- [MethaneSAT L4 Area Sources Public Preview V1.0.0](/pages/a3ce864f/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

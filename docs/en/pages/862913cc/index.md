@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP09H1: VIIRS Surface Reflectance 8-Day L3 Global 500m
 
+<!-- imgpipe:hero -->
+![VNP09H1: VIIRS Surface Reflectance 8-Day L3 Global 500m sample image](/img/datasets/862913cc.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/VNP09H1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP09H1: VIIRS Surface Reflectance 8-Day L3 Global 500m
 
 ## What this dataset is
@@ -26,7 +32,7 @@ The three reflectance bands, this product includes a state quality assurance
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 500 m.
-- Time range: 2012-01-19 至 2026-10-16
+- Time range: 2012-01-19 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -67,10 +73,10 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/VNP09H1');
 
 - License: proprietary
 - Keywords: daily, nasa, noaa, npp, reflectance, satellite-imagery, sr, viirs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
-- DOI：10.5067/VIIRS/VNP09H1.002
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- DOI: 10.5067/VIIRS/VNP09H1.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

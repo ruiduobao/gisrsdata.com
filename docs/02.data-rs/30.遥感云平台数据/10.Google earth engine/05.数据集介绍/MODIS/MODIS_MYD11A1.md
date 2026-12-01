@@ -20,6 +20,12 @@ tags:
 
 # MYD11A1.005 地表温度与发射率日产品全球 1 公里 SIN 格网 [已弃用]
 
+<!-- imgpipe:hero -->
+![MYD11A1.005 地表温度与发射率日产品全球 1 公里 SIN 格网 [已弃用] 示例图](/img/datasets/e9796280.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD11A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD11A1.005 Land Surface Temperature and Emissivity Daily Global 1 km Grid SIN [deprecated]
 
 ## 这是什么数据

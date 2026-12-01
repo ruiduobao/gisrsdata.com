@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 土壤质地类别（USDA 体系）
 
+<!-- imgpipe:hero -->
+![OpenLandMap 土壤质地类别（USDA 体系） 示例图](/img/datasets/418aae96.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_TEXTURE-CLASS_USDA-TT_M/v02），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Soil Texture Class (USDA System)
 
 ## 这是什么数据

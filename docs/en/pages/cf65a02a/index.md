@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD10A2.061 Terra Snow Cover 8-Day L3 Global 500m
 
+<!-- imgpipe:hero -->
+![MOD10A2.061 Terra Snow Cover 8-Day L3 Global 500m sample image](/img/datasets/cf65a02a.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD10A2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD10A2.061 Terra Snow Cover 8-Day L3 Global 500m
 
 ## What this dataset is
@@ -25,7 +31,7 @@ determine on what days observations were obtained.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 500 m.
-- Time range: 2000-02-18 至 2026-10-16
+- Time range: 2000-02-18 to 2026-10-16
 
 ## Resolution and specifications
 
@@ -61,14 +67,14 @@ var dataset = ee.ImageCollection('MODIS/061/MOD10A2');
 
 - License: proprietary
 - Keywords: cryosphere, daily, geophysical, global, modis, nasa, nsidc, snow, terra
-- 数据引用：Hall, D. K., V. V. Salomonson, and G. A. Riggs. 2016. MODIS/Terra
+- Citation: Hall, D. K., V. V. Salomonson, and G. A. Riggs. 2016. MODIS/Terra
 Snow Cover Daily L3 Global 500m Grid. Version 6. Boulder, Colorado
 USA: NASA National Snow and Ice Data Center Distributed Active
 Archive Center.
 
-- DOI：10.5067/MODIS/MOD10A2.061
+- DOI: 10.5067/MODIS/MOD10A2.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

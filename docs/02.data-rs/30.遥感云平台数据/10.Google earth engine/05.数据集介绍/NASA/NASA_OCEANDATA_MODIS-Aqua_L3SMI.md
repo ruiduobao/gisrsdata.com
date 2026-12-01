@@ -21,6 +21,12 @@ tags:
 
 # 海洋水色 SMI：标准映射影像 MODIS Aqua 数据
 
+<!-- imgpipe:hero -->
+![海洋水色 SMI：标准映射影像 MODIS Aqua 数据 示例图](/img/datasets/d1d3bb55.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/OCEANDATA/MODIS-Aqua/L3SMI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Ocean Color SMI: Standard Mapped Image MODIS Aqua Data
 
 ## 这是什么数据

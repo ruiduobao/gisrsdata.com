@@ -17,6 +17,12 @@ tags:
 
 # ECOSTRESS 地表温度与发射率 L2 全球 70 米 V002
 
+<!-- imgpipe:hero -->
+![ECOSTRESS 地表温度与发射率 L2 全球 70 米 V002 示例图](/img/datasets/f726b0e6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ECOSTRESS/L2T_LSTE/V2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ECOSTRESS Land Surface Temperature and Emissivity L2 Global 70 m V002
 
 ## 这是什么数据

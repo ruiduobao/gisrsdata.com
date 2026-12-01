@@ -19,6 +19,12 @@ tags:
 
 # 欧洲 CORINE 土地覆盖 V18（已弃用）
 
+<!-- imgpipe:hero -->
+![欧洲 CORINE 土地覆盖 V18（已弃用） 示例图](/img/datasets/5ec608fc.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/CORINE/V18_5_1/100m），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Copernicus CORINE Land Cover [deprecated]
 
 ## 这是什么数据

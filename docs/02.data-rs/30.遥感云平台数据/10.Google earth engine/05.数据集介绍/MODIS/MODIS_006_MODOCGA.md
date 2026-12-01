@@ -22,6 +22,12 @@ tags:
 
 # MODOCGA.006 Terra 海洋反射率日产品全球 1 公里
 
+<!-- imgpipe:hero -->
+![MODOCGA.006 Terra 海洋反射率日产品全球 1 公里 示例图](/img/datasets/c8a03259.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/006/MODOCGA），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODOCGA.006 Terra Ocean Reflectance Daily Global 1km
 
 ## 这是什么数据

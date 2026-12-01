@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # CFSR: Climate Forecast System Reanalysis Harmonized
 
+<!-- imgpipe:hero -->
+![CFSR: Climate Forecast System Reanalysis Harmonized sample image](/img/datasets/a2388741.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/CFSR_HARMONIZED); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: CFSR: Climate Forecast System Reanalysis Harmonized
 
 ## What this dataset is
@@ -32,7 +38,7 @@ This dataset harmonizes all temperature bands to Kelvin.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2018 to 2026; resolution: 55,660 m.
-- Time range: 2018-12-13 至 2026-11-02
+- Time range: 2018-12-13 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -144,14 +150,14 @@ var dataset = ee.ImageCollection('NOAA/CFSR_HARMONIZED');
 
 - License: proprietary
 - Keywords: climate, daylight, flux, forecast, geophysical, ncep, noaa, nws, precipitation, radiation, snow, temperature, vapor, water, weather, weather-and-climate
-- 数据引用：Saha, S., S. Moorthi, H. Pan, X. Wu, J. Wang, and Coauthors, 2010: The NCEP
+- Citation: Saha, S., S. Moorthi, H. Pan, X. Wu, J. Wang, and Coauthors, 2010: The NCEP
 Climate Forecast System Reanalysis. Bulletin of the American Meteorological
 Society, 91, 1015-1057.
 [doi:10.1175/2010BAMS3001.1](https://doi.org/10.1175/2010BAMS3001.1)
 
-- DOI：10.5065/D6513W89
+- DOI: 10.5065/D6513W89
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

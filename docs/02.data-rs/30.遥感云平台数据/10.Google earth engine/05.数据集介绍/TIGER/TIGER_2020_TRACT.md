@@ -19,6 +19,12 @@ tags:
 
 # TIGER：美国人口普查区 2020
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查区 2020 示例图](/img/datasets/7862b5d6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2020/TRACT），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census Tracts
 
 ## 这是什么数据

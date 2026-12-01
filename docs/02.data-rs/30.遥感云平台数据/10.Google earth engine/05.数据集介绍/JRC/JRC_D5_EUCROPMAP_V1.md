@@ -17,6 +17,12 @@ tags:
 
 # 欧洲作物类型图（EUCROPMAP）
 
+<!-- imgpipe:hero -->
+![欧洲作物类型图（EUCROPMAP） 示例图](/img/datasets/9750a230.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/D5/EUCROPMAP/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：EUCROPMAP
 
 ## 这是什么数据

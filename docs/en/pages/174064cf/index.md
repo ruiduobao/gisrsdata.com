@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GEDI L4D Imputed Waveforms, Version 2
 
+<!-- imgpipe:hero -->
+![GEDI L4D Imputed Waveforms, Version 2 sample image](/img/datasets/174064cf.jpg)
+
+*Sample image from the Google Earth Engine data catalog (LARSE/GEDI/GEDI04_D_002); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GEDI L4D Imputed Waveforms, Version 2
 
 ## What this dataset is
@@ -44,7 +50,7 @@ L4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)
 ## Coverage and time range
 
 - Coverage: Coverage: 51.6° N to 51.6° S globally; time span: 2019 to 2023; resolution: 30 m.
-- Time range: 2019-04-18 至 2023-03-16
+- Time range: 2019-04-18 to 2023-03-16
 
 ## Resolution and specifications
 
@@ -96,11 +102,11 @@ var dataset = ee.ImageCollection('LARSE/GEDI/GEDI04_D_002');
 
 - License: proprietary
 - Keywords: biomass, canopy, elevation, forest, forest-biomass, gedi, larse, nasa, tree-cover
-- 数据引用：Seo, E., Healey, S. P., Yang, Z., Dubayah, R. O., De Conto, T., & Armston, J. (2025). GEDI L4D Imputed Waveforms, Version 2 (Version 2). ORNL Distributed Active Archive Center. https://doi.org/10.3334/ORNLDAAC/2455
+- Citation: Seo, E., Healey, S. P., Yang, Z., Dubayah, R. O., De Conto, T., & Armston, J. (2025). GEDI L4D Imputed Waveforms, Version 2 (Version 2). ORNL Distributed Active Archive Center. https://doi.org/10.3334/ORNLDAAC/2455
 
-- DOI：10.3334/ORNLDAAC/2455
+- DOI: 10.3334/ORNLDAAC/2455
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

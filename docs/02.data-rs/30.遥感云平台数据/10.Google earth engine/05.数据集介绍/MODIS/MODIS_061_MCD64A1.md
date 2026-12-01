@@ -21,6 +21,12 @@ tags:
 
 # MCD64A1.061 MODIS 过火面积月产品全球 500 米
 
+<!-- imgpipe:hero -->
+![MCD64A1.061 MODIS 过火面积月产品全球 500 米 示例图](/img/datasets/11a394bf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/061/MCD64A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MCD64A1.061 MODIS Burned Area Monthly Global 500m
 
 ## 这是什么数据

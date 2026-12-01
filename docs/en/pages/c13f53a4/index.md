@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD13Q1.061 Terra Vegetation Indices 16-Day Global 250m
 
+<!-- imgpipe:hero -->
+![MOD13Q1.061 Terra Vegetation Indices 16-Day Global 250m sample image](/img/datasets/c13f53a4.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MOD13Q1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD13Q1.061 Terra Vegetation Indices 16-Day Global 250m
 
 ## What this dataset is
@@ -26,7 +32,7 @@ aerosols, and cloud shadows.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2026; resolution: 250 m.
-- Time range: 2000-02-18 至 2026-09-30
+- Time range: 2000-02-18 to 2026-09-30
 
 ## Resolution and specifications
 
@@ -73,12 +79,12 @@ var dataset = ee.ImageCollection('MODIS/061/MOD13Q1');
 
 - License: proprietary
 - Keywords: 16-day, evi, global, mod13q1, modis, nasa, ndvi, terra, usgs, vegetation, vegetation-indices
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MOD13Q1.061
+- DOI: 10.5067/MODIS/MOD13Q1.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

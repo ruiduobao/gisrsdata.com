@@ -17,6 +17,12 @@ tags:
 
 # 巴西 SPOT 多光谱伪自然色影像（2007–2009）
 
+<!-- imgpipe:hero -->
+![巴西 SPOT 多光谱伪自然色影像（2007–2009） 示例图](/img/datasets/1f2f6c63.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（AIRBUS/SPOT_2_4_5/BRAZIL/2007_2009/MS_NC/V1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SPOT Multispectral Pseudo Natural Color Imagery 10-20m, Brazil
 
 ## 这是什么数据

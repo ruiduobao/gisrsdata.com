@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP43IA3: BRDF/Albedo Daily L3 Global 500m SIN Grid
 
+<!-- imgpipe:hero -->
+![VNP43IA3: BRDF/Albedo Daily L3 Global 500m SIN Grid sample image](/img/datasets/217dd9b2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/VIIRS/002/VNP43IA3); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP43IA3: BRDF/Albedo Daily L3 Global 500m SIN Grid
 
 ## What this dataset is
@@ -37,7 +43,7 @@ the methodology are available in the Algorithm Theoretical Basis Document
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2012 to 2026; resolution: 500 m.
-- Time range: 2012-01-17 至 2026-10-21
+- Time range: 2012-01-17 to 2026-10-21
 
 ## Resolution and specifications
 
@@ -81,14 +87,14 @@ var dataset = ee.ImageCollection('NASA/VIIRS/002/VNP43IA3');
 
 - License: proprietary
 - Keywords: albedo, brdf, land, nasa, noaa, satellite-imagery, surface, viirs
-- 数据引用：Schaaf, C., Z. Wang, A. Erb, I. Paynter. VIIRS/NPP BRDF/Albedo Albedo Daily L3
+- Citation: Schaaf, C., Z. Wang, A. Erb, I. Paynter. VIIRS/NPP BRDF/Albedo Albedo Daily L3
 Global 500m SIN Grid V002. 2024, distributed by NASA EOSDIS Land Processes
 Distributed Active Archive Center,
 [10.5067/VIIRS/VNP43IA3.002](https://doi.org/10.5067/VIIRS/VNP43IA3.002).
 
-- DOI：10.5067/VIIRS/VNP43IA3.002
+- DOI: 10.5067/VIIRS/VNP43IA3.002
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

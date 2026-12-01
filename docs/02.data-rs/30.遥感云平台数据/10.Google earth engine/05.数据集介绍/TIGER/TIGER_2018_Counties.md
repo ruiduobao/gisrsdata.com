@@ -17,6 +17,12 @@ tags:
 
 # TIGER：美国人口普查县 2018
 
+<!-- imgpipe:hero -->
+![TIGER：美国人口普查县 2018 示例图](/img/datasets/895b7d94.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2018/Counties），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: US Census Counties 2018
 
 ## 这是什么数据

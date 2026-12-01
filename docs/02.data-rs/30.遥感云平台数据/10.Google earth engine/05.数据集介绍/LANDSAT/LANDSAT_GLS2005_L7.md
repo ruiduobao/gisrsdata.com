@@ -18,6 +18,12 @@ tags:
 
 # Landsat 全球土地调查 2005（Landsat 7 影像）
 
+<!-- imgpipe:hero -->
+![Landsat 全球土地调查 2005（Landsat 7 影像） 示例图](/img/datasets/8d96813a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/GLS2005_L7），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Landsat Global Land Survey 2005, Landsat 7 scenes
 
 ## 这是什么数据

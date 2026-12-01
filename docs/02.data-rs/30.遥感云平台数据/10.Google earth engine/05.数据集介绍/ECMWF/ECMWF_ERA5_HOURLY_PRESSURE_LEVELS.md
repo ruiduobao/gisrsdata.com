@@ -23,6 +23,12 @@ tags:
 
 # ERA5 逐小时气压层数据 — ECMWF 气候再分析
 
+<!-- imgpipe:hero -->
+![ERA5 逐小时气压层数据 — ECMWF 气候再分析 示例图](/img/datasets/e4d910e9.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ECMWF/ERA5/HOURLY_PRESSURE_LEVELS），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：ERA5 Hourly Pressure Levels - ECMWF Climate Reanalysis
 
 ## 这是什么数据

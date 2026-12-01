@@ -23,6 +23,12 @@ tags:
 
 # 哨兵-5P 离线二氧化氮（L3）
 
+<!-- imgpipe:hero -->
+![哨兵-5P 离线二氧化氮（L3） 示例图](/img/datasets/7fe826cd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/S5P/OFFL/L3_NO2），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Sentinel-5P OFFL NO2: Offline Nitrogen Dioxide
 
 ## 这是什么数据

@@ -18,6 +18,12 @@ tags:
 
 # GEDI L2A 矢量冠层顶高度（版本 2）
 
+<!-- imgpipe:hero -->
+![GEDI L2A 矢量冠层顶高度（版本 2） 示例图](/img/datasets/4874e1f7.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI02_A_002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L2A Vector Canopy Top Height (Version 2)
 
 ## 这是什么数据

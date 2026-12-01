@@ -16,6 +16,12 @@ tags:
 
 # 芬兰 NRG NLS 正射影像 50 厘米（Mavi 提供）
 
+<!-- imgpipe:hero -->
+![芬兰 NRG NLS 正射影像 50 厘米（Mavi 提供） 示例图](/img/datasets/ffa54f3a.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（Finland/MAVI/VV/50cm），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Finland NRG NLS orthophotos 50 cm by Mavi
 
 ## 这是什么数据

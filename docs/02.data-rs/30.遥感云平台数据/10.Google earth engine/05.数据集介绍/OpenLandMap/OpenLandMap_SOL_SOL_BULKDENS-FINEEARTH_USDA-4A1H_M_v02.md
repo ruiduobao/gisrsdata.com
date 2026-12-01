@@ -17,6 +17,12 @@ tags:
 
 # OpenLandMap 土壤容重
 
+<!-- imgpipe:hero -->
+![OpenLandMap 土壤容重 示例图](/img/datasets/df36abab.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/SOL/SOL_BULKDENS-FINEEARTH_USDA-4A1H_M/v02），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Soil Bulk Density
 
 ## 这是什么数据

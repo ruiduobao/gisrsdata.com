@@ -22,6 +22,12 @@ tags:
 
 # MODIS 组合 16 天 EVI
 
+<!-- imgpipe:hero -->
+![MODIS 组合 16 天 EVI 示例图](/img/datasets/5a5aec8d.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MCD43A4_006_EVI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Combined 16-Day EVI
 
 ## 这是什么数据

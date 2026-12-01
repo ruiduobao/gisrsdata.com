@@ -23,6 +23,12 @@ tags:
 
 # CFSV2：NCEP 气候预报系统版本 2，6 小时产品（协调版）
 
+<!-- imgpipe:hero -->
+![CFSV2：NCEP 气候预报系统版本 2，6 小时产品（协调版） 示例图](/img/datasets/a1cd75f1.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CFSV2/FOR6H_HARMONIZED），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：CFSV2: NCEP Climate Forecast System Version 2, 6-Hourly Products Harmonized
 
 ## 这是什么数据

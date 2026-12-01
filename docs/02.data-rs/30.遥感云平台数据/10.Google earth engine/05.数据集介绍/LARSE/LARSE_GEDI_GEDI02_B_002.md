@@ -18,6 +18,12 @@ tags:
 
 # GEDI L2B 矢量冠层覆盖垂直剖面指标（版本 2）
 
+<!-- imgpipe:hero -->
+![GEDI L2B 矢量冠层覆盖垂直剖面指标（版本 2） 示例图](/img/datasets/7bed5b79.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LARSE/GEDI/GEDI02_B_002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2)
 
 ## 这是什么数据

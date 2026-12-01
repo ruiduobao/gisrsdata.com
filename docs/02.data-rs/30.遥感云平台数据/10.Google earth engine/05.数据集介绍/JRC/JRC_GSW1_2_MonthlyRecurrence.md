@@ -21,6 +21,12 @@ tags:
 
 # JRC 月度水体重现 v1.2（已弃用）
 
+<!-- imgpipe:hero -->
+![JRC 月度水体重现 v1.2（已弃用） 示例图](/img/datasets/55e542be.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（JRC/GSW1_2/MonthlyRecurrence），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：JRC Monthly Water Recurrence, v1.2 [deprecated]
 
 ## 这是什么数据

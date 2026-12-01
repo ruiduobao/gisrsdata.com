@@ -20,6 +20,12 @@ tags:
 
 # MODIS Aqua 每日 NDSI [已弃用]
 
+<!-- imgpipe:hero -->
+![MODIS Aqua 每日 NDSI [已弃用] 示例图](/img/datasets/e15101dd.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD09GA_NDSI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MODIS Aqua Daily NDSI [deprecated]
 
 ## 这是什么数据

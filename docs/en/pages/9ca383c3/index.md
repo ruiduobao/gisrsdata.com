@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # OpenET eeMETRIC Monthly Evapotranspiration v2.1
 
+<!-- imgpipe:hero -->
+![OpenET eeMETRIC Monthly Evapotranspiration v2.1 sample image](/img/datasets/9ca383c3.jpg)
+
+*Sample image from the Google Earth Engine data catalog (projects/openet/assets/eemetric/conus/gridmet/monthly/v2_1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: OpenET eeMETRIC Monthly Evapotranspiration v2.1
 
 ## What this dataset is
@@ -89,7 +95,7 @@ Landsat LST data.
 ## Coverage and time range
 
 - Coverage: Spatial: CONUS; temporal: 2015 to 2026 (monthly); resolution: 30 m.
-- Time range: 2015-10-01 至 2026-09-01
+- Time range: 2015-10-01 to 2026-09-01
 
 ## Resolution and specifications
 
@@ -123,16 +129,16 @@ var dataset = ee.ImageCollection('projects/openet/assets/eemetric/conus/gridmet/
 
 - License: CC-BY-4.0
 - Keywords: evapotranspiration, gridmet-derived, landsat-derived, monthly, openet, water, water-vapor
-- 数据引用：Kilic, A., Allen, R.G., Blankenau, P., ReVelle, P., Ozturk, D. and
+- Citation: Kilic, A., Allen, R.G., Blankenau, P., ReVelle, P., Ozturk, D. and
 Huntington, J., 2021. Global production and free access to Landsat-scale
 Evapotranspiration with EEFlux and eeMETRIC. In 6th Decennial National
 Irrigation Symposium, 6-8, December 2021, San Diego, California
 (p. 1). American Society of Agricultural and Biological Engineers.
 [doi:10.13031/irrig.2020-038](https://doi.org/10.13031/irrig.2020-038)
 
-- DOI：10.13031/irrig.2020-038
+- DOI: 10.13031/irrig.2020-038
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -17,6 +17,12 @@ tags:
 
 # 格陵兰 DEM——格陵兰制图项目（GIMP）
 
+<!-- imgpipe:hero -->
+![格陵兰 DEM——格陵兰制图项目（GIMP） 示例图](/img/datasets/3ac1f909.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OSU/GIMP/DEM），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Greenland DEM - Greenland Mapping Project (GIMP)
 
 ## 这是什么数据

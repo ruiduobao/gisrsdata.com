@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NCEP-DOE Reanalysis 2 (Gaussian Grid), Total Cloud Coverage
 
+<!-- imgpipe:hero -->
+![NCEP-DOE Reanalysis 2 (Gaussian Grid), Total Cloud Coverage sample image](/img/datasets/388afaeb.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/NCEP_DOE_RE2/total_cloud_coverage); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NCEP-DOE Reanalysis 2 (Gaussian Grid), Total Cloud Coverage
 
 ## What this dataset is
@@ -17,7 +23,7 @@ data assimilation using past data from 1979 through the previous year.
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 1979 to 2026; resolution: 278,300 m (Gaussian grid).
-- Time range: 1979-01-01 至 2026-03-01
+- Time range: 1979-01-01 to 2026-03-01
 
 ## Resolution and specifications
 
@@ -50,12 +56,12 @@ var dataset = ee.ImageCollection('NOAA/NCEP_DOE_RE2/total_cloud_coverage');
 
 - License: proprietary
 - Keywords: atmosphere, climate, cloud, geophysical, ncep, noaa, reanalysis
-- 数据引用：[NCEP-DOE AMIP-II Reanalysis (R-2): M. Kanamitsu, W. Ebisuzaki, J. Woollen, S-K Yang,
+- Citation: [NCEP-DOE AMIP-II Reanalysis (R-2): M. Kanamitsu, W. Ebisuzaki, J. Woollen, S-K Yang,
 J.J. Hnilo, M. Fiorino, and G. L. Potter. 1631-1643, Nov 2002, Bulletin of the American
 Meteorological Society.](https://journals.ametsoc.org/view/journals/bams/83/11/bams-83-11-1631.xml).
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

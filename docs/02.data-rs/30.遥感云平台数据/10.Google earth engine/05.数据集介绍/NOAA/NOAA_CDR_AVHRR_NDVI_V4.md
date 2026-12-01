@@ -18,6 +18,12 @@ tags:
 
 # NOAA CDR AVHRR NDVI：归一化差值植被指数，版本 4 [已弃用]
 
+<!-- imgpipe:hero -->
+![NOAA CDR AVHRR NDVI：归一化差值植被指数，版本 4 [已弃用] 示例图](/img/datasets/b23fbb86.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/AVHRR/NDVI/V4），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR AVHRR NDVI: Normalized Difference Vegetation Index, Version 4 [deprecated]
 
 ## 这是什么数据

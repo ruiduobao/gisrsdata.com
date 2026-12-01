@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus Marine In Situ Observations — HF Radar Radial Currents
 
+<!-- imgpipe:hero -->
+![Copernicus Marine In Situ Observations — HF Radar Radial Currents sample image](/img/datasets/954f2a11.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_RADIAL); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus Global In-situ Observations of Ocean Currents - Radar Radial
 
 ## What this dataset is
@@ -20,7 +26,7 @@ For more details refer to the [user manual](https://documentation.marine.coperni
 ## Coverage and time range
 
 - Coverage: Coastal waters covered by HF radar stations (in-situ observations)
-- Time range: 2025-03-28 至 至今
+- Time range: 2025-03-28 to present
 
 ## Resolution and specifications
 
@@ -83,7 +89,7 @@ var dataset = ee.ImageCollection('COPERNICUS/MARINE/INSITU_MULTI_4KM/RADAR_RADIA
 
 - License: CC-BY-4.0
 - Keywords: copernicus, currents, insitu, oceans, radar
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

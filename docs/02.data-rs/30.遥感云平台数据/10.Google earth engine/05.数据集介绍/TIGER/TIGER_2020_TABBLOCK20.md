@@ -19,6 +19,12 @@ tags:
 
 # TIGER：2020 年制表（人口普查）街区
 
+<!-- imgpipe:hero -->
+![TIGER：2020 年制表（人口普查）街区 示例图](/img/datasets/17e8e957.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（TIGER/2020/TABBLOCK20），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：TIGER: 2020 Tabulation (Census) Block 
 
 ## 这是什么数据

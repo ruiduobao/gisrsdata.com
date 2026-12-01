@@ -23,6 +23,12 @@ tags:
 
 # GFS：全球预报系统 384 小时预报大气数据
 
+<!-- imgpipe:hero -->
+![GFS：全球预报系统 384 小时预报大气数据 示例图](/img/datasets/c5693455.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/GFS0P25），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GFS: Global Forecast System 384-Hour Predicted Atmosphere Data
 
 ## 这是什么数据

@@ -16,6 +16,12 @@ tags:
 
 # HLSL30：HLS-2 Landsat 地表反射率与 TOA 亮度全球 30 米
 
+<!-- imgpipe:hero -->
+![HLSL30：HLS-2 Landsat 地表反射率与 TOA 亮度全球 30 米 示例图](/img/datasets/7a357ddf.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/HLS/HLSL30/v002），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：HLSL30: HLS-2 Landsat Operational Land Imager Surface Reflectance and TOA Brightness Daily Global 30m
 
 ## 这是什么数据

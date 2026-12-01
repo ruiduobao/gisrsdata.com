@@ -23,6 +23,12 @@ tags:
 
 # NOAA CDR PATMOSX：云特性、反射率与亮温，版本 5.3
 
+<!-- imgpipe:hero -->
+![NOAA CDR PATMOSX：云特性、反射率与亮温，版本 5.3 示例图](/img/datasets/2e70bee4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NOAA/CDR/PATMOSX/V53），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：NOAA CDR PATMOSX: Cloud Properties, Reflectance, and Brightness Temperatures, Version 5.3
 
 ## 这是什么数据

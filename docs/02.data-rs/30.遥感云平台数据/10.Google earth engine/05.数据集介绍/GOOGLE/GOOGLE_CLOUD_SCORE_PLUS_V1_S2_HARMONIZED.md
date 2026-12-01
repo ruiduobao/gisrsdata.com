@@ -15,6 +15,12 @@ tags:
 
 # Cloud Score+ S2_HARMONIZED V1
 
+<!-- imgpipe:hero -->
+![Cloud Score+ S2_HARMONIZED V1 示例图](/img/datasets/4a61128e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Cloud Score+ S2_HARMONIZED V1
 
 ## 这是什么数据

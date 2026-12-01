@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MYD14A1.061: Aqua Thermal Anomalies & Fire Daily Global 1km
 
+<!-- imgpipe:hero -->
+![MYD14A1.061: Aqua Thermal Anomalies & Fire Daily Global 1km sample image](/img/datasets/051acfdf.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/061/MYD14A1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MYD14A1.061: Aqua Thermal Anomalies & Fire Daily Global 1km
 
 ## What this dataset is
@@ -24,7 +30,7 @@ frequency of the fires  or their relative strength.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2002 to 2026; resolution: 1 km.
-- Time range: 2002-07-04 至 2026-10-23
+- Time range: 2002-07-04 to 2026-10-23
 
 ## Resolution and specifications
 
@@ -63,12 +69,12 @@ var dataset = ee.ImageCollection('MODIS/061/MYD14A1');
 
 - License: proprietary
 - Keywords: aqua, daily, fire, global, modis, myd14a1, nasa, usgs
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/MODIS/MYD14A1.061
+- DOI: 10.5067/MODIS/MYD14A1.061
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

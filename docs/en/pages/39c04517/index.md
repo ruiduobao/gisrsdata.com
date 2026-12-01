@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # ERA5-Land Monthly Averaged by Hour of Day — ECMWF Climate Reanalysis
 
+<!-- imgpipe:hero -->
+![ERA5-Land Monthly Averaged by Hour of Day — ECMWF Climate Reanalysis sample image](/img/datasets/39c04517.jpg)
+
+*Sample image from the Google Earth Engine data catalog (ECMWF/ERA5_LAND/MONTHLY_BY_HOUR); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: ERA5-Land Monthly Averaged by Hour of Day - ECMWF Climate Reanalysis
 
 ## What this dataset is
@@ -31,7 +37,7 @@ between two consecutive forecast steps.
 ## Coverage and time range
 
 - Coverage: Global land
-- Time range: 1950-01-01 至 2026-09-01
+- Time range: 1950-01-01 to 2026-09-01
 - Cadence: Monthly, by hour of day
 
 ## Resolution and specifications
@@ -133,12 +139,12 @@ var dataset = ee.ImageCollection('ECMWF/ERA5_LAND/MONTHLY_BY_HOUR');
 
 - License: proprietary
 - Keywords: cds, climate, copernicus, ecmwf, era5-land, evaporation, heat, lakes, precipitation, pressure, radiation, reanalysis, runoff, snow, soil-water, temperature, vegetation, weather-and-climate, wind
-- 数据引用：Mu&ntilde;oz Sabater, J., (2019): ERA5-Land monthly averaged data from 1981 to present. Copernicus
+- Citation: Mu&ntilde;oz Sabater, J., (2019): ERA5-Land monthly averaged data from 1981 to present. Copernicus
 Climate Change Service (C3S) Climate Data Store (CDS). (&lt;date of access&gt;),
 [doi:10.24381/cds.68d2bb30](https://doi.org/10.24381/cds.68d2bb30)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

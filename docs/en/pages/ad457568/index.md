@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # MOD16A2: MODIS Global Terrestrial Evapotranspiration 8-Day Global 1km
 
+<!-- imgpipe:hero -->
+![MOD16A2: MODIS Global Terrestrial Evapotranspiration 8-Day Global 1km sample image](/img/datasets/ad457568.jpg)
+
+*Sample image from the Google Earth Engine data catalog (MODIS/NTSG/MOD16A2/105); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: MOD16A2: MODIS Global Terrestrial Evapotranspiration 8-Day Global 1km
 
 ## What this dataset is
@@ -36,7 +42,7 @@ for that year in all data bands are masked out.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2000 to 2014; resolution: 1 km.
-- Time range: 2000-01-01 至 2014-12-27
+- Time range: 2000-01-01 to 2014-12-27
 
 ## Resolution and specifications
 
@@ -73,12 +79,12 @@ var dataset = ee.ImageCollection('MODIS/NTSG/MOD16A2/105');
 
 - License: proprietary
 - Keywords: 8-day, evapotranspiration, global, mod16a2, modis, water-vapor
-- 数据引用：Qiaozhen Mu, Maosheng Zhao, Steven W. Running and Numerical Terradynamic
+- Citation: Qiaozhen Mu, Maosheng Zhao, Steven W. Running and Numerical Terradynamic
 Simulation Group (2014): MODIS Global Terrestrial Evapotranspiration
 (ET) Product MOD16A2 Collection 5.
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

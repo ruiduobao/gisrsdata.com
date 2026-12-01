@@ -18,6 +18,12 @@ tags:
 
 # Sentinel-1 动态地表水体范围（DSWx-S1）V1
 
+<!-- imgpipe:hero -->
+![Sentinel-1 动态地表水体范围（DSWx-S1）V1 示例图](/img/datasets/e1121614.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OPERA/DSWX/L3_V1/S1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Dynamic Surface Water Extent from Sentinel-1 (DSWx-S1) V1
 
 ## 这是什么数据

@@ -20,6 +20,12 @@ tags:
 
 # OpenLandMap 长期地表温度白天逐月中位数
 
+<!-- imgpipe:hero -->
+![OpenLandMap 长期地表温度白天逐月中位数 示例图](/img/datasets/014c6b8e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（OpenLandMap/CLM/CLM_LST_MOD11A2-DAY_M/v01），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：OpenLandMap Long-term Land Surface Temperature Daytime Monthly Median
 
 ## 这是什么数据

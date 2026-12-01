@@ -15,6 +15,12 @@ tags:
 
 # iSDAsoil 石块含量
 
+<!-- imgpipe:hero -->
+![iSDAsoil 石块含量 示例图](/img/datasets/aa8dd7e5.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISDASOIL/Africa/v1/stone_content），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：iSDAsoil Stone Content
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GHSL: Global building volume 1975-2030 (P2023A)
 
+<!-- imgpipe:hero -->
+![GHSL: Global building volume 1975-2030 (P2023A) sample image](/img/datasets/a37f30e2.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JRC/GHSL/P2023A/GHS_BUILT_V); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GHSL: Global building volume 1975-2030 (P2023A)
 
 ## What this dataset is
@@ -27,7 +33,7 @@ Regional and Urban Policy.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time: 1975 to 2030; resolution: 100 m.
-- Time range: 1975-01-01 至 2030-12-31
+- Time range: 1975-01-01 to 2030-12-31
 
 ## Resolution and specifications
 
@@ -61,9 +67,9 @@ var dataset = ee.ImageCollection('JRC/GHSL/P2023A/GHS_BUILT_V');
 
 - License: proprietary
 - Keywords: alos, building, built-environment, copernicus, dem, ghsl, jrc, population, sdg, sentinel2-derived, srtm, urban
-- DOI：10.2905/AB2F107A-03CD-47A3-85E5-139D8EC63283
+- DOI: 10.2905/AB2F107A-03CD-47A3-85E5-139D8EC63283
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

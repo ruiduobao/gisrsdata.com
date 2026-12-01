@@ -13,6 +13,12 @@ tags:
 
 # 全球海洋表层盐度与密度数据（逐日）
 
+<!-- imgpipe:hero -->
+![全球海洋表层盐度与密度数据（逐日） 示例图](/img/datasets/36f5ea1f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/REP_DAILY），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Multi-Year Reprocessed
 
 ## 这是什么数据

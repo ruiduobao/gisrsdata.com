@@ -23,6 +23,12 @@ tags:
 
 # Daymet V3：逐日地表天气与气候学汇总 [已弃用]
 
+<!-- imgpipe:hero -->
+![Daymet V3：逐日地表天气与气候学汇总 [已弃用] 示例图](/img/datasets/b11f9c4f.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（NASA/ORNL/DAYMET_V3），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Daymet V3: Daily Surface Weather and Climatological Summaries [deprecated]
 
 ## 这是什么数据

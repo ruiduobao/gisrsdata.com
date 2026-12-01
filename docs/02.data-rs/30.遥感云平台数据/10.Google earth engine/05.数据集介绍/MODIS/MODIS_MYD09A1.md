@@ -18,6 +18,12 @@ tags:
 
 # MYD09A1.005 地表反射率 8 天 L3 全球 500 米 [已弃用]
 
+<!-- imgpipe:hero -->
+![MYD09A1.005 地表反射率 8 天 L3 全球 500 米 [已弃用] 示例图](/img/datasets/b27c5ae0.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（MODIS/MYD09A1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：MYD09A1.005 Surface Reflectance 8-Day L3 Global 500m [deprecated]
 
 ## 这是什么数据

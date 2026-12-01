@@ -1,5 +1,5 @@
 ---
-title: "Natural Forests of the World 2020"
+title: "世界天然林 2020"
 date: 2026-11-03 12:00:00
 permalink: /pages/ed95a390/
 categories:
@@ -16,80 +16,60 @@ tags:
   - "forest-biomass"
 ---
 
-# Natural Forests of the World 2020
+# 世界天然林 2020
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![世界天然林 2020 示例图](/img/datasets/ed95a390.jpg)
 
-Natural Forests of the World 2020, provides a global map of
-natural forest probability for the year 2020 at a 10-meter resolution. It
-was developed to support initiatives like the European Union's
-Deforestation Regulation (EUDR) and other efforts for forest conservation
-and monitoring.
-The map represents the likelihood of an area being a natural forest, which
-includes primary, naturally regenerating secondary, and managed natural
-forests. It distinguishes these from planted forests, tree crops, and
-other land cover types. The dataset was created using a multi-modal
-temporal-spatial vision transformer model that analyzed seasonal
-multi-temporal Sentinel-2 satellite imagery and topographical data
-(elevation, slope, aspect based on TanDEM-X's Copernicus GLO-30 DEM).
-The data is provided as a probabilistic map, allowing users to apply a
-probability threshold to create a binary natural forest map tailored to
-their specific needs.
+*示例图来源：Google Earth Engine 官方数据目录（projects/nature-trace/assets/forest_typology/natural_forest_2020_v1_0_collection），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-Limitations: While this map provides a valuable global baseline, users
-should be aware of several limitations in our map (assessed at the OA
-optimal probability threshold of 0.52):
+英文原名：Natural Forests of the World 2020
 
-* The model can have difficulty distinguishing complex agroforestry systems
-(e.g., with shaded tree crops), and smallholder agricultural mosaics can be
-difficult to distinguish from natural forests.
-* Differentiating planted forests from naturally regenerating ones can be
-challenging, especially in boreal and some temperate zones, where natural
-forests have lower species diversity and are harvested with longer rotation
-times compared to the tropics.
-* Sparse natural forests, such as savanna, are often at the threshold of
-natural forest definition for the tree canopy height and coverage ratios.
-Forest type assignment immediately after a disturbance event (e.g., fire,
-logging) is inherently ambiguous. It may not be clear from satellite imagery
-whether the forest will regenerate naturally or if the land will be
-converted to another use (e.g., plantation, agriculture).
-* Other areas of potential confusion could include large parks within urban
-areas, or planted tree belts that meet forest definition criteria but are
-not natural.
-* The accuracy of our natural forest map is intrinsically linked to the
-quality and consistency of the various input datasets used for training
-label generation. These datasets were created using different methodologies,
-spatial resolutions, temporal ranges, and definitions. Some label layers
-were the outputs of other models, and are therefore limited by the quality
-of those models. While our approach aimed to harmonize sources and mitigate
-the impact of individual dataset errors, inconsistencies and inaccuracies in
-the underlying data could still influence the final map.
+## 这是什么数据
 
-## 基本信息
+《世界天然林 2020》提供 2020 年全球天然林概率图，分辨率 10 米。它被开发以支持欧盟毁林法规（EUDR）等倡议以及森林保护与监测的其他努力。此图表示区域为天然林的可能性，天然林包括原始林、天然更新的次生林与受管理的天然林。它将这些与人工林、树木作物与其他土地覆盖类型区分。数据集使用多模态时空视觉变换器模型创建，该模型分析了季节性多时相 Sentinel-2 卫星影像与地形数据（基于 TanDEM-X 的哥白尼 GLO-30 DEM 的高程、坡度、坡向）。数据以概率图提供，允许用户应用概率阈值创建针对其特定需求的二元天然林图。
 
-- 数据集编号（Earth Engine ID）：`projects/nature-trace/assets/forest_typology/natural_forest_2020_v1_0_collection`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：Google、Google Earth Engine
+局限：虽然此图提供有价值的全球基线，用户应意识到我们图中的几个局限（在 OA 最优概率阈值 0.52 下评估）：
+
+* 模型可能难以区分复杂的农林系统（如带遮荫树木作物的），小农农业镶嵌也可能难以与天然林区分。* 区分人工林与天然更新林可能具有挑战性，特别是在北方与一些温带区，那里天然林物种多样性较低、采伐轮伐时间比热带更长。* 稀疏天然林，如稀树草原，常处于树冠高度与覆盖比的天然林定义阈值处。扰动事件（如火、采伐）后即刻的森林类型指定本身就模糊。从卫星影像可能不清楚森林将天然更新还是土地将转变为另一用途（如种植园、农业）。* 其他潜在混淆区域可能包括城市区内的大型公园，或满足森林定义标准但非天然的种植树带。* 我们天然林图的精度与用于训练标签生成的各种输入数据集的质量与一致性内在相关。这些数据集使用不同的方法、空间分辨率、时间范围与定义创建。一些标签图层是其他模型的产出，因此受这些模型质量的限制。虽然我们的方法旨在协调来源并减轻单个数据集错误的影响，基础数据中的不一致与不准确仍可能影响最终图。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球；时间：2020 年；分辨率：10 米。
 - 时间范围：2020-01-01 至 2020-12-31
-- 空间分辨率：10 米
-- 许可：CC-BY-4.0
-- 关键词：biodiversity, climate, conservation, deforestation, eudr, forest, forest-biomass
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 10 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| B0 | Natural forest probabilities (scaled to [0-250]).  | 10 |  |
+| B0 | 天然林概率（缩放到 [0-250]）。 | 10 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做全球天然林概率制图。
+- 为 EUDR 与森林保护提供基线。
+- 区分天然林与人工林。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/nature-trace/assets/forest_typology/natural_forest_2020_v1_0_collection');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/nature-trace/assets/forest_typology/natural_forest_2020_v1_0_collection`
+- 提供方：Google、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_nature-trace_assets_forest_typology_natural_forest_2020_v1_0_collection
+
+## 许可与引用
+
+- 许可：CC-BY-4.0
+- 关键词：biodiversity, climate, conservation, deforestation, eudr, forest, forest-biomass
 - 数据引用：Maxim Neumann , Anton Raichuk, Radost Stanimirova, Michelle Sims , Sarah Carter,
 Elizabeth Goldman, Melanie Rey, Yuchang Jiang, Keith Anderson, Petra Poklukar,
 Katelyn Tarrio, Myroslava Lesiv, Steffen Fritz, Nicholas Clinton,
@@ -97,5 +77,14 @@ Charlotte Stanton, Dan Morris, Drew Purves, "Natural forests of the world:
 A 2020 baseline for deforestation and degradation monitoring" (in review).
 [doi:10.31223/X5ZX6P](https://doi.org/10.31223/X5ZX6P),
 
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [Forest Typology (ForTy) 2020 v1.0](/pages/0dd1f91c/)
+- [Species Distribution, Australia Mammals](/pages/5f62c483/)
+- [AG100：ASTER 全球发射率数据集 100 米 V003](/pages/3510f165/)
+- [CSIRO 全球生物多样性指标](/pages/5e19a751/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

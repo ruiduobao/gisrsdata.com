@@ -22,6 +22,12 @@ tags:
 
 # USGS Landsat 7 Collection 2 Tier 1 原始景
 
+<!-- imgpipe:hero -->
+![USGS Landsat 7 Collection 2 Tier 1 原始景 示例图](/img/datasets/809111b6.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（LANDSAT/LE07/C02/T1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：USGS Landsat 7 Collection 2 Tier 1 Raw Scenes
 
 ## 这是什么数据

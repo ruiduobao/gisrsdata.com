@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Copernicus CORINE Land Cover V20
 
+<!-- imgpipe:hero -->
+![Copernicus CORINE Land Cover V20 sample image](/img/datasets/a9db0306.jpg)
+
+*Sample image from the Google Earth Engine data catalog (COPERNICUS/CORINE/V20/100m); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Copernicus CORINE Land Cover
 
 ## What this dataset is
@@ -18,7 +24,7 @@ The time period covered by each asset is: the 1990 asset covers 1989–1998; the
 ## Coverage and time range
 
 - Coverage: Europe (39 EEA member and cooperating countries, over 5.8 million km²)
-- Time range: 1986-01-01 至 2018-12-31
+- Time range: 1986-01-01 to 2018-12-31
 - Cadence: Update cycle of 6 years
 
 ## Resolution and specifications
@@ -52,7 +58,7 @@ var dataset = ee.ImageCollection('COPERNICUS/CORINE/V20/100m');
 
 - License: proprietary
 - Keywords: clc, copernicus, corine, eea, esa, eu, landcover, landuse-landcover
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

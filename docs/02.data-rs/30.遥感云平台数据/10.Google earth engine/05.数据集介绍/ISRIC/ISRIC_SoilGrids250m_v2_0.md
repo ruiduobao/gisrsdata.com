@@ -14,6 +14,12 @@ tags:
 
 # SoilGrids250m 2.0 土壤体积含水量
 
+<!-- imgpipe:hero -->
+![SoilGrids250m 2.0 土壤体积含水量 示例图](/img/datasets/ec88a629.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（ISRIC/SoilGrids250m/v2_0），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：SoilGrids250m 2.0 - Volumetric Water Content
 
 ## 这是什么数据

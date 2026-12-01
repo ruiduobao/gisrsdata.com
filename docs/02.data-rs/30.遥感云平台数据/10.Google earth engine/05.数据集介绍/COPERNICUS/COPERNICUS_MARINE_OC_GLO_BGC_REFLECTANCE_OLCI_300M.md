@@ -13,6 +13,12 @@ tags:
 
 # 全球海洋水色反射率产品（OLCI，300 米）
 
+<!-- imgpipe:hero -->
+![全球海洋水色反射率产品（OLCI，300 米） 示例图](/img/datasets/f4ffb7b4.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（COPERNICUS/MARINE/OC_GLO_BGC/REFLECTANCE_OLCI_300M），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Global Ocean Colour: Bio-Geo-Chemical, L4, from Satellite Observations, Reflectance, OLCI 300M
 
 ## 这是什么数据

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VNP21A1N.001: Night Land Surface Temperature and Emissivity Daily 1km [deprecated]
 
+<!-- imgpipe:hero -->
+![VNP21A1N.001: Night Land Surface Temperature and Emissivity Daily 1km [deprecated] sample image](/img/datasets/2edb8761.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NOAA/VIIRS/001/VNP21A1N); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VNP21A1N.001: Night Land Surface Temperature and Emissivity Daily 1km [deprecated]
 
 ## What this dataset is
@@ -25,7 +31,7 @@ this averaging.
 ## Coverage and time range
 
 - Coverage: Spatial: global land; temporal: 2012 to 2024 (daily); resolution: 1,000 m.
-- Time range: 2012-01-19 至 2024-05-01
+- Time range: 2012-01-19 to 2024-05-01
 
 ## Resolution and specifications
 
@@ -68,12 +74,12 @@ var dataset = ee.ImageCollection('NOAA/VIIRS/001/VNP21A1N');
 
 - License: proprietary
 - Keywords: daily, land, nasa, night, noaa, surface, temperature, viirs, weather-and-climate
-- 数据引用：Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
+- Citation: Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)
 for information on citing LP DAAC datasets.
 
-- DOI：10.5067/VIIRS/VNP21A1N.001
+- DOI: 10.5067/VIIRS/VNP21A1N.001
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

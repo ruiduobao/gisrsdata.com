@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # NASA-USDA Global Soil Moisture Data [deprecated]
 
+<!-- imgpipe:hero -->
+![NASA-USDA Global Soil Moisture Data [deprecated] sample image](/img/datasets/369d0375.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA_USDA/HSL/soil_moisture); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: NASA-USDA Global Soil Moisture Data [deprecated]
 
 ## What this dataset is
@@ -40,7 +46,7 @@ Agricultural Services and USDA Hydrology and Remote Sensing Lab.
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2010 to 2020; resolution: 27,830 m.
-- Time range: 2010-01-13 至 2020-12-31
+- Time range: 2010-01-13 to 2020-12-31
 
 ## Resolution and specifications
 
@@ -77,7 +83,7 @@ var dataset = ee.ImageCollection('NASA_USDA/HSL/soil_moisture');
 
 - License: proprietary
 - Keywords: geophysical, hsl, nasa, smos, soil, soil-moisture, usda
-- 数据引用：**Bolten, J., W.T. Crow, X. Zhan, T.J. Jackson, and C.A. Reynolds (2010).**
+- Citation: **Bolten, J., W.T. Crow, X. Zhan, T.J. Jackson, and C.A. Reynolds (2010).**
 Evaluating the Utility of Remotely Sensed Soil Moisture Retrievals for
 Operational Agricultural Drought Monitoring, *IEEE Transactions on
 Geoscience and Remote Sensing*, 3(1): 57-66.
@@ -85,7 +91,7 @@ Geoscience and Remote Sensing*, 3(1): 57-66.
 [Google Scholar](https://scholar.google.com/scholar?as_sdt=0%2C21&q=Improved+prediction+of+quasi-global+vegetation+conditions+using+remotely-sensed+surface+soil+moisture%2C+&btnG=)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

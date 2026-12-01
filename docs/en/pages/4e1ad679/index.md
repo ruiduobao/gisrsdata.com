@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Tree Proximate People (TPP) 1.0
 
+<!-- imgpipe:hero -->
+![Tree Proximate People (TPP) 1.0 sample image](/img/datasets/4e1ad679.jpg)
+
+*Sample image from the Google Earth Engine data catalog (FAO/SOFO/1/TPP); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Tree proximate people (TPP) 1.0
 
 ## What this dataset is
@@ -21,7 +27,7 @@ the year 2019 with a pixel size of 100 meters at a global level.
 ## Coverage and time range
 
 - Coverage: Global
-- Time range: 2019-01-01 至 2019-01-01
+- Time range: 2019-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -57,15 +63,15 @@ var dataset = ee.ImageCollection('FAO/SOFO/1/TPP');
 
 - License: CC-BY-4.0
 - Keywords: agriculture, fao, forest, global, plant-productivity, population, rural-area
-- 数据引用：FAO 2022. The State of the World's Forests (SOFO) - Forest pathways for
+- Citation: FAO 2022. The State of the World's Forests (SOFO) - Forest pathways for
 green recovery and building inclusive, resilient and sustainable
 economies. FAO, Rome.
 [https://www.fao.org/documents/card/en/c/cb9360en](
   https://www.fao.org/documents/card/en/c/cb9360en)
 
-- DOI：10.1016/j.oneear.2020.08.016
+- DOI: 10.1016/j.oneear.2020.08.016
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

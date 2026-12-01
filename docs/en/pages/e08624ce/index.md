@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # Global map of Local Climate Zones, v1 [deprecated]
 
+<!-- imgpipe:hero -->
+![Global map of Local Climate Zones, v1 [deprecated] sample image](/img/datasets/e08624ce.jpg)
+
+*Sample image from the Google Earth Engine data catalog (RUB/RUBCLIM/LCZ/global_lcz_map/v1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: Global map of Local Climate Zones, v1 [deprecated]
 
 ## What this dataset is
@@ -41,7 +47,7 @@ See also:
 ## Coverage and time range
 
 - Coverage: Spatial: global; temporal: 2018 (nominal year); resolution: 100 m.
-- Time range: 2018-01-01 至 2019-01-01
+- Time range: 2018-01-01 to 2019-01-01
 
 ## Resolution and specifications
 
@@ -80,14 +86,14 @@ var dataset = ee.ImageCollection('RUB/RUBCLIM/LCZ/global_lcz_map/v1');
 
 - License: CC-BY-4.0
 - Keywords: climate, landcover, landuse-landcover, urban
-- 数据引用：Demuzere M.; Kittner J.; Martilli A.; Mills, G.; Moede, C.; Stewart, I.D.; van Vliet, J.; Bechtel, B.
+- Citation: Demuzere M.; Kittner J.; Martilli A.; Mills, G.; Moede, C.; Stewart, I.D.; van Vliet, J.; Bechtel, B.
 A global map of local climate zones to support earth system modelling and urban-scale environmental science.
 Earth System Science Data 2022, 14 Volume 8: 3835-3873.
 [doi:10.5194/essd-14-3835-2022](https://doi.org/10.5194/essd-14-3835-2022)
 
-- DOI：10.5281/zenodo.6364593
+- DOI: 10.5281/zenodo.6364593
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # GCOM-C/SGLI L3 Chlorophyll-a Concentration (V1)
 
+<!-- imgpipe:hero -->
+![GCOM-C/SGLI L3 Chlorophyll-a Concentration (V1) sample image](/img/datasets/9e90afdc.jpg)
+
+*Sample image from the Google Earth Engine data catalog (JAXA/GCOM-C/L3/OCEAN/CHLA/V1); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: GCOM-C/SGLI L3 Chlorophyll-a Concentration (V1)
 
 ## What this dataset is
@@ -32,7 +38,7 @@ and a multi-angle observation function.
 ## Coverage and time range
 
 - Coverage: Coverage: global oceans; time span: 1 January 2018 to 28 June 2020; resolution: about 4,638 m.
-- Time range: 2018-01-01 至 2020-06-28
+- Time range: 2018-01-01 to 2020-06-28
 
 ## Resolution and specifications
 
@@ -66,11 +72,11 @@ var dataset = ee.ImageCollection('JAXA/GCOM-C/L3/OCEAN/CHLA/V1');
 
 - License: proprietary
 - Keywords: chla, chlorophyll-a, g-portal, gcom, gcom-c, jaxa, ocean-color, oceans
-- 数据引用：Murakami, H. (Oct. 2018). ATBD of GCOM-C chlorophyll-a concentration algorithm (Version 1).
+- Citation: Murakami, H. (Oct. 2018). ATBD of GCOM-C chlorophyll-a concentration algorithm (Version 1).
 Retrieved from [https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver1/SGLI_Chla_algorithm_v10.pdf](https://suzaku.eorc.jaxa.jp/GCOM_C/data/ATBD/ver1/SGLI_Chla_algorithm_v10.pdf)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

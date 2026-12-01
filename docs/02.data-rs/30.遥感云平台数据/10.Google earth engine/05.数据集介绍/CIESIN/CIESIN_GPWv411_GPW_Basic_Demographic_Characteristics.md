@@ -15,6 +15,12 @@ tags:
 
 # 全球网格人口 GPWv4.11：基本人口特征（年龄与性别）
 
+<!-- imgpipe:hero -->
+![全球网格人口 GPWv4.11：基本人口特征（年龄与性别） 示例图](/img/datasets/012ffc59.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CIESIN/GPWv411/GPW_Basic_Demographic_Characteristics），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：GPWv411: Basic Demographic Characteristics (Gridded Population of the World Version 4.11)
 
 ## 这是什么数据

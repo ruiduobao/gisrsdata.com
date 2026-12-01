@@ -21,6 +21,12 @@ tags:
 
 # 美国 NED 多尺度地形位置指数（mTPI）
 
+<!-- imgpipe:hero -->
+![美国 NED 多尺度地形位置指数（mTPI） 示例图](/img/datasets/38bd7e7c.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（CSP/ERGo/1_0/US/mTPI），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：US NED mTPI (Multi-Scale Topographic Position Index)
 
 ## 这是什么数据

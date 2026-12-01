@@ -1,5 +1,5 @@
 ---
-title: "LHScat:A global long-term, high-resolution satellite radar backscatter datasets"
+title: "LHScat：全球长期高分辨率卫星雷达后向散射数据集"
 date: 2026-11-03 12:00:00
 permalink: /pages/c9ede575/
 categories:
@@ -16,48 +16,66 @@ tags:
   - "satellite-imagery"
 ---
 
-# LHScat:A global long-term, high-resolution satellite radar backscatter datasets
+# LHScat：全球长期高分辨率卫星雷达后向散射数据集
 
-## 数据集简介
+<!-- imgpipe:hero -->
+![LHScat：全球长期高分辨率卫星雷达后向散射数据集 示例图](/img/datasets/c9ede575.jpg)
 
-The LHScat dataset is the first long-term (since 1992), high-resolution (∼8.9 km) 
-monthly C-band satellite radar backscatter dataset over global land areas. It integrated 
-signals from the European Remote Sensing satellite (ERS; 1992–2001; C-band; 5.3 GHz),
-Quick Scatterometer (QSCAT, 1999–2009; Ku-band; 13.4 GHz), and the Advanced 
-Scatterometer (ASCAT; since 2007; C-band; 5.255 GHz). The 6-year data gap between 
-C-band ERS and ASCAT was filled by modelling a substitute C-band signal during 1999–2009 
-from Ku-band QSCAT signals and climatic information. The quality of the merged radar 
-signal was assessed by computing the Pearson correlation coefficient (Pearson\'s r) and root mean square error (RMSE) 
-between the C-band and the corrected Ku-band signals in the overlapping years (1999–2001 and 2007–2009). 
-To facilitate storage, the radar signals were scaled by a factor of 100 and converted to unsigned Int16.
-For more detailed information, please refer to the paper describing LHScat dataset(https://essd.copernicus.org/articles/15/1577/2023/).
+*示例图来源：Google Earth Engine 官方数据目录（projects/ee-pkurelab/assets/LHScat），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
 
-## 基本信息
+英文原名：LHScat:A global long-term, high-resolution satellite radar backscatter datasets
 
-- 数据集编号（Earth Engine ID）：`projects/ee-pkurelab/assets/LHScat`
-- 数据类型：影像集合（ImageCollection）
-- 提供方：PKURELAB、Google Earth Engine
+## 这是什么数据
+
+LHScat 数据集是第一个长期（自 1992 年起）、高分辨率（约 8.9 公里）的全球陆地区域月度 C 波段卫星雷达后向散射数据集。它整合了来自欧洲遥感卫星（ERS；1992–2001；C 波段；5.3 GHz）、快速散射计（QSCAT，1999–2009；Ku 波段；13.4 GHz）与高级散射计（ASCAT；自 2007 年起；C 波段；5.255 GHz）的信号。C 波段 ERS 与 ASCAT 之间的 6 年数据空白，通过在 1999–2009 年从 Ku 波段 QSCAT 信号与气候信息建模替代 C 波段信号填补。合并雷达信号的质量通过计算重叠年份（1999–2001 与 2007–2009）C 波段与校正 Ku 波段信号之间的 Pearson 相关系数（Pearson's r）与均方根误差（RMSE）评估。为便于存储，雷达信号按因子 100 缩放并转换为无符号 Int16。更详细信息请参阅描述 LHScat 数据集的论文 (https://essd.copernicus.org/articles/15/1577/2023/)。
+
+## 覆盖范围与时间
+
+- 覆盖范围：空间：全球陆地；时间：1992 年至 2021 年（月度）；分辨率：8,900 米。
 - 时间范围：1992-04-01 至 2021-08-31
-- 空间分辨率：8900 米
-- 许可：CC-BY-NC-4.0
-- 关键词：ascat, c-bands, ers, ku-band, qscat, radar, satellite-imagery
 
-## 波段信息
+## 分辨率与规格
+
+- 空间分辨率：约 8,900 米
+- 数据类型：影像集合（ImageCollection），在 Google Earth Engine 中调用
 
 | 波段 | 说明 | 分辨率（米） | 波长 |
 | --- | --- | --- | --- |
-| radar_signals | Observed radar backscatter values (dB) | 8900 |  |
+| radar_signals | 观测的雷达后向散射值（dB） | 8900 |  |
 
-## 在 Earth Engine 中调用
+## 能拿来做什么
+
+- 做长时序雷达后向散射分析。
+- 监测植被与土壤水分变化。
+- 做多传感器雷达数据融合研究。
+
+## 怎么获取
+
+在 Earth Engine 中调用：
 
 ```js
 var dataset = ee.ImageCollection('projects/ee-pkurelab/assets/LHScat');
 ```
 
-## 官方文档
-
+- 数据集编号（Earth Engine ID）：`projects/ee-pkurelab/assets/LHScat`
+- 提供方：PKURELAB、Google Earth Engine
 - 官方介绍：https://developers.google.com/earth-engine/datasets/catalog/projects_ee-pkurelab_assets_LHScat
+
+## 许可与引用
+
+- 许可：CC-BY-NC-4.0
+- 关键词：ascat, c-bands, ers, ku-band, qscat, radar, satellite-imagery
 - 数据引用：Tao, S., Ao, Z., Wigneron, J.-P., Saatchi, S., Ciais, P., Chave, J., Le Toan, T., Frison, P.-L., Hu, X., Chen, C., Fan, L., Wang, M., Zhu, J., Zhao, X., Li, X., Liu, X., Su, Y., Hu, T., Guo, Q., Wang, Z., Tang, Z., Liu, Y. Y., and Fang, J.: A global long-term, high-resolution satellite radar backscatter data record (1992-2022+): merging C-band ERS/ASCAT and Ku-band QSCAT, Earth Syst. Sci. Data, 15, 1577-1596, [https://doi.org/10.5194/essd-15-1577-2023](https://doi.org/10.5194/essd-15-1577-2023), 2023.
                   Tao, S., Chave, J., Frison, P.-L., Le Toan, T., Ciais, P., Fang, J., Wigneron, J.-P., Santoro, M., Yang, H., Li, X., Labrière, N., and Saatchi, S.: Increasing and widespread vulnerability of intact tropical rainforests to repeated droughts, Proc. Natl. Acad. Sci. USA, 119, e2116626119, [https://doi.org/10.1073/pnas.2116626119](https://doi.org/10.1073/pnas.2116626119), 2022.
+
+> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+
+## 同类数据
+
+- [LHScat Quality Control](/pages/0d341d16/)
+- [2000 年格陵兰镶嵌影像——格陵兰冰制图项目（GIMP）](/pages/c8cdeaa2/)
+- [ALOS AVNIR-2 正射影像（ORI）](/pages/d4abf354/)
+- [ALOS-2 PALSAR-2 条带模式 2.1 级产品（2024 年 1 月能登地震应急观测）](/pages/b836b19e/)
 
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。

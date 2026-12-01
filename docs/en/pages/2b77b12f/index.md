@@ -5,6 +5,12 @@ date: 2026-11-03 12:00:00
 
 # VJ114IMGTDL_NRT Daily Raster: VIIRS (NOAA-20) Band 375m Active Fire
 
+<!-- imgpipe:hero -->
+![VJ114IMGTDL_NRT Daily Raster: VIIRS (NOAA-20) Band 375m Active Fire sample image](/img/datasets/2b77b12f.jpg)
+
+*Sample image from the Google Earth Engine data catalog (NASA/LANCE/NOAA20_VIIRS/C2); © the data provider.*
+<!-- /imgpipe:hero -->
+
 Original name: VJ114IMGTDL_NRT Daily Raster: VIIRS (NOAA-20) Band 375m Active Fire
 
 ## What this dataset is
@@ -26,7 +32,7 @@ Additional information can be found [here](https://earthdata.nasa.gov/earth-obse
 ## Coverage and time range
 
 - Coverage: Coverage: global; time span: 2023 to 2026; resolution: 375 m.
-- Time range: 2023-10-08 至 2026-11-02
+- Time range: 2023-10-08 to 2026-11-02
 
 ## Resolution and specifications
 
@@ -66,12 +72,12 @@ var dataset = ee.ImageCollection('NASA/LANCE/NOAA20_VIIRS/C2');
 
 - License: proprietary
 - Keywords: eosdis, fire, firms, geophysical, hotspot, lance, modis, nasa, thermal, viirs
-- 数据引用：NRT VIIRS 375 m Active Fire product VJ114IMGTDL_NRT distributed from NASA
+- Citation: NRT VIIRS 375 m Active Fire product VJ114IMGTDL_NRT distributed from NASA
 FIRMS. Available on-line https://earthdata.nasa.gov/firms.
 [doi:10.5067/FIRMS/VIIRS/VJ114IMGT_NRT.002](https://doi.org/10.5067/FIRMS/VIIRS/VJ114IMGT_NRT.002)
 
 
-> 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
+> This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 
 ## Related datasets
 

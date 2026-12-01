@@ -16,6 +16,12 @@ tags:
 
 # 科特迪瓦 2020 年土地覆盖图（BNETD）
 
+<!-- imgpipe:hero -->
+![科特迪瓦 2020 年土地覆盖图（BNETD） 示例图](/img/datasets/ede6637e.jpg)
+
+*示例图来源：Google Earth Engine 官方数据目录（BNETD/land_cover/v1），版权归数据提供方所有。*
+<!-- /imgpipe:hero -->
+
 英文原名：Cote d'Ivoire BNETD 2020 Land Cover Map
 
 ## 这是什么数据
