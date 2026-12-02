@@ -13,8 +13,8 @@ interface Entry {
   title_zh: string; title_en: string
   cat: string; tags: string[]
   res_m: number | null; res_bucket: string; res_detail: string; res_bands: number[]; dtype: string
-  region: string; region_label: string
-  coverage: string; time: string; time_start: string; time_end: string; time_en: string
+  region: string; region_label: string; region_label_en: string
+  coverage: string; coverage_en: string; time: string; time_start: string; time_end: string; time_en: string
   provider: string; platform: string
   ee_id: string; intro_zh: string; intro_en: string
   type: string; batch: string; img: string
@@ -30,7 +30,7 @@ const L = en ? {
   found: (n: number) => `${n} datasets`,
   more: 'Show more', none: 'No datasets match. Try fewer filters or different keywords.',
   loading: 'Loading catalog…', loadFail: 'Failed to load the catalog. Please refresh.',
-  hasEn: 'English guide', clear: 'Clear filters'
+  hasEn: 'English guide', clear: 'Clear filters', zhOnly: 'Description in Chinese only'
 } : {
   searchPh: '输入名称、关键词或 Earth Engine 编号… 如 夜间灯光、DEM、NDVI、Landsat',
   allCats: '全部类目', res: '分辨率', region: '覆盖区域', source: '数据来源',
@@ -40,7 +40,7 @@ const L = en ? {
   found: (n: number) => `共 ${n} 个数据集`,
   more: '显示更多', none: '没有符合条件的数据集，试试减少筛选条件或换个关键词。',
   loading: '目录加载中…', loadFail: '目录加载失败，请刷新页面重试。',
-  hasEn: '有英文版', clear: '清除筛选'
+  hasEn: '有英文版', clear: '清除筛选', zhOnly: '仅中文说明'
 }
 
 const RES_ORDER = ['10 米及以内', '10–30 米', '30–100 米', '100 米–1 公里', '1 公里以上', '矢量/表格', '未注明']
@@ -190,9 +190,11 @@ const catCounts = computed(() => {
 })
 const resOptions = computed(() => RES_ORDER.filter(r => entries.value.some(e => e.res_bucket === r)))
 const resLabel = (r: string) => (en ? (RES_EN[r] || r) : r)
-const regionLabelOf = (e: Entry) => e.region_label || (e.region === '全球' ? L.global : e.region === '中国' ? L.china : '')
+const regionLabelOf = (e: Entry) => en
+  ? (e.region_label_en || (e.region === '全球' ? L.global : e.region === '中国' ? L.china : ''))
+  : (e.region_label || (e.region === '全球' ? L.global : e.region === '中国' ? L.china : ''))
 const titleOf = (e: Entry) => (en ? (e.title_en || e.title_zh) : (e.title_zh || e.title_en))
-const introOf = (e: Entry) => (en ? (e.intro_en || e.intro_zh) : (e.intro_zh || e.intro_en))
+const introOf = (e: Entry) => (en ? (e.intro_en || '') : (e.intro_zh || e.intro_en))
 const linkOf = (e: Entry) => (en && e.batch ? e.en_url : e.url)
 const sourceOf = (e: Entry) => e.platform === 'Google Earth Engine' ? 'gee' : e.platform === 'Microsoft Planetary Computer' ? 'mpc' : 'other'
 // 卡片图：数据集官方示例图（自托管）优先，无图时用同类目代表图兜底，保证卡片 100% 有图
@@ -298,6 +300,7 @@ function clearAll() {
             <span v-if="regionLabelOf(e)"> · {{ regionLabelOf(e) }}</span>
           </div>
           <div v-if="introOf(e)" class="c-intro">{{ introOf(e) }}</div>
+          <div v-else-if="en && e.intro_zh" class="c-intro">{{ L.zhOnly }}</div>
           <div class="c-src">{{ e.provider || e.platform }}</div>
         </a>
       </div>
