@@ -70,7 +70,9 @@ var dataset = ee.ImageCollection('COPERNICUS/DEM/GLO30_2024_1');
 
 ## 许可与引用
 
-- 许可：proprietary
+- 许可：Copernicus WorldDEM-30 专用许可（CDSE 正式许可原文：[Copernicus DEM 许可文件第 23 页](https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf#page=23)，改连正式许可、不用 DOI 镜像）。该许可下可免费复制/分发、向公众传播和改编，原权利保留。此许可不涵盖 10 米产品。
+- 署名与免责（许可第 6 条）：分发时须带固定署名「© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved」；改编时在同一署名前加「produced using」，并按第 6 条附免责声明——全文以所链原文为准。
+- 平台访问成本：GLO-30 经 CDSE 注册免费获取；第三方 API 的访问条件另计，不混入本许可。
 - 关键词：copernicus, dem, elevation, elevation-topography, geophysical
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
 

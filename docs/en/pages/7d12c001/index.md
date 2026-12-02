@@ -55,7 +55,9 @@ var dataset = ee.ImageCollection('UCSB-CHG/CHIRPS/DAILY');
 
 ## License and citation
 
-- License: proprietary
+- License: Public domain, per the UCSB Climate Hazards Center CHIRPS v2 product page: [CHC CHIRPS data page](https://www.chc.ucsb.edu/data/chirps). This statement covers CHIRPS v2 only and is not carried over to v3 or other versions.
+- Citation: Funk et al. 2015 (listed below) is the recommended academic citation — a citation norm, not a licence condition.
+- Platform access costs: official CHC distribution is free; terms of third-party platforms (e.g. Earth Engine) apply separately.
 - Keywords: chg, climate, geophysical, precipitation, ucsb, weather
 - Citation: Funk, Chris, Pete Peterson, Martin Landsfeld, Diego Pedreros, James
 Verdin, Shraddhanand Shukla, Gregory Husak, James Rowland, Laura Harrison,

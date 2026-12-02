@@ -122,7 +122,10 @@ var dataset = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED');
 
 ## 许可与引用
 
-- 许可：proprietary
+- 许可：Copernicus Sentinel 专用开放条款——Sentinel 数据免费、完整、开放获取；这是 Copernicus 专用条款，不写成 CC 或公共领域。官方 FAQ：[CDSE FAQ](https://documentation.dataspace.copernicus.eu/FAQ.html)
+- 署名（强制，按情形用对应原句）：向公众传播/分发原始数据用「Contains Copernicus Sentinel data [年份]」；分发改编数据用「Contains modified Copernicus Sentinel data [年份]」（措辞按 CDSE FAQ 两种原句，不统一加 modified）。
+- 范围说明：上述 EO 数据条款不适用于门户网站素材等非数据内容。
+- 平台访问成本：经 CDSE 注册后免费下载；第三方平台各自条款另计，不属数据许可。
 - 关键词：copernicus, esa, eu, msi, reflectance, satellite-imagery, sentinel, sr
 > 本页介绍整理自 Google Earth Engine 官方数据目录（STAC），文字与元数据的版权归数据提供方所有。
 
