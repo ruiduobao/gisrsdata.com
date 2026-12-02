@@ -14,7 +14,7 @@ interface Entry {
   cat: string; tags: string[]
   res_m: number | null; res_bucket: string; res_detail: string; res_bands: number[]; dtype: string
   region: string; region_label: string
-  coverage: string; time: string
+  coverage: string; time: string; time_start: string; time_end: string; time_en: string
   provider: string; platform: string
   ee_id: string; intro_zh: string; intro_en: string
   type: string; batch: string; img: string
@@ -294,7 +294,7 @@ function clearAll() {
           <div class="c-meta">
             <span>{{ resLabel(e.res_bucket) }}</span>
             <span v-if="e.res_bands && e.res_bands.length > 1 && e.res_detail"> · {{ en ? e.res_detail.replace('米', 'm') + ' (multi-band)' : e.res_detail + '（多波段）' }}</span>
-            <span v-if="e.time"> · {{ e.time }}</span>
+            <span v-if="e.time"> · {{ en ? (e.time_en || e.time) : e.time }}</span>
             <span v-if="regionLabelOf(e)"> · {{ regionLabelOf(e) }}</span>
           </div>
           <div v-if="introOf(e)" class="c-intro">{{ introOf(e) }}</div>
