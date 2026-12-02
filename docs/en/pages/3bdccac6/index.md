@@ -59,7 +59,9 @@ var dataset = ee.ImageCollection('COPERNICUS/DEM/GLO30_2024_1');
 
 ## License and citation
 
-- License: proprietary
+- License: Licence for the use of the Copernicus WorldDEM-30 (official CDSE licence text: [Copernicus DEM licences, p.23](https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf#page=23)). Free reproduction/distribution, communication to the public and adaptation are permitted, with the original rights reserved. This licence does not cover the 10 m product.
+- Attribution and disclaimer (Article 6 of the licence): distributions must carry the notice "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"; adaptations prefix the same notice with "produced using", together with the Article 6 disclaimer — see the linked licence text for the full wording.
+- Platform access costs: GLO-30 is available via CDSE free with registration; access conditions of third-party APIs are separate and are not part of this licence.
 - Keywords: copernicus, dem, elevation, elevation-topography, geophysical
 > This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 

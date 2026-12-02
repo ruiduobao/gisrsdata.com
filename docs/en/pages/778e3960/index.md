@@ -121,7 +121,9 @@ var dataset = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2');
 
 ## License and citation
 
-- License: proprietary
+- License: Public domain (USGS). Landsat data released by USGS may be used and redistributed without restriction. Official terms: [USGS data citation](https://www.usgs.gov/centers/eros/data-citation)
+- Attribution: crediting the "USGS/NASA Landsat Program" is the recommended credit line; it is not a licence condition.
+- Platform access costs: the data itself is free. Access through commercial clouds (for example the requester-pays Google Cloud bucket noted above) may incur that platform's own storage/egress charges — a platform cost, not a licence restriction.
 - Keywords: cfmask, cloud, fmask, global, l8sr, landsat, lasrc, lc08, lst, reflectance, satellite-imagery, sr, usgs
 
 ## Related datasets

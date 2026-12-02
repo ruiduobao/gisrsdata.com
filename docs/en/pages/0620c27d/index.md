@@ -108,7 +108,10 @@ var dataset = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED');
 
 ## License and citation
 
-- License: proprietary
+- License: Copernicus Sentinel dedicated open terms — free, full and open access to Sentinel data. This is a dedicated Copernicus licence, not CC and not public domain. Official FAQ: [CDSE FAQ](https://documentation.dataspace.copernicus.eu/FAQ.html)
+- Attribution (required, use the sentence matching the case): for communicating or distributing the original data to the public — "Contains Copernicus Sentinel data [year]"; for adapted data — "Contains modified Copernicus Sentinel data [year]" (wording per the CDSE FAQ).
+- Scope note: these EO data terms do not extend to portal/website artwork or other website material.
+- Platform access costs: download via CDSE is free with registration; third-party platforms apply their own terms, which are not part of the data licence.
 - Keywords: copernicus, esa, eu, msi, reflectance, satellite-imagery, sentinel, sr
 > This page is adapted from the official Google Earth Engine data catalog (STAC). The text and metadata belong to the data provider.
 

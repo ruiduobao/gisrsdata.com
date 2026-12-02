@@ -137,7 +137,9 @@ var dataset = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2');
 
 ## 许可与引用
 
-- 许可：proprietary
+- 许可：公共领域（USGS）。USGS 发布的 Landsat 数据可自由使用与再分发，不受许可限制。官方口径：[USGS 数据引用页](https://www.usgs.gov/centers/eros/data-citation)
+- 署名：建议注明「USGS/NASA Landsat Program」来源，此为建议的信用标注，不是强制许可条件。
+- 平台访问成本：数据本身免费；经商业云（如上文 requester-pays 的 Google Cloud 存储桶）访问时，云厂商可能收取存储/流量费——那是平台成本，不是数据许可限制。
 - 关键词：cfmask, cloud, fmask, global, l8sr, landsat, lasrc, lc08, lst, reflectance, satellite-imagery, sr, usgs
 
 ## 同类数据

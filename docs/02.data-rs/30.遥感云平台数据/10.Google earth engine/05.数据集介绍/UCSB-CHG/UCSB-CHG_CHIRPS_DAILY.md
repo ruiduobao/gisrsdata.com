@@ -63,7 +63,9 @@ var dataset = ee.ImageCollection('UCSB-CHG/CHIRPS/DAILY');
 
 ## 许可与引用
 
-- 许可：proprietary
+- 许可：公共领域，依据 UCSB 气候危害中心（CHC）CHIRPS v2 产品页：[CHC CHIRPS 数据页](https://www.chc.ucsb.edu/data/chirps)。此口径仅适用于 v2，不套用到 v3 或其他版本。
+- 引用：Funk et al. 2015（见下文）为建议的学术引用，属引用规范、非许可条件。
+- 平台访问成本：CHC 官方分发免费；第三方平台（如 Earth Engine）条款另计。
 - 关键词：chg, climate, geophysical, precipitation, ucsb, weather
 - 数据引用：Funk, Chris, Pete Peterson, Martin Landsfeld, Diego Pedreros, James
 Verdin, Shraddhanand Shukla, Gregory Husak, James Rowland, Laura Harrison,
